@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw 80 clips favoring longer source text; retain the first 50 in movie order."""
+"""Sample subtitle evaluation batches favoring longer source text."""
 import argparse
 import copy
 import json
@@ -106,12 +106,34 @@ def prepare(pool=POOL, count=80, seed=20261119, root=ROOT, minimum_chinese_chara
     return report
 
 
+def prepare_batch2(pool=POOL, root=ROOT, seed=20261203, minimum_chinese_characters=10):
+    output = Path(root) / 'public/data/demo'
+    previous = json.loads((output / 'subtitle_multilingual.json').read_text())
+    excluded = {row['clip_id'] for row in previous}
+    if not excluded:
+        raise ValueError('The first batch must contain clips to exclude')
+    remaining = [row for row in json.loads(Path(pool).read_text()) if row['clip_id'] not in excluded]
+    data, report = sample_tasks(remaining, count=50, seed=seed,
+                                minimum_chinese_characters=minimum_chinese_characters)
+    report['excluded_first_batch_clip_ids'] = sorted(excluded)
+    (output / 'subtitle_multilingual_batch2.json').write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
+    (output / 'subtitle_multilingual_batch2.report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+    return report
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--pool', type=Path, default=POOL)
     parser.add_argument('--count', type=int, default=80)
-    parser.add_argument('--seed', type=int, default=20261119)
+    parser.add_argument('--seed', type=int, help='Override the default seed for the selected batch')
+    parser.add_argument('--batch2', action='store_true', help='Sample a new set of 50 clips, excluding the first batch')
     parser.add_argument('--minimum-chinese-characters', type=int, default=10)
     parser.add_argument('--retain-first', type=int, default=50)
     args = parser.parse_args()
-    prepare(args.pool, args.count, args.seed, minimum_chinese_characters=args.minimum_chinese_characters, retain_first=args.retain_first)
+    if args.batch2:
+        prepare_batch2(args.pool, seed=args.seed if args.seed is not None else 20261203,
+                       minimum_chinese_characters=args.minimum_chinese_characters)
+    else:
+        prepare(args.pool, args.count, args.seed if args.seed is not None else 20261119,
+                minimum_chinese_characters=args.minimum_chinese_characters, retain_first=args.retain_first)

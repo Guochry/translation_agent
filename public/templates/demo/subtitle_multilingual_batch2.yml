@@ -1,0 +1,38 @@
+template_name: demo_subtitle_multilingual_batch2
+template_label: Multilingual Subtitle Evaluation
+template_description: Evaluate selected clips in movie order, favoring longer subtitles.
+default_data_link: data/demo/subtitle_multilingual_batch2.json
+evaluation_batch: batch-2
+subtitle_evaluation: true
+default_language: en
+# Videos are hosted separately from GitHub Pages; local dev uses the prepared media links.
+subtitle_media_base: https://huggingface.co/datasets/geyang627/subtitle-translation-evaluation/resolve/e0731a937af24b26173a59636d3786b6253f32a6/
+subtitle_media_prefix: evaluation_assets/subtitle_evaluation/
+languages:
+  - { code: ar, label: Arabic, native_label: العربية }
+  - { code: en, label: English, native_label: English }
+  - { code: hi, label: Hindi, native_label: हिन्दी }
+  - { code: ka, label: Georgian, native_label: ქართული }
+  - { code: ru, label: Russian, native_label: Русский }
+  - { code: vi, label: Vietnamese, native_label: Tiếng Việt }
+instructions: |
+  Watch the clip and check the dialogue context. Use **0–100 in steps of 5**. For each clip, make your **fidelity and presentation scores reflect how the systems rank on each measure**. Give higher scores to better translations on that measure and equal scores for ties.
+
+  - **Spans.** Mark the smallest useful phrase. **Strength** rewards creative wording such as idioms, wordplay, or cultural references that preserve meaning in context. **Error** marks inaccurate or materially unnatural wording. Leave acceptable text unmarked.
+  - **Fidelity.** Judge meaning, accuracy, completeness, style, tone, and fit with the scene. Check who does what, negation, and idioms. Concise wording and other plausible readings can earn full credit.
+
+    | 0 | 5–25 | 30–55 | 60–75 | 80–95 | 100 |
+    | --- | --- | --- | --- | --- | --- |
+    | No usable meaning | Topic or details survive, main message lost | Main message clear, meaning or tone needs correction | Faithful and usable, noticeably awkward | Accurate and natural, minor polish needed | Fully accurate and natural in context |
+
+  - **Presentation.** At normal playback speed, judge length, reading time, line breaks, and sync with speech.
+
+    | 0 | 5–55 | 60–75 | 80–95 | 100 |
+    | --- | --- | --- | --- | --- |
+    | Unreadable during playback | A reading or timing problem needs fixing | Readable at normal speed, takes some effort | Easy to read, minor polish needed | Effortless to read and well timed |
+
+  - **Human reference.** Use it to understand the dialogue. It can contain errors, and a candidate may be better. Use Google Translate for another interpretation if something seems off.
+  - **Post-edit (optional).** Finish your candidate ratings first. Then combine strengths and fix errors to write a faithful, readable subtitle.
+  - Before closing, **download your annotations**. To resume, **upload that downloaded file**.
+
+evaluation_title: "Multilingual Subtitle Evaluation"

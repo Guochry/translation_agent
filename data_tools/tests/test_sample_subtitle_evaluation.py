@@ -76,6 +76,23 @@ class SubtitleSamplingTests(unittest.TestCase):
         self.assertEqual(actual, expected)
         self.assertEqual(saved_report, report)
 
+    def test_second_batch_draws_from_outside_the_first_batch(self):
+        directory = ROOT / 'public/data/demo'
+        previous = json.loads((directory / 'subtitle_multilingual.json').read_text())
+        excluded = {row['clip_id'] for row in previous}
+        expected, report = module.sample_tasks(
+            [row for row in self.pool if row['clip_id'] not in excluded],
+            count=50, seed=20261203)
+        actual = json.loads((directory / 'subtitle_multilingual_batch2.json').read_text())
+        saved_report = json.loads((directory / 'subtitle_multilingual_batch2.report.json').read_text())
+        self.assertEqual(actual, expected)
+        self.assertEqual(saved_report, {**report, 'excluded_first_batch_clip_ids': sorted(excluded)})
+        selected_ids = report['selected_clip_ids_in_movie_order']
+        self.assertEqual(len(set(selected_ids)), 50)
+        self.assertTrue(excluded.isdisjoint(selected_ids))
+        for language in report['languages']:
+            self.assertEqual([row['clip_id'] for row in actual if row['language'] == language], selected_ids)
+
 
 if __name__ == '__main__':
     unittest.main()

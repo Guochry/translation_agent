@@ -652,10 +652,12 @@ The task compares five subtitle systems (`qwen27b`, `gemma31b`, `cohere`, `gpt`,
 `translategemma27b`) on **50 selected Chinese-source clips per language**, in Arabic,
 English, Hindi, Georgian, Russian, and Vietnamese. English and Vietnamese also
 include a human-reference candidate (A–F); other languages use A–E. Candidate order
-is anonymous and deterministic per clip. The selected task contains 300
-clip/language records and 1,599 available candidate videos out of 1,600.
+is anonymous and deterministic per clip. Each batch contains 300 clip/language
+records. Batch 1 has 1,599 available candidate videos and Batch 2 has 1,598,
+out of 1,600 possible candidates per batch.
 
-Open [the subtitle evaluation](https://guochry.github.io/translation_agent/?i=templates/demo/subtitle_multilingual.yml&d=data/demo/subtitle_multilingual.json).
+Open [Subtitle Batch 1](https://guochry.github.io/translation_agent/?i=templates/demo/subtitle_multilingual.yml&d=data/demo/subtitle_multilingual.json)
+or [Subtitle Batch 2](https://guochry.github.io/translation_agent/?i=templates/demo/subtitle_multilingual_batch2.yml&d=data/demo/subtitle_multilingual_batch2.json).
 For local preview, run `npm run dev -- --host 0.0.0.0`, then open
 `http://localhost:5173/?i=templates/demo/subtitle_multilingual.yml&d=data/demo/subtitle_multilingual.json`.
 
@@ -677,7 +679,6 @@ ratings before writing optional post-edits. To measure whether post-edits improv
 on the original candidates, render them and have another annotator compare them
 under the same rubric with their origin hidden.
 
-The former three-batch task is replaced by this single selection.
 A minimum of **10 Chinese ideographs** per source is required (spaces and punctuation
 do not count). The eligible clips are ranked by source text length, excluding
 whitespace, and divided into three groups. With seed `20261119`, it randomly picks
@@ -688,12 +689,17 @@ are retained for annotation; this does not redraw a new random sample. The same
 candidates for each selected clip are retained. The seed, length ranges, and
 selected IDs are recorded in `public/data/demo/subtitle_multilingual_sample.report.json`.
 
+Batch 2 samples 50 clips from the eligible pool after excluding the 50 published
+in Batch 1. It uses seed `20261203` and the same source length weighting and movie
+order. Its clip IDs are recorded in `public/data/demo/subtitle_multilingual_batch2.report.json`.
+
 The complete 177-clip pool is kept outside the published website at
 `data_tools/datasets/subtitle_multilingual_pool.json`. To refresh and resample:
 
 ```bash
 python data_tools/prepare_subtitle_evaluation.py
 python data_tools/sample_subtitle_evaluation.py --count 80 --seed 20261119 --retain-first 50
+python data_tools/sample_subtitle_evaluation.py --batch2
 ```
 
 Preparation refreshes the pool, not the published selection; sampling writes the
