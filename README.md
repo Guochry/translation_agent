@@ -650,11 +650,11 @@ If you find our library helpful, please consider citing [**our work**](https://a
 
 The task compares five subtitle systems (`qwen27b`, `gemma31b`, `cohere`, `gpt`,
 `translategemma27b`) on **50 selected Chinese-source clips per language**, in Arabic,
-English, Hindi, Georgian, Russian, and Vietnamese. English and Vietnamese also
+English, Spanish, Hindi, Georgian, Russian, and Vietnamese. English and Vietnamese also
 include a human-reference candidate (A–F); other languages use A–E. Candidate order
-is anonymous and deterministic per clip. Each batch contains 300 clip/language
-records. Batch 1 has 1,599 available candidate videos and Batch 2 has 1,598,
-out of 1,600 possible candidates per batch.
+is anonymous and deterministic per clip. Each batch contains 350 clip/language
+records. Batch 1 has 1,849 available candidate videos and Batch 2 has 1,848,
+out of 1,850 possible candidates per batch.
 
 Open [Subtitle Batch 1](https://guochry.github.io/translation_agent/?i=templates/demo/subtitle_multilingual.yml&d=data/demo/subtitle_multilingual.json)
 or [Subtitle Batch 2](https://guochry.github.io/translation_agent/?i=templates/demo/subtitle_multilingual_batch2.yml&d=data/demo/subtitle_multilingual_batch2.json).
@@ -786,6 +786,9 @@ python data_tools/prepare_subtitle_evaluation.py
 Human-reference videos come from `runs/human_reference/en/` and
 `runs/human_reference/vi/`. Their state provenance and rendered SRT text must match
 the original dataset's `en` / `vi` reference field. No new translations are generated.
+To add Spanish to a pool that only contains the original six languages, run
+`python data_tools/prepare_subtitle_evaluation.py --append-spanish` and regenerate
+both batches with the commands above.
 
 This reads the existing run states, translated SRTs, and source dataset without
 inference calls. It writes `data_tools/datasets/subtitle_multilingual_pool.json` and makes
@@ -806,7 +809,7 @@ another subtitle-records file. Original Chinese context is retained in the JSON;
 older annotation downloads still import, with English context supplied by the
 current canonical dataset.
 
-Videos total approximately **9.21 GB**, including originals. They are excluded
+Videos total approximately **10.61 GB**, including originals. They are excluded
 from Git and the Pages artifact, and hosted in the public
 [Hugging Face media dataset](https://huggingface.co/datasets/geyang627/subtitle-translation-evaluation).
 To upload or resume after preparing the media, with a configured Hugging Face login:
@@ -816,9 +819,10 @@ python data_tools/upload_subtitle_media.py --repo-id geyang627/subtitle-translat
 ```
 
 The uploader verifies remote file hashes and resumes in batches of 250 videos to
-reduce API requests; temporary rate limits are retried automatically. Add
-`--verify-only` to check all public video hashes without uploading. Configure `subtitle_media_base`
-in `public/templates/demo/subtitle_multilingual.yml` to the dataset's
+reduce API requests; temporary rate limits are retried automatically. Use
+`--language es` to limit an upload to Spanish, or add `--verify-only` to check
+public video hashes without uploading. Configure `subtitle_media_base`
+in both subtitle templates to the dataset's
 `https://huggingface.co/datasets/OWNER/REPO/resolve/REVISION/` URL; the relative
 `original/` and model/language paths are retained. The current template pins a media
 revision so subsequent uploads cannot change videos during annotation. The app does not need a token

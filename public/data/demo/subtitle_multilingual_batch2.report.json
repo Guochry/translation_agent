@@ -95,9 +95,10 @@
     "ka",
     "ar",
     "hi",
-    "ru"
+    "ru",
+    "es"
   ],
-  "task_records": 300,
+  "task_records": 350,
   "excluded_first_batch_clip_ids": [
     "430549",
     "430552",

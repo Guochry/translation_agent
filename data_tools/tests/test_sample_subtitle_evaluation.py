@@ -22,12 +22,12 @@ class SubtitleSamplingTests(unittest.TestCase):
         self.assertEqual((selected, report), module.sample_tasks(self.pool))
         self.assertNotEqual(report['selected_clip_ids_in_movie_order'], module.sample_tasks(self.pool, seed=1)[1]['selected_clip_ids_in_movie_order'])
         self.assertEqual([s['selected_count'] for s in report['strata']], [16, 24, 40])
-        self.assertEqual(len(selected), 480)
+        self.assertEqual(len(selected), 560)
         self.assertTrue(all(module.chinese_character_count(row['source']) >= 10 for row in selected))
         reference_ids = report['selected_clip_ids_in_movie_order']
         self.assertEqual(len(set(reference_ids)), 80)
         pool_by_id = {row['id']: row for row in self.pool}
-        for language in ['en', 'vi', 'ka', 'ar', 'hi', 'ru']:
+        for language in ['en', 'vi', 'ka', 'ar', 'hi', 'ru', 'es']:
             rows = [row for row in selected if row['language'] == language]
             self.assertEqual([row['clip_id'] for row in rows], reference_ids)
             self.assertEqual([row['clip_index'] for row in rows], list(range(1, 81)))
@@ -66,7 +66,7 @@ class SubtitleSamplingTests(unittest.TestCase):
         initial, initial_report = module.sample_tasks(self.pool)
         expected, report = module.retain_first_tasks(initial, initial_report)
         self.assertEqual(expected, [row for row in initial if row['clip_index'] <= 50])
-        self.assertEqual(len(expected), 300)
+        self.assertEqual(len(expected), 350)
         self.assertEqual(report['initial_sample_count_per_language'], 80)
         self.assertEqual(report['selected_clip_ids_in_movie_order'], initial_report['selected_clip_ids_in_movie_order'][:50])
         for count in [0, 81, True]:

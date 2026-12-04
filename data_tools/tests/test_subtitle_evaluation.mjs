@@ -5,12 +5,12 @@ import { cloneSubtitleData as clone, validateSubtitleDataset, restoreSubtitleAnn
     subtitleClipRated, subtitleCandidateRated, subtitleMediaUrl, updateSubtitlePostEdit, startSubtitlePostEdit } from '../../src/assets/js/subtitle-util.js';
 import { labelRegionSpan } from '../../src/assets/js/manga-span-util.js';
 const data = JSON.parse(fs.readFileSync(new URL('../../public/data/demo/subtitle_multilingual.json', import.meta.url)));
-const languages = ['en', 'vi', 'ka', 'ar', 'hi', 'ru'];
+const languages = ['en', 'vi', 'ka', 'ar', 'hi', 'ru', 'es'];
 
-test('all 50 selected clips have consistent anonymous candidate order across six languages', () => {
+test('all 50 selected clips have consistent anonymous candidate order across seven languages', () => {
     validateSubtitleDataset(data, languages);
-    assert.equal(data.length, 50 * 6);
-    assert.equal(data.flatMap(h => h.candidates).filter(c => c.available).length, 1599);
+    assert.equal(data.length, 50 * 7);
+    assert.equal(data.flatMap(h => h.candidates).filter(c => c.available).length, 1849);
     for (const language of languages) {
         const hits = data.filter(h => h.language === language);
         assert.equal(hits.length, 50);

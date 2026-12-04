@@ -6,11 +6,12 @@ evaluation_batch: batch-2
 subtitle_evaluation: true
 default_language: en
 # Videos are hosted separately from GitHub Pages; local dev uses the prepared media links.
-subtitle_media_base: https://huggingface.co/datasets/geyang627/subtitle-translation-evaluation/resolve/e0731a937af24b26173a59636d3786b6253f32a6/
+subtitle_media_base: https://huggingface.co/datasets/geyang627/subtitle-translation-evaluation/resolve/145c79be5ecffe6a02fecf3f01b7d652643d2b78/
 subtitle_media_prefix: evaluation_assets/subtitle_evaluation/
 languages:
   - { code: ar, label: Arabic, native_label: العربية }
   - { code: en, label: English, native_label: English }
+  - { code: es, label: Spanish, native_label: Español }
   - { code: hi, label: Hindi, native_label: हिन्दी }
   - { code: ka, label: Georgian, native_label: ქართული }
   - { code: ru, label: Russian, native_label: Русский }

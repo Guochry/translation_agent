@@ -15,7 +15,7 @@ import shutil
 REPO = Path(__file__).resolve().parents[1]
 ROOT = Path('/coc/pskynet6/gguo37/agentic_translation')
 MODELS = ('qwen27b', 'gemma31b', 'cohere', 'gpt', 'translategemma27b')
-LANGUAGES = ('en', 'vi', 'ka', 'ar', 'hi', 'ru')
+LANGUAGES = ('en', 'vi', 'ka', 'ar', 'hi', 'ru', 'es')
 MEDIA_PREFIX = 'evaluation_assets/subtitle_evaluation/'
 CONTEXT_SOURCE = ROOT / 'data/monkey_king/subtitle_records.json'
 
@@ -190,6 +190,29 @@ def prepare(dataset, runs, output, media_dir, mode='link', workers=12, context_s
     return data
 
 
+def append_language(output, runs, language, media_dir, mode='link', workers=12):
+    data = json.loads(output.read_text())
+    if any(row['language'] == language for row in data):
+        raise ValueError(f'{language} already exists in {output}')
+    sources = [row for row in data if row['language'] == 'en']
+    if not sources:
+        raise ValueError(f'No English source rows in {output}')
+
+    def task(source):
+        rid = source['clip_id']
+        record = {'source_record_id': rid, 'zh_CN': source['source']}
+        candidates = [load_candidate(runs, model, language, record, media_dir, mode)
+                      for model in candidate_order(rid, language)]
+        return {**source, 'id': f'subtitle-{language}-{rid}', 'language': language,
+                'bookmark': False, 'post_edit': '', 'post_edit_origin': None, 'candidates': candidates}
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        added = list(pool.map(task, sources))
+    output.write_text(json.dumps(data + added, ensure_ascii=False, indent=2) + '\n')
+    available = sum(c['available'] for row in added for c in row['candidates'])
+    print(f'Added {len(added)} {language} tasks and {available} rendered candidates to {output}', flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--runs', type=Path, default=ROOT / 'agent/subtitle_tryout/subtitle_agent/runs')
@@ -199,8 +222,12 @@ def main():
     parser.add_argument('--media-dir', type=Path, default=REPO / MEDIA_PREFIX)
     parser.add_argument('--media-mode', choices=['link', 'copy'], default='link')
     parser.add_argument('--workers', type=int, default=12)
+    parser.add_argument('--append-spanish', action='store_true', help='Add Spanish without refreshing existing languages')
     args = parser.parse_args()
-    prepare(args.dataset, args.runs, args.output, args.media_dir, args.media_mode, args.workers, args.context_source)
+    if args.append_spanish:
+        append_language(args.output, args.runs, 'es', args.media_dir, args.media_mode, args.workers)
+    else:
+        prepare(args.dataset, args.runs, args.output, args.media_dir, args.media_mode, args.workers, args.context_source)
 
 
 if __name__ == '__main__':

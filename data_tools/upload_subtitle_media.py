@@ -64,11 +64,13 @@ def main():
     parser.add_argument('--media-dir', type=Path, default=Path(__file__).resolve().parents[1] / 'evaluation_assets/subtitle_evaluation')
     parser.add_argument('--workers', type=int, default=4)
     parser.add_argument('--batch-size', type=int, default=250)
+    parser.add_argument('--language', help='Upload or verify only the given language directory')
     parser.add_argument('--verify-only', action='store_true', help='Check every prepared video against the public dataset without uploading')
     args = parser.parse_args()
     if not get_token() and not args.verify_only:
         raise SystemExit('Log in first with: hf auth login')
-    paths = sorted(args.media_dir.rglob('*.mp4'))
+    paths = sorted(path for path in args.media_dir.rglob('*.mp4')
+                   if args.language is None or path.parent.name == args.language)
     if not paths:
         raise SystemExit('Run prepare_subtitle_evaluation.py first.')
     if args.batch_size < 1 or args.workers < 1:
