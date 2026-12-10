@@ -1,0 +1,31 @@
+template_name: demo_game_dialogue_multilingual
+template_label: Multilingual Game Dialogue Evaluation
+template_description: Evaluate translations of character dialogue from The Battle for Wesnoth.
+default_data_link: data/demo/game_dialogue_multilingual.json
+game_evaluation: true
+default_language: zh-CN
+evaluation_title: Multilingual Game Dialogue Evaluation
+languages:
+  - { code: ar, label: Arabic, native_label: العربية }
+  - { code: es, label: Spanish, native_label: Español }
+  - { code: hi, label: Hindi, native_label: हिन्दी }
+  - { code: ka, label: Georgian, native_label: ქართული }
+  - { code: ru, label: Russian, native_label: Русский }
+  - { code: vi, label: Vietnamese, native_label: Tiếng Việt }
+  - { code: zh-CN, label: Simplified Chinese, native_label: 简体中文 }
+instructions: |
+  Read the English dialogue and use the screenshot to understand the speaker and scene. Score the translated dialogue only. Use **0–100 in steps of 5** for **Fidelity**. **60** is acceptable. Rank translations for each scene, with equal scores for ties.
+
+  - **Spans**
+    - **Strength.** Highlight wording that captures the character’s voice or carries humor, wordplay, or a cultural reference naturally into your language.
+    - **Error.** Highlight wording that changes the meaning or sounds noticeably unnatural in the scene.
+    - **Unlabeled.** Leave acceptable, ordinary wording unmarked.
+  - **Fidelity.** Judge whether the line conveys the same intent naturally in context. Check who is speaking, what they mean, their tone, and whether names and game placeholders are preserved.
+
+    | 0 | 5–25 | 30–55 | 60–75 | 80–95 | 100 |
+    | --- | --- | --- | --- | --- | --- |
+    | No usable meaning | Details survive, intent lost | Intent recognizable, key error needs fixing | Meaning intact, noticeably stiff | Faithful and natural, minor polish | Meaning and character voice fit the scene naturally |
+
+  - **Flag a problem** when a highlight cannot show it, such as missing dialogue.
+  - **Post-edit (optional).** Finish rating the translations, then write an improved line.
+  - **Download** before closing and **upload** the file to resume.

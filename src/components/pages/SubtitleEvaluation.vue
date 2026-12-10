@@ -8,17 +8,21 @@ import GoogleTranslateBox from '../hitbox/GoogleTranslateBox.vue';
 import AnnotationIssue from '../hitbox/AnnotationIssue.vue';
 import SubtitlePostEdit from '../hitbox/SubtitlePostEdit.vue';
 import { BOOK_FIDELITY, bookCandidateDisplayText, bookCandidateRated, bookDisplayTitle, bookFableRated, restoreBookAnnotations, validateBookDataset } from '../../assets/js/book-util.js';
+import { GAME_FIDELITY, restoreGameAnnotations, validateGameDataset } from '../../assets/js/game-util.js';
 import { cloneSubtitleData, validateSubtitleDataset, restoreSubtitleAnnotations, resetSubtitleClip,
     subtitleClipRated, subtitleCandidateRated, subtitleRegionRated, subtitleMediaUrl, updateSubtitlePostEdit, startSubtitlePostEdit,
     SUBTITLE_FIDELITY, SUBTITLE_PRESENTATION } from '../../assets/js/subtitle-util.js';
 
 const props = defineProps({ input_data: Array, config: Object });
 const isBook = Boolean(props.config.book_evaluation);
-const itemLabel = isBook ? 'fable' : 'clip';
-const navigationLabel = isBook ? 'Fable' : 'Clip';
-const validateDataset = isBook ? validateBookDataset : validateSubtitleDataset;
-const restoreAnnotations = isBook ? restoreBookAnnotations : restoreSubtitleAnnotations;
-const itemRated = isBook ? bookFableRated : subtitleClipRated;
+const isGame = Boolean(props.config.game_evaluation);
+const textTask = isBook || isGame;
+const itemLabel = isGame ? 'screenshot' : isBook ? 'fable' : 'clip';
+const navigationLabel = itemLabel[0].toUpperCase() + itemLabel.slice(1);
+const validateDataset = isGame ? validateGameDataset : isBook ? validateBookDataset : validateSubtitleDataset;
+const restoreAnnotations = isGame ? restoreGameAnnotations : isBook ? restoreBookAnnotations : restoreSubtitleAnnotations;
+const itemRated = textTask ? bookFableRated : subtitleClipRated;
+const exportType = isGame ? 'game' : isBook ? 'book' : 'subtitle';
 const canonical = cloneSubtitleData(props.input_data);
 const rows = shallowRef(cloneSubtitleData(props.input_data));
 const dataError = ref('');
@@ -37,7 +41,13 @@ const videoVolume = ref(1);
 const uploadInput = ref(null);
 const hits = computed(() => rows.value.filter(hit => hit.language === language.value));
 const hit = computed(() => hits.value[index.value]);
-const displayTitle = computed(() => isBook && hit.value ? bookDisplayTitle(hit.value.title) : hit.value?.title);
+const displayTitle = computed(() => {
+    const title = hit.value?.title || '';
+    if (isBook) return bookDisplayTitle(title);
+    if (isGame) return title.replace(/^\d+[a-z]*_/i, '').replaceAll('_', ' ');
+    return title;
+});
+const screenshotUrl = computed(() => hit.value?.screenshot ? import.meta.env.BASE_URL + hit.value.screenshot.path : '');
 const sourceParagraphs = computed(() => hit.value?.source.split(/\n\s*\n/).map(paragraph => paragraph.replace(/\s+/g, ' ').trim()) || []);
 const candidate = computed(() => hit.value?.candidates[activeCandidate.value]);
 const candidateLabel = computed(() => `Translation ${String.fromCharCode(65 + activeCandidate.value)}`);
@@ -77,7 +87,7 @@ function resetClip() {
 }
 function candidateStatus(c) {
     if (!c.available) return 'Unavailable';
-    if (isBook ? bookCandidateRated(c) : subtitleCandidateRated(c)) return 'Fully rated';
+    if (textTask ? bookCandidateRated(c) : subtitleCandidateRated(c)) return 'Fully rated';
     if (c.translation_regions.length === 1) return 'Not rated';
     return `${c.translation_regions.filter(subtitleRegionRated).length}/${c.translation_regions.length} subtitles rated`;
 }
@@ -86,7 +96,7 @@ function download() {
     const url = URL.createObjectURL(blob);
     const anchor = document.createElement('a');
     anchor.href = url;
-    anchor.download = `${isBook ? 'book' : 'subtitle'}-annotations${props.config.evaluation_batch ? '-' + props.config.evaluation_batch : ''}-${new Date().toISOString().replace(/[:.]/g, '-')}.json`;
+    anchor.download = `${exportType}-annotations${props.config.evaluation_batch ? '-' + props.config.evaluation_batch : ''}-${new Date().toISOString().replace(/[:.]/g, '-')}.json`;
     anchor.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
     dirty.value = false;
@@ -152,7 +162,7 @@ onBeforeUnmount(() => {
         </section>
         <h1>{{ config.evaluation_title || 'Multilingual Subtitle Evaluation' }}</h1>
         <VueMarkdown class="subtitle-instructions" :source="config.instructions || ''" />
-        <p v-if="!isBook && !media(hit.original_video)" class="hosting-notice" role="status">Video hosting is pending. Use the local preview to watch and rate the videos.</p>
+        <p v-if="!textTask && !media(hit.original_video)" class="hosting-notice" role="status">Video hosting is pending. Use the local preview to watch and rate the videos.</p>
         <nav class="subtitle-navigation" :aria-label="`${navigationLabel} navigation`">
             <div>
                 <button :disabled="index === 0" :aria-label="`Previous ${itemLabel}`" @click="navigate(index - 1)">←</button>
@@ -177,7 +187,7 @@ onBeforeUnmount(() => {
                 <button @click="resetClip">Reset {{ itemLabel }}</button>
             </div>
         </div>
-        <p class="player-hint">Translations: <kbd>A</kbd> previous · <kbd>D</kbd> next. {{ isBook ? 'Fables' : 'Videos' }}: <kbd>Q</kbd> previous · <kbd>E</kbd> next.</p>
+        <p class="player-hint">Translations: <kbd>A</kbd> previous · <kbd>D</kbd> next. {{ isGame ? 'Screenshots' : isBook ? 'Fables' : 'Videos' }}: <kbd>Q</kbd> previous · <kbd>E</kbd> next.</p>
         <div class="subtitle-candidate-tabs" role="tablist" aria-label="Translation candidates">
             <button v-for="(item, position) in hit.candidates" :key="item.id" role="tab"
                 :id="`subtitle-tab-${position}`" :aria-selected="activeCandidate === position" aria-controls="subtitle-candidate-panel"
@@ -187,12 +197,18 @@ onBeforeUnmount(() => {
                 Translation {{ String.fromCharCode(65 + position) }}<small>{{ candidateStatus(item) }}</small>
             </button>
         </div>
-        <GoogleTranslateBox v-if="!isBook" :language="language" :languages="config.languages" :source="hit.source" />
-        <div v-if="isBook" class="book-workspace">
+        <GoogleTranslateBox v-if="!textTask" :language="language" :languages="config.languages" :source="hit.source" />
+        <div v-if="textTask" class="book-workspace" :class="{ 'game-workspace': isGame }">
             <section class="book-source" aria-label="English source" lang="en">
-                <h3>English source</h3>
-                <h4 class="book-source-title">{{ displayTitle }}</h4>
+                <h3>{{ isGame ? 'English dialogue' : 'English source' }}</h3>
+                <h4 v-if="!isGame || hit.speaker" class="book-source-title">{{ isGame ? hit.speaker : displayTitle }}</h4>
                 <p v-for="(paragraph, position) in sourceParagraphs" :key="position">{{ paragraph }}</p>
+                <a v-if="isGame" class="game-screenshot" :href="screenshotUrl" target="_blank" rel="noopener"
+                    aria-label="Open full-size original screenshot">
+                    <img :key="screenshotUrl" :src="screenshotUrl" :width="hit.screenshot.width" :height="hit.screenshot.height"
+                        :alt="`Original English screenshot for ${displayTitle}`" />
+                    <span>Open full-size screenshot</span>
+                </a>
             </section>
             <section class="annotation-column book-translation" :key="`${hit.id}-${candidate.id}`"
                 id="subtitle-candidate-panel" role="tabpanel" :aria-labelledby="`subtitle-tab-${activeCandidate}`">
@@ -201,12 +217,12 @@ onBeforeUnmount(() => {
                     <MangaSpanLegend v-model="spanCategory" />
                     <MangaTextRegion :region="candidate.translation_regions[0]" :region_index="0" :update_region="updateRegion"
                         :language="language" :span_category="spanCategory" hide_heading
-                        :display_target="bookCandidateDisplayText(candidate)"
-                        :fidelity_definition="BOOK_FIDELITY" :hide_presentation="true" />
+                        :display_target="isBook ? bookCandidateDisplayText(candidate) : undefined"
+                        :fidelity_definition="isGame ? GAME_FIDELITY : BOOK_FIDELITY" :hide_presentation="true" />
                     <AnnotationIssue :model-value="candidate.annotation_issue"
                         @update:model-value="issue => replaceCandidate({ ...candidate, annotation_issue: issue })" />
                 </template>
-                <p v-else class="unavailable">This system has no output for this fable in this language.</p>
+                <p v-else class="unavailable">This system has no output for this {{ itemLabel }} in this language.</p>
             </section>
         </div>
         <div v-else class="subtitle-workspace">
@@ -252,7 +268,7 @@ onBeforeUnmount(() => {
             </aside>
         </div>
         <SubtitlePostEdit :key="hit.id" :model-value="hit.post_edit || ''" :origin="hit.post_edit_origin" :language="language" :language-label="languageName(language)"
-            :candidates="hit.candidates" :text-type="isBook ? 'version of the fable' : 'subtitle'"
+            :candidates="hit.candidates" :text-type="isGame ? 'version of the dialogue' : isBook ? 'version of the fable' : 'subtitle'"
             :display-candidate-text="isBook ? bookCandidateDisplayText : undefined" @update:model-value="text => replaceHit(updateSubtitlePostEdit(hit, text))"
             @start-from="id => replaceHit(startSubtitlePostEdit(hit, id))" />
     </div>
@@ -291,6 +307,9 @@ small { color: #586270; font-weight: 400; font-size: .78rem; }
 .subtitle-candidate-tabs button { flex: 1 1 100px; }
 .subtitle-workspace { display: grid; grid-template-columns: minmax(210px, .8fr) minmax(0, 2.3fr) minmax(290px, 1.1fr); gap: 1rem; align-items: start; }
 .book-workspace { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: start; }
+.game-workspace { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+.game-screenshot { display: block; font-size: .85rem; }
+.game-screenshot img { display: block; width: 100%; height: auto; margin: .65rem 0 .35rem; border-radius: 4px; }
 .book-source { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); overflow: auto; border: 1px solid #dbe0e8; border-radius: 6px; padding: 1rem; }
 .book-source-title { margin: 0 0 .6rem; font-size: 1.05rem; color: inherit; overflow-wrap: anywhere; }
 .book-source p { margin: .6rem 0; overflow-wrap: anywhere; }
@@ -312,7 +331,7 @@ small { color: #586270; font-weight: 400; font-size: .78rem; }
 @media (max-width: 1150px) { .subtitle-workspace { grid-template-columns: minmax(180px, .7fr) minmax(0, 1.5fr) minmax(265px, 1fr); gap: .7rem; } }
 @media (max-width: 850px) {
     .subtitle-workspace { grid-template-columns: 1fr; }
-    .book-workspace { grid-template-columns: minmax(0, 1fr); }
+    .book-workspace, .game-workspace { grid-template-columns: minmax(0, 1fr); }
     .book-source { position: static; max-height: none; }
     .reference-column, .translated-column, .annotation-column { position: static; max-height: none; overflow: visible; }
     .translated-column { grid-row: 1; }

@@ -73,15 +73,19 @@ export function restoreBookAnnotations(canonical, saved) {
 }
 
 export function validateBookDataset(data, languages) {
+    validateTextDataset(data, languages, 'book_evaluation', 'book', 'fables');
+}
+
+export function validateTextDataset(data, languages, taskType, label, itemType) {
     const hasText = value => typeof value === 'string' && !!value.trim();
-    if (!Array.isArray(data) || !data.length) throw new Error('No book tasks found.');
+    if (!Array.isArray(data) || !data.length) throw new Error(`No ${label} tasks found.`);
     const ids = new Set();
     for (const hit of data) {
-        if (hit?.task_type !== 'book_evaluation' || hit.schema_version !== 1
+        if (hit?.task_type !== taskType || hit.schema_version !== 1
             || !hasText(hit.id) || ids.has(hit.id) || !languages.includes(hit.language)
             || hit.source_language !== 'en' || !hasText(hit.title) || !hasText(hit.source)
             || !Array.isArray(hit.candidates) || !hit.candidates.some(candidate => candidate?.available))
-            throw new Error('Invalid book task or duplicate ID.');
+            throw new Error(`Invalid ${label} task or duplicate ID.`);
         ids.add(hit.id);
         const candidateIds = new Set();
         for (const candidate of hit.candidates) {
@@ -89,9 +93,9 @@ export function validateBookDataset(data, languages) {
                 || !Array.isArray(candidate.translation_regions)
                 || candidate.translation_regions.length !== Number(candidate.available)
                 || candidate.translation_regions.some(region => !hasText(region?.id) || !hasText(region.target)))
-                throw new Error('Invalid book translation candidate.');
+                throw new Error(`Invalid ${label} translation candidate.`);
             candidateIds.add(candidate.id);
         }
     }
-    for (const language of languages) if (!data.some(hit => hit.language === language)) throw new Error(`No fables for language ${language}.`);
+    for (const language of languages) if (!data.some(hit => hit.language === language)) throw new Error(`No ${itemType} for language ${language}.`);
 }

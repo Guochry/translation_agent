@@ -108,7 +108,7 @@ export function restoreTranslationAnnotations(canonical, saved, fingerprint, tas
         try { matches = fingerprint(hit) === fingerprint(expected); } catch { /* incomplete upload */ }
         if (!matches) throw new Error(task === 'subtitle'
             ? 'The file belongs to different subtitle content, video version, or candidate order.'
-            : 'The file belongs to different book content or candidate order.');
+            : `The file belongs to different ${task} content or candidate order.`);
         const result = cloneSubtitleData(expected);
         if (Object.hasOwn(hit, 'post_edit') && typeof hit.post_edit !== 'string') throw new Error('Post-edit must be text.');
         result.post_edit = hit.post_edit ?? '';
@@ -160,7 +160,7 @@ export function resetSubtitleClip(hit) {
         candidate.annotation_issue = null;
         for (const region of candidate.translation_regions) {
             region.quality_score = null;
-            if (hit.task_type !== 'book_evaluation') region.presentation_score = null;
+            if (hit.task_type === 'subtitle_evaluation') region.presentation_score = null;
             region.edits = [];
         }
     }

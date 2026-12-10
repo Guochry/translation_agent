@@ -854,3 +854,17 @@ source order. It reads model outputs from `runs/unwrapped`, checks the source
 dataset hash, and joins outputs by their original story index. It retains
 missing outputs as unavailable and keeps the model order for each story
 across languages.
+
+### Multilingual game dialogue evaluation
+
+[Open the game dialogue evaluation](https://guochry.github.io/translation_agent/?i=templates/demo/game_dialogue_multilingual.yml&d=data/demo/game_dialogue_multilingual.json).
+The task uses the same 50 English Wesnoth dialogue screenshots across Arabic,
+Spanish, Hindi, Georgian, Russian, Vietnamese, and Simplified Chinese. Annotators
+compare five anonymous translations per screenshot using Fidelity and text spans.
+A/D switch translations and Q/E switch screenshots.
+
+Regenerate with `python data_tools/prepare_game_evaluation.py` (requires Pillow).
+This matches dialogue runs to the original screenshot index using the index
+checksum and record IDs, then samples complete, single-screenshot dialogue
+records with seed `20261210`. The original screenshots are converted to WebP
+at their original dimensions and served from the site.
