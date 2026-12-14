@@ -31,19 +31,23 @@
         message.textContent = "Open this link in a recent version of Chrome, Edge, Firefox, or Safari.";
         return;
       }
-      message.textContent = "Loading 15 review items…";
+      message.textContent = "Loading translations for 15 sources…";
       bar.hidden = false;
       try {
-        const response = await fetch('./session.bin?ui=en');
-        if (!response.ok) throw Error();
-        const data = new Uint8Array(await response.arrayBuffer());
         const raw = atob(fragment.replaceAll('-', '+').replaceAll('_', '/') + '=');
         const bytes = Uint8Array.from(raw, c => c.charCodeAt(0));
         const key = await crypto.subtle.importKey('raw', bytes, 'AES-GCM', false, ['decrypt']);
-        const zip = await crypto.subtle.decrypt({name:'AES-GCM', iv:data.slice(0,12)}, key, data.subarray(12));
+        async function readEncrypted(url, signal) {
+          const response = await fetch(url, {signal});
+          if (!response.ok) throw Error();
+          const data = new Uint8Array(await response.arrayBuffer());
+          return crypto.subtle.decrypt({name:'AES-GCM', iv:data.slice(0,12)}, key, data.subarray(12));
+        }
+        const zip = await readEncrypted('./session.bin?ui=all');
         const stream = new Blob([zip]).stream().pipeThrough(new DecompressionStream('gzip'));
         const html = await new Response(stream).text();
         document.open();
+        window.readReviewMedia = readEncrypted;
         document.write(html);
         document.close();
       } catch {
