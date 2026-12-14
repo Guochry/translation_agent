@@ -121,9 +121,12 @@ export default {
             data[this.current_hit - 1].candidates[index] = _.cloneDeep(candidate)
             this.set_hits_data(data)
         },
-        update_manga_post_edit({ post_edit, post_edit_origin }) {
+        update_manga_post_edit({ post_edit, post_edit_origin, post_edit_regions, post_edit_previous }) {
             const data = this.hits_data.slice()
-            data[this.current_hit - 1] = { ...this.current_example, post_edit, post_edit_origin }
+            const next = { ...this.current_example, post_edit, post_edit_origin }
+            if (post_edit_regions) next.post_edit_regions = post_edit_regions
+            if (post_edit_previous) next.post_edit_previous = post_edit_previous
+            data[this.current_hit - 1] = next
             this.set_hits_data(data)
         },
         update_translation_region(index, region) {

@@ -79,6 +79,7 @@ export default {
                 </li>
             </ul>
         </div>
+        <slot />
     </article>
 </template>
 

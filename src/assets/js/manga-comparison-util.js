@@ -2,6 +2,7 @@ import { isValidScore, scoreField } from './score-util.js';
 import { isValidTranslationQuality, isRegionRated } from './manga-util.js';
 import { validAnnotationIssue } from './annotation-issue-util.js';
 import { postEditOrigin } from './subtitle-util.js';
+import { mangaPostEditDraft, mangaPostEditRows } from './manga-post-edit-util.js';
 
 export function comparisonRated(hit, scores) {
     if (!Array.isArray(hit?.candidates)) return false;
@@ -29,6 +30,8 @@ export function normalizeComparison(hit, scores) {
 export function resetComparison(hit, scores) {
     delete hit.post_edit;
     delete hit.post_edit_origin;
+    delete hit.post_edit_regions;
+    delete hit.post_edit_previous;
     for (const candidate of hit.candidates || []) {
         delete candidate.annotation_issue;
         for (const score of scores) candidate[scoreField(score)] = null;
@@ -63,7 +66,14 @@ export function restoreComparisonAnnotations(expected, saved, scores) {
     for (const field of ['bookmark', 'comment']) {
         if (Object.hasOwn(saved, field)) result[field] = saved[field];
     }
-    if (Object.hasOwn(saved, 'post_edit')) {
+    if (Object.hasOwn(saved, 'post_edit_regions')) {
+        Object.assign(result, mangaPostEditDraft(mangaPostEditRows(expected), saved.post_edit_regions));
+        if (saved.post_edit_previous != null) {
+            const { text, origin } = saved.post_edit_previous;
+            if (typeof text !== 'string') throw new Error('Previous post-edit must be text.');
+            result.post_edit_previous = { text, origin: postEditOrigin(expected, text, origin) };
+        }
+    } else if (Object.hasOwn(saved, 'post_edit')) {
         if (typeof saved.post_edit !== 'string') throw new Error('Post-edit must be text.');
         result.post_edit = saved.post_edit;
         result.post_edit_origin = postEditOrigin(expected, saved.post_edit, saved.post_edit_origin);

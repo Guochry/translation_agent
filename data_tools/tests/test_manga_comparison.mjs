@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { comparisonRated, normalizeComparison, resetComparison, restoreComparisonAnnotations } from '../../src/assets/js/manga-comparison-util.js';
 import { startSubtitlePostEdit, updateSubtitlePostEdit } from '../../src/assets/js/subtitle-util.js';
+import { mangaPostEditDraft, mangaPostEditRows } from '../../src/assets/js/manga-post-edit-util.js';
 
 const scores = ['fidelity_score', 'presentation_score'].map(name => ({ name, min: 0, max: 100, step: 5 }));
 const makeHit = () => ({ candidates: ['agent', 'baseline'].map(id => ({ id, fidelity_score: 0, presentation_score: 100,
@@ -79,4 +80,31 @@ test('optional page post-edit round-trips with the starting translation and clea
     resetComparison(restored, scores);
     assert.equal(restored.post_edit, undefined);
     assert.equal(restored.post_edit_origin, undefined);
+});
+
+test('mixed region drafts follow Japanese reference order and retain only matched provenance', () => {
+    const expected = makeHit();
+    expected.reference_texts_ja = ['一', '二'];
+    expected.candidates[0].translation_regions = ['二', '一'].map((source, i) => ({
+        id: `exact-${i}`, source, source_alignment: 'exact_annotation', target: `Exact ${source}`,
+    }));
+    expected.candidates[1].translation_regions = [
+        { id: 'combined', source: '一\n二', source_alignment: 'matched', source_reference_indices: [0, 1], target: 'Combined' },
+        { id: 'second', source: '二', source_alignment: 'matched', source_reference_indices: [1], target: 'Second' },
+    ];
+    const rows = mangaPostEditRows(expected);
+    assert.deepEqual(rows.map(row => row.options.map(option => option.region_id)), [['exact-1'], ['exact-0', 'second']]);
+    const saved = { ...expected, ...mangaPostEditDraft(rows, [
+        { source_id: rows[1].id, text: 'Revised second', origin: rows[1].options[1] },
+        { source_id: rows[0].id, text: 'Revised first', origin: rows[0].options[0] },
+    ]), post_edit_previous: { text: 'Old single draft', origin: { type: 'manual' } } };
+    const restored = restoreComparisonAnnotations(expected, saved, scores);
+    assert.equal(restored.post_edit, 'Revised first\nRevised second');
+    assert.deepEqual(restored.post_edit_regions.map(entry => entry.origin.region_id), ['exact-1', 'second']);
+    assert.deepEqual(restored.post_edit_previous, saved.post_edit_previous);
+    saved.post_edit_regions[0].origin.region_id = 'combined';
+    assert.throws(() => restoreComparisonAnnotations(expected, saved, scores), /does not match this region/);
+    resetComparison(restored, scores);
+    assert.equal(restored.post_edit_regions, undefined);
+    assert.equal(restored.post_edit_previous, undefined);
 });

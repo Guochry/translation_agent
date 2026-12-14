@@ -6,6 +6,8 @@ import OverallScore from '../common/OverallScore.vue';
 import MangaTextRegion from './MangaTextRegion.vue';
 import AnnotationIssue from './AnnotationIssue.vue';
 import SubtitlePostEdit from './SubtitlePostEdit.vue';
+import MangaPostEdit from './MangaPostEdit.vue';
+import { mangaPostEditRows } from '../../assets/js/manga-post-edit-util.js';
 import { startSubtitlePostEdit, updateSubtitlePostEdit } from '../../assets/js/subtitle-util.js';
 </script>
 <script>
@@ -23,7 +25,16 @@ export default {
             return [{ label: 'Original Japanese', image: this.hit.original_image },
                 ...visible]
         },
-        active_candidate() { return this.candidates[this.active] }
+        active_candidate() { return this.candidates[this.active] },
+        post_edit_rows() { return this.config?.manga_post_edit ? mangaPostEditRows(this.hit) : [] },
+        post_edit_lines() {
+            const result = new Map();
+            for (const row of this.post_edit_rows) {
+                const option = row.options.find(option => option.candidate_id === this.active_candidate?.id);
+                if (option) result.set(option.region_id, { row, option });
+            }
+            return result;
+        }
     },
     watch: { active() { this.image_errors = {} } },
     mounted() {
@@ -57,6 +68,14 @@ export default {
         update_score(index, data) { this.update_candidate(index, data[0]) },
         edit_draft(text) { this.update_post_edit(updateSubtitlePostEdit(this.hit, text)) },
         start_draft(id) { this.update_post_edit(startSubtitlePostEdit(this.hit, id)) },
+        use_region(id) {
+            const { row, option } = this.post_edit_lines.get(id);
+            this.$refs.post_edit.useFromRatings(row, option);
+        },
+        region_has_draft(id) {
+            const sourceId = this.post_edit_lines.get(id)?.row.id;
+            return (this.hit.post_edit_regions || []).some(entry => entry.source_id === sourceId && entry.text.trim());
+        },
         update_region(index, region) {
             const candidate = JSON.parse(JSON.stringify(this.active_candidate))
             if (candidate.translation_regions[index]?.id !== region.id) return
@@ -116,12 +135,18 @@ export default {
                     <MangaSpanLegend v-model="span_category" />
                     <p v-if="!active_candidate.translation_regions?.length">No translation text for this page.</p>
                     <MangaTextRegion v-for="(region, index) in active_candidate.translation_regions || []" :key="region.id"
-                        :region="region" :region_index="index" :span_category="span_category" :language="hit.language" :update_region="update_region" />
+                        :region="region" :region_index="index" :span_category="span_category" :language="hit.language" :update_region="update_region">
+                        <button v-if="post_edit_lines.has(region.id)" type="button" class="use-post-edit" @click="use_region(region.id)">
+                            {{ region_has_draft(region.id) ? 'Go to post-edit draft' : 'Use in post-edit' }}
+                        </button>
+                    </MangaTextRegion>
                     </template>
                 </div>
             </aside>
         </div>
-        <SubtitlePostEdit v-if="config?.manga_post_edit" :model-value="hit.post_edit || ''"
+        <MangaPostEdit v-if="post_edit_rows.length" ref="post_edit" :hit="hit" :rows="post_edit_rows"
+            @update="update_post_edit" />
+        <SubtitlePostEdit v-else-if="config?.manga_post_edit" :model-value="hit.post_edit || ''"
             :origin="hit.post_edit_origin" :language="hit.language"
             :language-label="config.languages.find(language => language.code === hit.language)?.label"
             :candidates="candidates" text-type="version of the page dialogue"
@@ -130,6 +155,7 @@ export default {
 </template>
 <style scoped>
 .candidate-shortcuts { font-size: .85rem; color: #555; margin: 0 0 .75rem; }
+.use-post-edit { margin-top: .4rem; font-size: .8rem; }
 .pair-heading { display: flex; align-items: baseline; gap: 1rem; margin-bottom: 1rem; }
 .pair-heading h2 { margin: 0; font-size: 1.3rem; }
 .pair-workspace { display: grid; grid-template-columns: minmax(240px, 1fr) minmax(0, 2fr); gap: 1rem; align-items: start; }
