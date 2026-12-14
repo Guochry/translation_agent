@@ -18,6 +18,7 @@ languages:
   - { code: vi, label: Vietnamese, native_label: Tiếng Việt }
   - { code: zh, label: Simplified Chinese, native_label: 简体中文 }
 manga_text_evaluation: true
+manga_post_edit: true
 edits: []
 
 interface_text:
@@ -36,7 +37,14 @@ instructions: |
   - **Spans:** Choose a label, then highlight translated words: **Strength** = effective, meaning-preserving creative choices in the target language, such as idioms, wordplay, or cultural references; **Error** = inaccurate or unnatural wording. **Okay** = acceptable—leave it unmarked.
   - **Region fidelity:** Translation meaning, accuracy, completeness, style, tone, and naturalness compared with Japanese.
   - **Region presentation:** Visual readability in the image: font, size, text length, spacing, and balloon fit.
-  - **Page scores:** **Fidelity** = overall translation quality of the page’s text; **Presentation** = overall visual readability, lettering, layout, and style.
+  - **Page scores:** Apply the same two scales to the full page. For Fidelity, judge the meaning and flow of the exchange. For Presentation, judge readability, lettering, and visual flow.
+
+    | Score | 0 | 5–25 | 30–55 | 60–75 | 80–95 | 100 |
+    | --- | --- | --- | --- | --- | --- | --- |
+    | **Fidelity** | No usable meaning | Fragments survive | Main idea recognizable, key error needs fixing | Faithful and usable, but stiff | Accurate and natural, minor polish | Meaning, tone, and voice come through |
+    | **Presentation** | Unreadable | Most text hard to read | Readable in places, layout or lettering needs fixing | Readable, with some crowding or unevenness | Clear and well laid out, minor polish | Effortless to read and fits the artwork |
+
+  - **Post-edit (optional):** After rating the translations, write an improved version of the page’s dialogue. Keep it in reading order, with a new line for each text region.
   - Before closing the website, **download your annotations**. To resume next time, **upload that downloaded file**.
 
 scores:

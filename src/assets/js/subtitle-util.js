@@ -10,7 +10,7 @@ export const subtitleCandidateRated = candidate => candidate.available !== false
     && candidate.translation_regions.every(subtitleRegionRated);
 export const subtitleClipRated = hit => hit.candidates.some(c => c.available !== false) && hit.candidates.filter(c => c.available !== false).every(subtitleCandidateRated);
 
-function postEditOrigin(hit, text, origin) {
+export function postEditOrigin(hit, text, origin) {
     if (!text.trim()) return null;
     // An older draft has no reliable starting-point information.
     if (origin == null) return { type: 'unknown' };
@@ -33,7 +33,7 @@ export function startSubtitlePostEdit(hit, candidateId) {
     if ((hit.post_edit || '').trim()) return hit;
     const index = hit.candidates.findIndex(candidate => candidate.id === candidateId && candidate.available !== false);
     if (index < 0) throw new Error('Translation candidate is unavailable.');
-    const text = hit.candidates[index].translation_regions.map(region => region.target).join('\n');
+    const text = (hit.candidates[index].translation_regions || []).map(region => region.target).join('\n');
     return { ...hit, post_edit: text, post_edit_origin: postEditOrigin(hit, text,
         { type: 'candidate', candidate_id: candidateId, candidate_label: `Translation ${String.fromCharCode(65 + index)}` }) };
 }

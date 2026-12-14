@@ -5,10 +5,12 @@ import MangaSpanLegend from './MangaSpanLegend.vue';
 import OverallScore from '../common/OverallScore.vue';
 import MangaTextRegion from './MangaTextRegion.vue';
 import AnnotationIssue from './AnnotationIssue.vue';
+import SubtitlePostEdit from './SubtitlePostEdit.vue';
+import { startSubtitlePostEdit, updateSubtitlePostEdit } from '../../assets/js/subtitle-util.js';
 </script>
 <script>
 export default {
-    props: ['hit', 'scores', 'update_candidate', 'config'],
+    props: ['hit', 'scores', 'update_candidate', 'update_post_edit', 'config'],
     data() {
         return { span_category: 'error', active: 0, image_errors: {}, uid: this.$.uid }
     },
@@ -53,6 +55,8 @@ export default {
                 useExternal: import.meta.env.PROD })
         },
         update_score(index, data) { this.update_candidate(index, data[0]) },
+        edit_draft(text) { this.update_post_edit(updateSubtitlePostEdit(this.hit, text)) },
+        start_draft(id) { this.update_post_edit(startSubtitlePostEdit(this.hit, id)) },
         update_region(index, region) {
             const candidate = JSON.parse(JSON.stringify(this.active_candidate))
             if (candidate.translation_regions[index]?.id !== region.id) return
@@ -117,6 +121,11 @@ export default {
                 </div>
             </aside>
         </div>
+        <SubtitlePostEdit v-if="config?.manga_post_edit" :model-value="hit.post_edit || ''"
+            :origin="hit.post_edit_origin" :language="hit.language"
+            :language-label="config.languages.find(language => language.code === hit.language)?.label"
+            :candidates="candidates" text-type="version of the page dialogue"
+            @update:model-value="edit_draft" @start-from="start_draft" />
     </section>
 </template>
 <style scoped>

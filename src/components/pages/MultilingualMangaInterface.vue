@@ -71,8 +71,9 @@ export default {
                 validateMultilingualData(data, this.canonical, this.languages.map(language => language.code));
                 // Import annotations onto canonical content; partial-language exports merge safely.
                 const imported = new Map(data.map(hit => [hit.id, hit]));
+                const nextResults = { ...this.results };
                 for (const language of this.languages) {
-                    this.results[language.code] = this.results[language.code].map(current => {
+                    nextResults[language.code] = this.results[language.code].map(current => {
                         const saved = imported.get(current.id);
                         if (!saved) return current;
                         const canonical = this.canonical.find(hit => hit.id === saved.id);
@@ -89,6 +90,7 @@ export default {
                         return normalizeMultilingualScores(result, this.config);
                     });
                 }
+                this.results = nextResults;
                 const code = data.some(hit => hit.language === this.active_language) ? this.active_language : data[0].language;
                 this.active_language = null;
                 this.current_hit = 1;

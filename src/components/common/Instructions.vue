@@ -26,7 +26,7 @@ export default {
 
 <template>
   <main>
-    <section v-if="config.instructions && config.prepend_instructions">
+    <section v-if="config.instructions && config.prepend_instructions" :class="{ 'manga-score-guide': config.manga_post_edit }">
         <vue-markdown :source=config.instructions :options="options" class="mt0 mb0" />
         <br /><hr /><br />
     </section>
@@ -37,3 +37,11 @@ export default {
     </section>
   </main>
 </template>
+
+<style scoped>
+.manga-score-guide :deep(table) { display: block; overflow-x: auto; border-collapse: collapse; margin: .5rem 0; }
+.manga-score-guide :deep(th),
+.manga-score-guide :deep(td) { border-bottom: 1px solid #dbe0e8; padding: .25rem .5rem; text-align: left; vertical-align: top; }
+.manga-score-guide :deep(th) { white-space: nowrap; }
+.manga-score-guide :deep(td:not(:first-child)) { min-width: 6rem; }
+</style>

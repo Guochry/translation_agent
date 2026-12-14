@@ -121,6 +121,11 @@ export default {
             data[this.current_hit - 1].candidates[index] = _.cloneDeep(candidate)
             this.set_hits_data(data)
         },
+        update_manga_post_edit({ post_edit, post_edit_origin }) {
+            const data = this.hits_data.slice()
+            data[this.current_hit - 1] = { ...this.current_example, post_edit, post_edit_origin }
+            this.set_hits_data(data)
+        },
         update_translation_region(index, region) {
             const current = this.current_example?.translation_regions?.[index]
             if (!current || current.id !== region.id || current.target !== region.target) return
@@ -412,6 +417,7 @@ export default {
                     :scores="score_definitions"
                     :config="config"
                     :update_candidate="update_candidate"
+                    :update_post_edit="update_manga_post_edit"
                 />
                 <MangaComparison
                     v-else-if="config.manga_evaluation && current_example"

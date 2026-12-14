@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { comparisonRated, normalizeComparison, resetComparison, restoreComparisonAnnotations } from '../../src/assets/js/manga-comparison-util.js';
+import { startSubtitlePostEdit, updateSubtitlePostEdit } from '../../src/assets/js/subtitle-util.js';
 
 const scores = ['fidelity_score', 'presentation_score'].map(name => ({ name, min: 0, max: 100, step: 5 }));
 const makeHit = () => ({ candidates: ['agent', 'baseline'].map(id => ({ id, fidelity_score: 0, presentation_score: 100,
@@ -64,4 +65,18 @@ test('optional issue flags restore on the matching translation and clear on page
     assert.equal(comparisonRated(restored, scores), true);
     resetComparison(restored, scores);
     assert.equal(restored.candidates[1].annotation_issue, undefined);
+});
+
+test('optional page post-edit round-trips with the starting translation and clears on reset', () => {
+    const expected = makeHit();
+    const saved = updateSubtitlePostEdit(startSubtitlePostEdit(makeHit(), 'baseline'), 'Better dialogue');
+    const restored = restoreComparisonAnnotations(expected, saved, scores);
+    assert.equal(restored.post_edit, 'Better dialogue');
+    assert.deepEqual(restored.post_edit_origin,
+        { type: 'candidate', candidate_id: 'baseline', candidate_label: 'Translation B' });
+    assert.equal(comparisonRated(restored, scores), true);
+    assert.equal(restoreComparisonAnnotations(expected, makeHit(), scores).post_edit, undefined);
+    resetComparison(restored, scores);
+    assert.equal(restored.post_edit, undefined);
+    assert.equal(restored.post_edit_origin, undefined);
 });
