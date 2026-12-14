@@ -135,7 +135,8 @@ export default {
                     <MangaSpanLegend v-model="span_category" />
                     <p v-if="!active_candidate.translation_regions?.length">No translation text for this page.</p>
                     <MangaTextRegion v-for="(region, index) in active_candidate.translation_regions || []" :key="region.id"
-                        :region="region" :region_index="index" :span_category="span_category" :language="hit.language" :update_region="update_region">
+                        :region="region" :region_index="index" :span_category="span_category" :language="hit.language"
+                        :hide_heading="config?.manga_post_edit" :update_region="update_region">
                         <button v-if="post_edit_lines.has(region.id)" type="button" class="use-post-edit" @click="use_region(region.id)">
                             {{ region_has_draft(region.id) ? 'Go to post-edit draft' : 'Use in post-edit' }}
                         </button>

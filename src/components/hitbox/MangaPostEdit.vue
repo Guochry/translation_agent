@@ -79,7 +79,7 @@ defineExpose({ useFromRatings });
         </details>
         <ol class="post-edit-lines">
             <li v-for="(row, index) in rows" :key="row.id" class="manga-post-edit-line">
-                <div class="line-heading"><strong>{{ index + 1 }}</strong> <span lang="ja">{{ row.source }}</span></div>
+                <div class="line-heading" lang="ja">{{ row.source }}</div>
                 <label>Draft
                     <textarea :value="draft.get(row.id)?.text || ''" :lang="hit.language" dir="auto" rows="2"
                         :aria-label="`Post-edit region ${index + 1}`" @input="setLine(row, $event.target.value)" />
@@ -117,7 +117,6 @@ label { display: grid; gap: .25rem; font-size: .85rem; font-weight: 600; }
 .post-edit-lines, .line-options { list-style: none; padding: 0; margin: .65rem 0; display: grid; gap: .5rem; }
 .manga-post-edit-line { padding: .55rem .7rem; border: 1px solid #dbe0e8; border-radius: 4px; background: white; }
 .line-heading { margin-bottom: .35rem; overflow-wrap: anywhere; }
-.line-heading strong { margin-right: .45rem; color: #586270; }
 textarea { width: 100%; box-sizing: border-box; resize: vertical; font: inherit; font-weight: normal; padding: .35rem .5rem; }
 .line-actions { margin-top: .35rem; }
 button, select { border: 1px solid #b7bec9; border-radius: 4px; background: white; color: inherit; padding: .3rem .5rem; font: inherit; font-size: .85rem; cursor: pointer; }
