@@ -96,9 +96,10 @@
     "ar",
     "hi",
     "ru",
-    "es"
+    "es",
+    "tr"
   ],
-  "task_records": 350,
+  "task_records": 400,
   "initial_sample_count_per_language": 80,
   "initial_sample_clip_ids_in_movie_order": [
     "430549",

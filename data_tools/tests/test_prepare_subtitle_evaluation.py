@@ -1,4 +1,5 @@
 import importlib.util
+import json
 from pathlib import Path
 import tempfile
 import unittest
@@ -61,7 +62,6 @@ class SubtitlePackagingTests(unittest.TestCase):
             self.assertEqual(target.read_bytes(), source.read_bytes())
 
     def test_human_reference_order_and_render_provenance(self):
-        import json
         en = module.candidate_order('430711', 'en')
         self.assertEqual(en, module.candidate_order('430711', 'vi'))
         self.assertEqual([model for model in en if model != 'human_reference'], module.candidate_order('430711', 'ar'))
@@ -86,6 +86,28 @@ class SubtitlePackagingTests(unittest.TestCase):
             (folder / 'state.json').write_text(json.dumps(state))
             with self.assertRaises(ValueError):
                 module.load_candidate(root / 'runs', 'human_reference', 'en', record, root / 'media', 'link')
+
+    def test_turkish_skips_missing_and_blank_responses_and_accepts_recovery(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            pool = root / 'pool.json'
+            source = {'language': 'en', 'clip_id': '1', 'source': '你好'}
+            pool.write_text(json.dumps([source]))
+            for model in ['gpt', 'qwen27b', 'cohere']:
+                folder = root / 'runs' / model / 'tr/1'
+                folder.mkdir(parents=True)
+                (folder / 'state.json').write_text(json.dumps({
+                    'record_id': '1', 'status': 'completed', 'translation': 'Merhaba.'}))
+                if model == 'qwen27b':
+                    (folder / 'response.json').write_text(json.dumps({'text': '  '}))
+                if model == 'cohere':
+                    (folder / 'response.recovered.json').write_text(json.dumps({'text': 'Merhaba.'}))
+                    (folder / 'translated.mp4').write_bytes(b'video')
+                    (folder / 'translation.srt').write_text('1\n00:00:00,000 --> 00:00:01,000\nMerhaba.\n')
+            module.append_language(pool, root / 'runs', 'tr', root / 'media')
+            original, turkish = json.loads(pool.read_text())
+            self.assertEqual(original, source)
+            self.assertEqual([c['id'] for c in turkish['candidates']], ['cohere'])
 
     def test_candidate_order_deterministic(self):
         self.assertEqual(module.candidate_order('430711'), module.candidate_order('430711'))

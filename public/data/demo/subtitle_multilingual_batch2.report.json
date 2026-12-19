@@ -96,9 +96,10 @@
     "ar",
     "hi",
     "ru",
-    "es"
+    "es",
+    "tr"
   ],
-  "task_records": 350,
+  "task_records": 400,
   "excluded_first_batch_clip_ids": [
     "430549",
     "430552",

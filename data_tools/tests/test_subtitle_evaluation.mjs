@@ -5,23 +5,37 @@ import { cloneSubtitleData as clone, validateSubtitleDataset, restoreSubtitleAnn
     subtitleClipRated, subtitleCandidateRated, subtitleMediaUrl, updateSubtitlePostEdit, startSubtitlePostEdit } from '../../src/assets/js/subtitle-util.js';
 import { labelRegionSpan } from '../../src/assets/js/manga-span-util.js';
 const data = JSON.parse(fs.readFileSync(new URL('../../public/data/demo/subtitle_multilingual.json', import.meta.url)));
-const languages = ['en', 'vi', 'ka', 'ar', 'hi', 'ru', 'es'];
+const languages = ['en', 'vi', 'ka', 'ar', 'hi', 'ru', 'es', 'tr'];
 
-test('all 50 selected clips have consistent anonymous candidate order across seven languages', () => {
-    validateSubtitleDataset(data, languages);
-    assert.equal(data.length, 50 * 7);
-    assert.equal(data.flatMap(h => h.candidates).filter(c => c.available).length, 1849);
-    for (const language of languages) {
-        const hits = data.filter(h => h.language === language);
-        assert.equal(hits.length, 50);
-        for (let i = 0; i < 50; i++) {
-            assert.equal(hits[i].clip_id, data[i].clip_id);
-            assert.deepEqual(hits[i].candidates.filter(c => c.id !== 'human_reference').map(c => c.id), data[i].candidates.filter(c => c.id !== 'human_reference').map(c => c.id));
-            assert.equal(hits[i].candidates.length, ['en', 'vi'].includes(language) ? 6 : 5);
-            assert.equal(hits[i].source_language, 'zh');
+const batch2 = JSON.parse(fs.readFileSync(new URL('../../public/data/demo/subtitle_multilingual_batch2.json', import.meta.url)));
+
+for (const [batch, tasks, total, missing] of [
+    [1, data, 2096, { '430559': 'qwen27b', '430694': 'cohere', '430721': 'cohere' }],
+    [2, batch2, 2097, { '430821': 'qwen27b' }],
+]) {
+    test(`batch ${batch} keeps anonymous order across eight languages and omits missing Turkish responses`, () => {
+        validateSubtitleDataset(tasks, languages);
+        assert.equal(tasks.length, 50 * languages.length);
+        assert.equal(tasks.flatMap(h => h.candidates).filter(c => c.available).length, total);
+        for (const language of languages) {
+            const hits = tasks.filter(h => h.language === language);
+            assert.equal(hits.length, 50);
+            for (const [i, hit] of hits.entries()) {
+                assert.equal(hit.clip_id, tasks[i].clip_id);
+                const omitted = language === 'tr' ? missing[hit.clip_id] : undefined;
+                const expected = tasks[i].candidates.map(c => c.id).filter(id =>
+                    id !== omitted && (id !== 'human_reference' || ['en', 'vi'].includes(language)));
+                assert.deepEqual(hit.candidates.map(c => c.id), expected);
+                assert.equal(hit.source_language, 'zh');
+                if (language === 'tr') {
+                    assert.equal(hit.candidates.length, omitted ? 4 : 5);
+                    assert.ok(hit.candidates.every(c => c.available && c.translation.trim()
+                        && c.translated_video.endsWith(`/${c.id}/tr/${hit.clip_id}.mp4`)));
+                }
+            }
         }
-    }
-});
+    });
+}
 
 test('zero counts; only the subtitle score pair is required; missing candidates excluded', () => {
     const hit = clone(data[0]);

@@ -117,16 +117,28 @@ def load_candidate(runs, model, language, record, media_dir, mode):
     state_path = folder / 'state.json'
     state = json.loads(state_path.read_text()) if state_path.exists() else {}
     result = {'id': model, 'available': False, 'translation_regions': [], 'metadata': {'system': model, 'model': state.get('model')}}
-    if state.get('status') != 'completed':
+    if state.get('status') != 'completed' or not (state.get('translation') or '').strip():
         if model == 'human_reference':
             raise ValueError(f'Human reference render is incomplete: {folder}')
         result['unavailable_reason'] = 'Translation unavailable.'
         return result
+    if language == 'tr':
+        # Some successful retries store only the recovered response.
+        responses = (folder / 'response.json', folder / 'response.recovered.json')
+        if not any(path.is_file() and (json.loads(path.read_text()).get('text') or '').strip()
+                   for path in responses):
+            result['unavailable_reason'] = 'Translation unavailable.'
+            return result
+        if str(state.get('record_id')) != rid:
+            raise ValueError(f'Turkish record ID does not match: {folder}')
     video = folder / 'translated.mp4'
     srt = folder / 'translation.srt'
     if not video.is_file() or not srt.is_file():
         raise ValueError(f'Completed output is missing media/text: {folder}')
     cues = parse_srt(srt.read_text(encoding='utf-8-sig'))
+    if language == 'tr' and ''.join(state['translation'].split()) != ''.join(
+            ''.join(cue['target'].split()) for cue in cues):
+        raise ValueError(f'Turkish subtitle differs from translation: {folder}')
     if model == 'human_reference':
         reference = state.get('reference', {})
         if reference.get('type') != 'human' or str(reference.get('record_id')) != rid or reference.get('field') != language:
@@ -203,6 +215,10 @@ def append_language(output, runs, language, media_dir, mode='link', workers=12):
         record = {'source_record_id': rid, 'zh_CN': source['source']}
         candidates = [load_candidate(runs, model, language, record, media_dir, mode)
                       for model in candidate_order(rid, language)]
+        if language == 'tr':
+            candidates = [c for c in candidates if c['available']]
+            if not candidates:
+                raise ValueError(f'No Turkish translations for clip {rid}')
         return {**source, 'id': f'subtitle-{language}-{rid}', 'language': language,
                 'bookmark': False, 'post_edit': '', 'post_edit_origin': None, 'candidates': candidates}
 
@@ -222,10 +238,14 @@ def main():
     parser.add_argument('--media-dir', type=Path, default=REPO / MEDIA_PREFIX)
     parser.add_argument('--media-mode', choices=['link', 'copy'], default='link')
     parser.add_argument('--workers', type=int, default=12)
-    parser.add_argument('--append-spanish', action='store_true', help='Add Spanish without refreshing existing languages')
+    append = parser.add_mutually_exclusive_group()
+    append.add_argument('--append-spanish', dest='language', action='store_const', const='es',
+                        help='Add Spanish without refreshing existing languages')
+    append.add_argument('--append-turkish', dest='language', action='store_const', const='tr',
+                        help='Add available Turkish translations from --runs to the existing pool')
     args = parser.parse_args()
-    if args.append_spanish:
-        append_language(args.output, args.runs, 'es', args.media_dir, args.media_mode, args.workers)
+    if args.language:
+        append_language(args.output, args.runs, args.language, args.media_dir, args.media_mode, args.workers)
     else:
         prepare(args.dataset, args.runs, args.output, args.media_dir, args.media_mode, args.workers, args.context_source)
 

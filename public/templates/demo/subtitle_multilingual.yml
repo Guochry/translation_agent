@@ -5,7 +5,7 @@ default_data_link: data/demo/subtitle_multilingual.json
 subtitle_evaluation: true
 default_language: en
 # Videos are hosted separately from GitHub Pages; local dev uses the prepared media links.
-subtitle_media_base: https://huggingface.co/datasets/geyang627/subtitle-translation-evaluation/resolve/145c79be5ecffe6a02fecf3f01b7d652643d2b78/
+subtitle_media_base: https://huggingface.co/datasets/geyang627/subtitle-translation-evaluation/resolve/1843e27459386250ce6c9e3c8df518d304e48687/
 subtitle_media_prefix: evaluation_assets/subtitle_evaluation/
 languages:
   - { code: ar, label: Arabic, native_label: العربية }
@@ -14,6 +14,7 @@ languages:
   - { code: hi, label: Hindi, native_label: हिन्दी }
   - { code: ka, label: Georgian, native_label: ქართული }
   - { code: ru, label: Russian, native_label: Русский }
+  - { code: tr, label: Turkish, native_label: Türkçe }
   - { code: vi, label: Vietnamese, native_label: Tiếng Việt }
 instructions: |
   Watch the clip and check the dialogue context. Use **0–100 in steps of 5**. For each clip, make your **fidelity and presentation scores reflect how the systems rank on each measure**. Give higher scores to better translations on that measure and equal scores for ties.

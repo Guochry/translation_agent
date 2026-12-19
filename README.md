@@ -650,11 +650,11 @@ If you find our library helpful, please consider citing [**our work**](https://a
 
 The task compares five subtitle systems (`qwen27b`, `gemma31b`, `cohere`, `gpt`,
 `translategemma27b`) on **50 selected Chinese-source clips per language**, in Arabic,
-English, Spanish, Hindi, Georgian, Russian, and Vietnamese. English and Vietnamese also
-include a human-reference candidate (A–F); other languages use A–E. Candidate order
-is anonymous and deterministic per clip. Each batch contains 350 clip/language
-records. Batch 1 has 1,849 available candidate videos and Batch 2 has 1,848,
-out of 1,850 possible candidates per batch.
+English, Spanish, Hindi, Georgian, Russian, Turkish, and Vietnamese. English and Vietnamese
+also include a human-reference candidate (A–F). Turkish shows A–E when all systems
+responded and A–D when one response is missing. The remaining systems keep their
+relative order. Each batch contains 400 clip/language records. Batch 1 has 2,096
+available videos (247 Turkish) and Batch 2 has 2,097 (249 Turkish).
 
 Open [Subtitle Batch 1](https://guochry.github.io/translation_agent/?i=templates/demo/subtitle_multilingual.yml&d=data/demo/subtitle_multilingual.json)
 or [Subtitle Batch 2](https://guochry.github.io/translation_agent/?i=templates/demo/subtitle_multilingual_batch2.yml&d=data/demo/subtitle_multilingual_batch2.json).
@@ -698,6 +698,7 @@ The complete 177-clip pool is kept outside the published website at
 
 ```bash
 python data_tools/prepare_subtitle_evaluation.py
+python data_tools/prepare_subtitle_evaluation.py --append-turkish --runs /nethome/gguo37/subtitle_agent_turkish_20261218/runs
 python data_tools/sample_subtitle_evaluation.py --count 80 --seed 20261119 --retain-first 50
 python data_tools/sample_subtitle_evaluation.py --batch2
 ```
@@ -788,7 +789,9 @@ Human-reference videos come from `runs/human_reference/en/` and
 the original dataset's `en` / `vi` reference field. No new translations are generated.
 To add Spanish to a pool that only contains the original six languages, run
 `python data_tools/prepare_subtitle_evaluation.py --append-spanish` and regenerate
-both batches with the commands above.
+both batches with the commands above. The Turkish step takes a separate runs
+directory and accepts both original and recovered responses. It skips missing or
+blank responses and checks the translated text against the rendered SRT.
 
 This reads the existing run states, translated SRTs, and source dataset without
 inference calls. It writes `data_tools/datasets/subtitle_multilingual_pool.json` and makes
@@ -809,7 +812,8 @@ another subtitle-records file. Original Chinese context is retained in the JSON;
 older annotation downloads still import, with English context supplied by the
 current canonical dataset.
 
-Videos total approximately **10.61 GB**, including originals. They are excluded
+Hosted videos total approximately **11.49 GB**, including originals.
+Only Turkish videos used by the two published batches are hosted. They are excluded
 from Git and the Pages artifact, and hosted in the public
 [Hugging Face media dataset](https://huggingface.co/datasets/geyang627/subtitle-translation-evaluation).
 To upload or resume after preparing the media, with a configured Hugging Face login:
