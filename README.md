@@ -20,6 +20,9 @@
 <a id="quick_start"></a>
 
 ## Quick Start
+
+Open the [translation annotation homepage](https://guochry.github.io/translation_agent/) for Manga Part 1, both subtitle batches, Game Dialogue, and Books. The [template builder](https://guochry.github.io/translation_agent/demo) is available at `/demo`. Direct task URLs still open the assigned evaluation.
+
 Visit [**thresh.tools/demo**](https://thresh.tools/?t=demo_start) for an explanation of how our interface creation works!
 
 https://github.com/davidheineman/thresh/assets/9833172/6138408a-1650-42ec-8588-0affb5c98eb5

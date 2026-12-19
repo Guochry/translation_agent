@@ -49,8 +49,13 @@ var ghParam = params.get("gh");
 var hfParam = params.get("hf");
 
 const basePath = import.meta.env.BASE_URL;
+const rootPage = (iParam || ghParam || hfParam)
+    ? () => import("./components/pages/Viewer.vue")
+    : params.has("t")
+        ? () => import("./components/pages/Builder.vue")
+        : () => import("./components/pages/AnnotationHome.vue")
 const routes = [
-    { path: joinPaths(basePath, '/'), component: (iParam || ghParam || hfParam) ? () => import("./components/pages/Viewer.vue") : () => import("./components/pages/Builder.vue") },
+    { path: joinPaths(basePath, '/'), component: rootPage },
     { path: joinPaths(basePath, '/demo'), component: () => import("./components/pages/Builder.vue") },
     { path: joinPaths(basePath, '/custom'), props: () => ({ injection: true }), component: () => import("./components/pages/Viewer.vue") },
     { path: joinPaths(basePath, '/annotate'), props: () => ({ serverless: true }), component: () => import("./components/pages/Viewer.vue") }
