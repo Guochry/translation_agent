@@ -6,9 +6,10 @@
     "ka": 50,
     "ru": 50,
     "vi": 50,
-    "zh": 50
+    "zh": 50,
+    "tr": 50
   },
-  "tasks": 350,
+  "tasks": 400,
   "candidate_ids": [
     "baseline",
     "qwen27b",
@@ -17,18 +18,19 @@
     "gpt",
     "translategemma27b"
   ],
-  "completed_new_candidates": 1728,
-  "missing_new_candidates": 22,
+  "completed_new_candidates": 1965,
+  "missing_new_candidates": 35,
   "missing_by_language": {
     "vi": 1,
     "ar": 3,
     "ka": 14,
     "hi": 3,
-    "ru": 1
+    "ru": 1,
+    "tr": 13
   },
-  "skipped_regions": 11,
-  "source_image_bytes": 1634068134,
-  "packaged_image_bytes": 775990112,
+  "skipped_regions": 12,
+  "source_image_bytes": 1858012736,
+  "packaged_image_bytes": 882657386,
   "missing_outputs": [
     {
       "profile": "qwen27b",
@@ -161,6 +163,84 @@
       "language": "ar",
       "page_key": "tojime_no_siora/ja/006.jpg",
       "reason": "select_fonts failed: No shared local dialogue font covers every translated character; add a covering font"
+    },
+    {
+      "profile": "qwen27b",
+      "language": "tr",
+      "page_key": "balloon_dream/ja/004.jpg",
+      "reason": "No completed render"
+    },
+    {
+      "profile": "qwen27b",
+      "language": "tr",
+      "page_key": "balloon_dream/ja/013.jpg",
+      "reason": "No completed render"
+    },
+    {
+      "profile": "qwen27b",
+      "language": "tr",
+      "page_key": "balloon_dream/ja/020.jpg",
+      "reason": "No completed render"
+    },
+    {
+      "profile": "qwen27b",
+      "language": "tr",
+      "page_key": "balloon_dream/ja/028.jpg",
+      "reason": "No completed render"
+    },
+    {
+      "profile": "qwen27b",
+      "language": "tr",
+      "page_key": "balloon_dream/ja/036.jpg",
+      "reason": "No completed render"
+    },
+    {
+      "profile": "cohere",
+      "language": "tr",
+      "page_key": "boureisougi/ja/008.jpg",
+      "reason": "No completed render"
+    },
+    {
+      "profile": "qwen27b",
+      "language": "tr",
+      "page_key": "boureisougi/ja/012.jpg",
+      "reason": "No completed render"
+    },
+    {
+      "profile": "qwen27b",
+      "language": "tr",
+      "page_key": "boureisougi/ja/026.jpg",
+      "reason": "No completed render"
+    },
+    {
+      "profile": "qwen27b",
+      "language": "tr",
+      "page_key": "boureisougi/ja/030.jpg",
+      "reason": "No completed render"
+    },
+    {
+      "profile": "qwen27b",
+      "language": "tr",
+      "page_key": "boureisougi/ja/034.jpg",
+      "reason": "No completed render"
+    },
+    {
+      "profile": "qwen27b",
+      "language": "tr",
+      "page_key": "tencho_isoro/ja/021.jpg",
+      "reason": "No completed render"
+    },
+    {
+      "profile": "cohere",
+      "language": "tr",
+      "page_key": "tojime_no_siora/ja/006.jpg",
+      "reason": "No completed render"
+    },
+    {
+      "profile": "qwen27b",
+      "language": "tr",
+      "page_key": "tojime_no_siora/ja/006.jpg",
+      "reason": "No completed render"
     }
   ]
 }

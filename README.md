@@ -89,20 +89,20 @@ The 400 original/translated images add approximately 851 MB, which would put thi
 
 Validate packaging with `python -m unittest discover -s data_tools/tests -v`, and multilingual state/import checks with `node --experimental-default-type=module --test data_tools/tests/test_manga_multilingual.mjs` (Node 22).
 
-### Six-system multilingual comparison
+### Multilingual manga comparison
 
 The task is also split into two consecutive batches, using the same source-page order in every language:
 
 - [Part 1: first 30 pages per language](https://guochry.github.io/translation_agent/?i=templates/demo/manga_multilingual_comparison_part1.yml&d=data/demo/manga_multilingual_comparison_part1.json)
 - [Part 2: remaining 20 pages per language](https://guochry.github.io/translation_agent/?i=templates/demo/manga_multilingual_comparison_part2.yml&d=data/demo/manga_multilingual_comparison_part2.json)
 
-Regenerate both batches after refreshing the full dataset with `python data_tools/split_multilingual_comparison.py`. The split adds no image copies or inference calls. Task IDs, candidate IDs/order, scores, and spans are retained; metadata records `evaluation_batch` and `original_task_index` (one-based position in the original 50-page task). Part 1 contains 210 page/language records; Part 2 contains 140. Each site shows navigation and completion counts for its own batch.
+Regenerate both batches after refreshing the full dataset with `python data_tools/split_multilingual_comparison.py --data-only` to preserve the batch-specific templates. The split adds no image copies or inference calls. Task IDs, candidate IDs/order, scores, and spans are retained; metadata records `evaluation_batch` and `original_task_index` (one-based position in the original 50-page task). Part 1 contains 240 page/language records and Part 2 contains 160. Each site shows navigation and completion counts for its own batch.
 
 Open [the deployed comparison](https://guochry.github.io/translation_agent/?i=templates/demo/manga_multilingual_comparison.yml&d=data/demo/manga_multilingual_comparison.json), or [the local comparison](http://localhost:5173/?i=templates/demo/manga_multilingual_comparison.yml&d=data/demo/manga_multilingual_comparison.json) after `npm run dev`.
 
-Choose a language, then switch Translation A–F. Press **A** / **D** for the previous / next candidate, wrapping at the ends, and **Q** / **E** for the previous / next manga page, stopping at batch boundaries. Shortcuts pause while typing in score or notes fields. This works in the full multilingual comparison and both batches. On desktop, the Human reference panel appears to the left of the Japanese original, followed by the selected translation and region assessment. References and annotation cards remain visible together with independent scrolling. The reference panel starts expanded; narrow screens stack the sections. Each candidate has independent page Fidelity/Presentation scores, region Fidelity/Presentation scores, and Strength/Error spans. The existing single-translation multilingual URL and the older two-system comparison remain available. The new task contains 50 source pages × seven languages, with the existing Nano Banana baseline and `qwen27b`, `gemma31b`, `cohere`, `gpt`, and `translategemma27b`. Candidate order is deterministically shuffled by source page and stays consistent across languages. System identity is retained in exported `candidates[].id` and metadata; UI labels remain A–F.
+Choose a language, then switch between the available translations. Press **A** / **D** for the previous / next candidate, wrapping at the ends, and **Q** / **E** for the previous / next manga page, stopping at batch boundaries. Shortcuts pause while typing in score or notes fields. This works in the full multilingual comparison and both batches. On desktop, the Human reference panel appears to the left of the Japanese original, followed by the selected translation and region assessment. References and annotation cards remain visible together with independent scrolling. The reference panel starts expanded; narrow screens stack the sections. Each candidate has independent page Fidelity/Presentation scores, region Fidelity/Presentation scores, and Strength/Error spans. The existing single-translation multilingual URL and the older two-system comparison remain available. The task contains 50 pages in eight languages. Seven languages include the Nano Banana baseline and five translation systems. Turkish has up to five systems per page. The site shuffles candidates deterministically per page and preserves their relative order across languages. Exports include system IDs.
 
-The collected five-system results provide 1,728 completed outputs and 22 missing outputs. Missing candidates appear as **Unavailable**, have no score inputs, and are excluded from completion checks rather than given a zero. An available candidate whose text extraction is unavailable still remains unfinished. Eleven regions with skipped rendering show **Not rendered in the image**; their model translation and exact Japanese source remain available for separate text and presentation assessment.
+The five systems produced 1,965 completed renders. Turkish includes 140 in Part 1 and 97 in Part 2. The site omits 13 unfinished Turkish renders and keeps the 22 existing unavailable slots in other languages for compatibility with saved annotations. Twelve regions have translated text that the renderer could not draw. The annotation panel identifies these regions.
 
 Download saves all candidates and languages. Upload merges annotations onto canonical candidate content and checks candidate order, IDs, image hashes, and exact target text. Reset page clears all candidates for the current source page and language. Other task formats are rejected to avoid mixing results. Pages count as complete only when all available candidates have both page scores and both scores on every region.
 
@@ -111,9 +111,10 @@ Prepare the task with Pillow installed:
 ```bash
 python data_tools/prepare_multilingual_comparison.py \
   --source-root ../agent/manga_tryout/manga_agent/runs/multilingual_results
+python data_tools/prepare_turkish_manga.py --runs ~/manga-turkish-20261218/runs
 ```
 
-The packager validates the collection manifest, text/image hashes, original page identity, Japanese annotation IDs/text/bounding boxes, reading order when supplied, and completed/missing coverage. It takes exact Japanese/target pairs directly from the saved results: no inference or new alignment API calls. Saved model wording and rendered casing are retained separately as `target` and `rendered_text`. Baseline source matches are reused unchanged. New translations are encoded as **lossless WebP**, and every decoded RGBA pixel is compared with its source PNG before accepting the asset. The 1.63 GB PNG set becomes approximately 776 MB of pixel-identical images. Source PNG hashes, WebP hashes, and decoded pixel hashes are retained for audit.
+The packager validates the collection manifest, text/image hashes, original page identity, Japanese annotation IDs/text/bounding boxes, reading order when supplied, and completed/missing coverage. It takes exact Japanese/target pairs directly from the saved results: no inference or new alignment API calls. Saved model wording and rendered casing are retained separately as `target` and `rendered_text`. Baseline source matches are reused unchanged. New translations are encoded as **lossless WebP**, and every decoded RGBA pixel is compared with its source PNG before accepting the asset. The Turkish step uses the latest completed result per system and page, checks each Japanese region against the existing annotation, and updates both batches. Source PNG hashes, WebP hashes, and decoded pixel hashes are retained for audit.
 
 Assets live in `evaluation_assets/multilingual_comparison/`, outside the Pages artifact, and use the same local Vite/external production image routing as the single-system multilingual task. Commit that directory alongside the new JSON/template and UI code before deploying. Source runs are never modified. Re-running the packager reuses only cached conversions whose source and packaged hashes still match. The report beside the task JSON lists missing outputs, skipped regions, and asset sizes. Verify with `python -m unittest discover -s data_tools/tests -v` and `node --experimental-default-type=module --test data_tools/tests/test_multilingual_candidates.mjs` (Node 22).
 
@@ -866,11 +867,11 @@ across languages.
 
 [Open the game dialogue evaluation](https://guochry.github.io/translation_agent/?i=templates/demo/game_dialogue_multilingual.yml&d=data/demo/game_dialogue_multilingual.json).
 The task uses the same 50 English Wesnoth dialogue screenshots across Arabic,
-Spanish, Hindi, Georgian, Russian, Vietnamese, and Simplified Chinese. Annotators
+Spanish, Hindi, Georgian, Russian, Turkish, Vietnamese, and Simplified Chinese. Annotators
 compare five anonymous translations per screenshot using Fidelity and text spans.
 A/D switch translations and Q/E switch screenshots.
 
-Regenerate with `python data_tools/prepare_game_evaluation.py` (requires Pillow).
+Regenerate with `python data_tools/prepare_game_evaluation.py --turkish-runs ~/gaming_agent_turkish/runs` (requires Pillow).
 This matches dialogue runs to the original screenshot index using the index
 checksum and record IDs, then samples complete, single-screenshot dialogue
 records with seed `20261210`. The original screenshots are converted to WebP

@@ -17,7 +17,7 @@ SAMPLE_SIZE = 50
 SAMPLE_SEED = 20261210
 
 
-def prepare(index, runs, public):
+def prepare(index, runs, public, turkish_runs=None):
     index_bytes = index.read_bytes()
     index_hash = hashlib.sha256(index_bytes).hexdigest()
     dialogue = [row for row in json.loads(index_bytes)['records']
@@ -26,9 +26,11 @@ def prepare(index, runs, public):
     if len(ids) != len(dialogue):
         raise ValueError('Duplicate dialogue index')
     translations = {}
-    for language in LANGUAGES:
+    languages = (*LANGUAGES, 'tr') if turkish_runs else LANGUAGES
+    for language in languages:
+        root = turkish_runs if language == 'tr' else runs
         for system in SYSTEMS:
-            path = runs / 'dialogue' / system / f'{language}.json'
+            path = root / 'dialogue' / system / f'{language}.json'
             run = json.loads(path.read_bytes())
             meta = run['run']
             if (meta['dataset_sha256'], meta['screenshot_type'], meta['profile'], meta['target_code']) != (
@@ -41,8 +43,14 @@ def prepare(index, runs, public):
 
     eligible = sorted((row for row in dialogue if row['status'] == 'ok' and len(row['screenshots']) == 1
                        and all(isinstance(text := by_id.get(row['idx']), str) and text.strip()
-                               for by_id in translations.values())), key=lambda row: row['idx'])
+                               for (code, _), by_id in translations.items() if code in LANGUAGES)), key=lambda row: row['idx'])
     selected = sorted(random.Random(SAMPLE_SEED).sample(eligible, SAMPLE_SIZE), key=lambda row: row['idx'])
+    # The published sample is fixed by the original languages.
+    for row in selected:
+        for (code, system), by_id in translations.items():
+            text = by_id.get(row['idx'])
+            if not isinstance(text, str) or not text.strip():
+                raise ValueError(f"Missing {code} translation from {system} for scene {row['idx']}")
     images = {}
     for row in selected:
         idx = row['idx']
@@ -59,7 +67,7 @@ def prepare(index, runs, public):
                        'sha256': hashlib.sha256(output.read_bytes()).hexdigest()}
 
     tasks = []
-    for language in LANGUAGES:
+    for language in languages:
         for row in selected:
             idx = row['idx']
             systems = sorted(SYSTEMS, key=lambda system: hashlib.sha256(f'wesnoth:{idx}:{system}'.encode()).digest())
@@ -86,6 +94,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--index', type=Path, default=PROJECT / 'data/wesnoth/wesnoth_screenshots_496/index.json')
     parser.add_argument('--runs', type=Path, default=PROJECT / 'agent/game_tryout/baseline_infer/runs')
+    parser.add_argument('--turkish-runs', type=Path, help='Add a separate Turkish runs directory to the fixed sample')
     parser.add_argument('--public', type=Path, default=REPO / 'public')
     args = parser.parse_args()
-    prepare(args.index, args.runs, args.public)
+    prepare(args.index, args.runs, args.public, args.turkish_runs)

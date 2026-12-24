@@ -28698,5 +28698,4105 @@
         ]
       }
     ]
+  },
+  {
+    "id": "game-tr-19",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 19,
+    "source": "I’m afraid you don’t have the $gold_cost gold to pay for my information, so I must be off. Best of luck with that ‘Mal-Skraat’ you’re fighting!",
+    "title": "04b_Ill_Humors",
+    "speaker": "Hahid al-Ali",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/019.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "44d450dfdfc00896046597afdfc71ec2a986dacdae25b79c7e1f9d3ef1924964"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-19",
+            "target": "Kafiyetimin bedelini ödeyecek kadar $gold_cost altınınız yok, maalesef. O halde yoluma devam edeyim. Savaşmakta olduğunuz o ‘Mal-Skraat’ ile ilgili işlerinizde bol şans!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-19",
+            "target": "Korkarım bilgilerimin karşılığında ödemem gereken $gold_cost altına sahip değilsin, bu yüzden gitmem gerek. Savaştığın şu ‘Mal-Skraat’la bol şans!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-19",
+            "target": "Korkarım ki bilgilerim için ödemem gereken $gold_cost altına sahip değilsin, bu yüzden gitmem gerekiyor. Savaştığın şu 'Mal-Skraat' ile sana bol şans!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-19",
+            "target": "Sanırım bilgim için gerekli olan [gold_cost] altınınız yok, bu yüzden gitmeliyim. Savaşmakta olduğunuz o 'Mal-Skraat'a karşı bol şans!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-19",
+            "target": "Korkarım ki bilgiyi satın almak için gereken 50 altını ödeyebilecek durumda değilsiniz, bu yüzden gitmem gerekiyor. 'Mal-Skraat' ile savaşmanıza bol şans dilerim!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-27",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 27,
+    "source": "By dance of wandering ssstars, you look not one day over ssseven, old friend.",
+    "title": "11_Crosswind",
+    "speaker": "Zedrix",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/027.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "7a0aa8e0006aca026b430eb5eef78c0540e9844fc644ad8f7ca614d6914f1d75"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-27",
+            "target": "Gezgin yıldızların dansı adına, yedi yaşından bir gün bile büyük göstermiyorsun, eski dostum.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-27",
+            "target": "Gezinen yıldızların dansıyla, sen yedi yaşından bir gün bile büyükmüşsün gibi görünmüyorsun, eski dostum.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-27",
+            "target": "Gezgin yıldızların dansına yemin ederim ki, yaşlı dostum, sanki üzerinden yedi gün bile geçmemiş gibi görünüyorsun.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-27",
+            "target": "Gezgin yıldızların dansı adına, yedi günü bir gün bile geçmemiş görünüyorsun, eski dostum.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-27",
+            "target": "Dolaşan yıldızların dansına yemin olsun, eski dostum, senin yüzünde yedi günden fazla bir yaş yok.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-41",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 41,
+    "source": "They are committed now, SO just ATTACK!\n\nHarry them with everything you got, dung maggot!",
+    "title": "02_Reclamation",
+    "speaker": "Viragar",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/041.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "82e01c635acd7275b2755787ab4ac225dd89f58a52362a869b685fb0a4b8fffe"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-41",
+            "target": "Artık geri dönüşleri yok, ŞİMDİ SADECE SALDIRIN! Elinizdeki her şeyle onları hırpalayın, gübre kurdu!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-41",
+            "target": "Artık taahhüt ettiler, O HALDE SALDIR! Onları sahip olduğun her şeyle kovala, gübre sineği!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-41",
+            "target": "Artık kararlılar, o yüzden sadece saldırın! Elinizdeki her şeyle onları şaşırtın, pis kurtlar!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-41",
+            "target": "Artık taahhüt ettiler, O HALDE saldırın! Sahip olduğunuz her şeyle üzerlerine çökün, pis yaratık!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-41",
+            "target": "Artık işin içindeler, o yüzden saldırın! Elinizde ne varsa hepsiyle saldırın, bok kurdu!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-61",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 61,
+    "source": "Refer to Black-Eye Karun with respect, wose-born. Now, where are the shamans?",
+    "title": "14_Back_Home",
+    "speaker": "Prok",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/061.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "3e555e2362a65ef2ba69f3d90551240e6567f46c33f1dce639c5e85ffcb34397"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-61",
+            "target": "Kara Gözlü Karun'a saygıyla hitap et, wose doğumlu. Şimdi şamanlar nerede?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-61",
+            "target": "Kara-Göz Karun'dan saygıyla bahset, wose-doğumlu. Şimdi söyle, şamanlar nerede?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-61",
+            "target": "Kara Göz Karun’dan saygıyla söz et, ağaç doğumlu. Şimdi, şamanlar nerede?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-61",
+            "target": "Ağaç-doğumlu, Kara Göz Karun'a saygıyla hitap et. Şimdi, şamanlar nerede?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-61",
+            "target": "Kara Gözlü Karun'a saygıyla hitap et, domuzdoğumlu. Şimdi, şamanlar nerede?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-65",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 65,
+    "source": "Firssst, pay us our ssshare.",
+    "title": "11_Battleground",
+    "speaker": "Krissaz",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/065.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "7585534a249383045ed3eb86aaaea1a00271f4e78f8ef387ce6e40ea769d1e1f"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-65",
+            "target": "Önce bize payımızı öde.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-65",
+            "target": "Önce, payımızı ödeyin.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-65",
+            "target": "Önce, bize payımızı ödeyin.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-65",
+            "target": "Önce payımıza düşeni verin.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-65",
+            "target": "Öncelikle, bize hak ettiğimizi ödeyin.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-100",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 100,
+    "source": "Uuuuuh, I can’t pull skull off book, but lich scream.",
+    "title": "10_Endless_Night",
+    "speaker": "Brutu",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/100.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "fde9201747b367c20fa9e67b2979321fcb88d20bf98e1b2b46e0108edee8f500"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-100",
+            "target": "Uuuuuh, kafatasıyla kitabı ayıramıyorum ama ölümsüzün çığlığını duyabiliyorum.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-100",
+            "target": "Uuuuuh, kafatasını kitaptan çıkaramıyorum ama lich çığlığı atıyor.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-100",
+            "target": "Uuuuuh, kafatasını kitaptan çıkaramıyorum ama lich çığlık atıyor.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-100",
+            "target": "Uuuuuh, kafatası kitabın üstünden çıkmıyor ama liche bağırıyor.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-100",
+            "target": "Uuuuuh, kafatasını kitaptan çıkaramıyorum, ama lich çığlığı.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-104",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 104,
+    "source": "The sun strengthens my kin.\nDaytime is our Domain.\nWe should press the attack.",
+    "title": "12_Evacuation",
+    "speaker": "Mortic",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/104.webp",
+      "width": 2382,
+      "height": 1456,
+      "sha256": "62861738c5aa49a2328bf7abee1b15b1909941b87d46d2879443ccb4a90ff784"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-104",
+            "target": "Güneş soyumu güçlendirir. Gündüz vakti bizim hakimiyetimizdedir. Saldırıya geçmeliyiz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-104",
+            "target": "Güneş akrabalarımı güçlendiriyor. Gündüz vakti bizim alanımız. Saldırıyı devam ettirmeliyiz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-104",
+            "target": "Güneş, soyumu güçlendiriyor. Gündüz bizim hükümranlık vaktimiz. Saldırıyı sürdürmeliyiz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-104",
+            "target": "Güneş, soyumun gücünü arttırır. Gündüz bizim alanımızdır. Saldırıya geçmeliyiz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-104",
+            "target": "Güneş, soydaşlarımı güçlendiriyor. Gündüz bizim alanımız. Saldırıyı hızlandırmalıyız.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-105",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 105,
+    "source": "Guess we’re on the run again! My mercenary boys back home woulda made short work o’ these Whitefang punks... I sure am missin’ the Estmarks right about now.",
+    "title": "11_Captured",
+    "speaker": "Addogin",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/105.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "093bf1a6a54a6543040cc8f9cdb43ff4e00432af363e49792f56ba2c2a7a7bfe"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-105",
+            "target": "Sanırım yine kaçıyoruz! Memleketimdeki paralı askerler bu Whitefang serserilerini kısa sürede alt ederdi... Şu an Estmark'ı ne kadar özlediğimi anlatamam.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-105",
+            "target": "Sanırım yine kaçıyoruz! Evdeki paralı askerlerim bu Whitefang serserilerini kolayca hallederdi... Şu an Estmark'ları gerçekten özlüyorum.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-105",
+            "target": "Sanırım yine kaçış modundayız! Evdeki paralı askerlerim bu Beyaz Diş çapulcularına kısa sürede son verirdi... Şu an Estmarkları gerçekten özledim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-105",
+            "target": "Sanırım yine kaçıyoruz! Memleketteki paralı asker çocuklarım şu Whitefang serserilerini hemen hallederdi... Şu an Estmarks'ı gerçekten çok özledim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-105",
+            "target": "Yine kaçıyoruz galiba! Memleketteki paralı askerlerim şu Beyazdiş serserilerin işini çabucak bitirirdi... Şu an Estmarkları ne çok özledim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-109",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 109,
+    "source": "Nog no like humans either. They mean. But they sound great when they go squish.",
+    "title": "08_Out_of_the_Frying_Pan",
+    "speaker": "Nog",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/109.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "21d91230bbf4c89cbd1278f3ef7d90abea24bff307cc497709b7728e46253345"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-109",
+            "target": "Çeviri yapılacak diyalog: Nog insanları da sevmiyor. Onlar kötü niyetliler. Ama ezildiklerinde sesleri harika oluyor.\n\nAmaç: Sadece \"Çeviri yapılacak diyalog\" olarak işaretlenmiş İngilizce metni Türkçe'ye çevirmek. Ekran görüntüsünü konuşmacı ve sahne bağlamı için kullanın. Anlamı, isimleri, tonu ve üslubu koruyun ve diyalogun hedef dilde doğal bir şekilde akıcı olmasını sağlayın. Hedef dilin yazım ve yazı kurallarına uyun. Oyun değişkenlerini ve biçimlendirme etiketlerini koruyun ve yalnızca görünür metni çevirin. Tam çeviriyi tek satırlık düz metin olarak döndürün.\n\nTürkçe çeviri: Nog insanları da sevmiyor. Onlar kötü niyetliler. Ama ezildiklerinde sesleri harika oluyor.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-109",
+            "target": "Nog da insanları da sevmez. Kötü niyetlidirler. Ama ezildiklerinde harika bir ses çıkarırlar.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-109",
+            "target": "Nog da insanları sevmez. Onlar kötü. Ama ezilirken çıkardıkları ses harika.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-109",
+            "target": "Nog insanları da sevmez. Kötüler. Ama ezildiklerinde harika ses çıkarırlar.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-109",
+            "target": "Nog da insanlardan hoşlanmıyor. Kötüler. Ama ezildiklerinde çıkardıkları ses harika oluyor.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-120",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 120,
+    "source": "You who call yourself Eloh, I challenge you, if you are truly our god, then show yourself, and strike me down where I stand!",
+    "title": "09_Blood_is_Thicker_Than_Water",
+    "speaker": "Kaleh",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/120.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "95140a3c0e6ab43e98d33a075dfb5e41b6937aece244e8b3983ccf299c4ead1e"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-120",
+            "target": "Ey Eloh, kendine tanrı diyen sen! Eğer gerçekten tanrımızsan, meydan okuyorum sana: Çık karşıma ve olduğum yerde beni yere ser!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-120",
+            "target": "Kendini Eloh olarak adlandıran sen, seni meydan okuyorum; eğer gerçekten tanrımızsan, görün ve beni bulunduğum yerde yere ser!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-120",
+            "target": "Kendine Eloh diyen sen, sana meydan okuyorum; eğer gerçekten bizim tanrımızsan, kendini göster ve olduğum yerde beni yere ser!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-120",
+            "target": "Kendini Eloh olarak adlandıran sen, seni meydan okuyorum, eğer gerçekten tanrımızsan, kendini göster ve ben burada dururken beni yok et!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-120",
+            "target": "Eloh adını verdiğin kişiye sesleniyorum: Eğer gerçekten bizim tanrımızsan, kendini göster ve beni burada, durduğum yerde yok et! Sana meydan okuyorum!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-132",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 132,
+    "source": "And <i>I’m</i> telling <i>you</i>, you’re going to get us killed wandering around these northlands! I haven’t seen home in years! Your ‘easy money’ expedition has already led us far-too-far astray from the dunes.",
+    "title": "04b_Ill_Humors",
+    "speaker": "Unknown 2",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/132.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "39d5ead576a482706ec27a54f2f15114fd2865e5d074631696ac6d8cb1c5ab6a"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-132",
+            "target": "Ve sana söylüyorum, bu kuzey topraklarda dolaşarak bizi öldürteceksin! Yıllardır evimi görmedim! 'Kolay para' seferin bizi kum tepelerinden çok çok uzaklara sürükledi bile.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-132",
+            "target": "Ve sana söylüyorum, bu kuzey topraklarında dolaşarak bizi öldürmeye gidiyorsun! Yıllardır evimi görmedim! Senin 'kolay para' seferin bizi kumluklardan çoktan çok uzaklara sürükledi.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-132",
+            "target": "Ve size söylüyorum, bu kuzey topraklarında amaçsızca dolaşarak başımızı belaya sokacaksınız! Evimi yıllardır görmedim! Sizin ‘kolay para’ peşindeki bu seferiniz, bizi çoktan kum tepelerinden çok uzağa sürükledi.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-132",
+            "target": "Ve <i>ben</i> sana söylüyorum, bu kuzey diyarlarında dolanıp dururken hepimizi öldürteceksin! Yıllardır evimi görmedim! Şu “kolay para” seferin bizi kumullardan çok ama çok uzağa sürükledi bile.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-132",
+            "target": "Ve <i>sana</i> <i>söylüyorum</i>, bu kuzey topraklarında öylece dolaşarak hepimizi ölüme götüreceksin! Yıllardır evimi görmedim! Senin şu 'kolay para' seferin bizi kumullardan çoktan çok fazla uzaklaştırdı.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-134",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 134,
+    "source": "Not if we gut you first. Attack!",
+    "title": "09_Blood_is_Thicker_Than_Water",
+    "speaker": "Kaleh",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/134.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "5a2bdaaf7e86dcada39644890128d9534ee09e798ab8b6e9cf7d4124c08a8584"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-134",
+            "target": "Önce biz seni biçersek, iş biter. Saldır!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-134",
+            "target": "Önce sizi parçalarsak hayır. Saldırın!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-134",
+            "target": "Önce biz sizin karnınızı yarırsak olmaz. Saldırın!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-134",
+            "target": "Önce seni lime lime doğramamıza bakar. Saldırın!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-134",
+            "target": "Eğer önce sizi parçalarsak, hayır. Saldırın!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-144",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 144,
+    "source": "Curse these nipping beasts!\n\nGorlack, the rest are in your keeping; I must withdraw.",
+    "title": "01_The_Hunt",
+    "speaker": "Karron",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/144.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "e2feaea1e678bae9929ac79836b8d3cd2f49b5d4e5a53ae9029cbfad8d8db3da"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-144",
+            "target": "Bu dişli canavarları lanetleyeyim! Gorlack, geri kalanlar senin koruman altında; ben geri çekilmeliyim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-144",
+            "target": "Lanet olsun bu ısırgan yaratıklara! Gorlack, geri kalanlar senin sorumluluğunda; ben geri çekilmek zorundayım.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-144",
+            "target": "Lanet olsun şu ısırıp duran yaratıklara! Gorlack, gerisi sana emanet; geri çekilmeliyim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-144",
+            "target": "Şu ısıran canavarların canı cehenneme! Gorlack, geri kalanı sana emanet; ben çekilmek zorundayım.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-144",
+            "target": "Bu ısıran canavarları lanetleyin! Gorlack, geri kalanlar senin sorumluluğundalar; ben çekilmek zorundayım.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-167",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 167,
+    "source": "FOR THE FREE PEOPLES OF THE NORTH! FALL ON THEM, MEN!!",
+    "title": "13a_Showdown",
+    "speaker": "Tallin",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/167.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "c99efc072d6aa042067191174cb96f3f075c2015814aa14f1244a3a11a965185"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-167",
+            "target": "KUZEYİN ÖZGÜR HALKLARI İÇİN! ÜZERLERİNE ÇÜKÜN, ADAMLAR!!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-167",
+            "target": "Kuzey’in özgür halkları için! Üzerlerine çullanın, askerler!!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-167",
+            "target": "KUZEYİN ÖZGÜR HALKLARI İÇİN! ÜZERLERİNE ÇÖKÜN, ASKERLER!!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-167",
+            "target": "Kuzey'in özgür halkları için! Üzerlerine atılın, adamlar!!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-167",
+            "target": "Kuzey'in özgür halkları için! Onlara saldırın, adamlar!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-190",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 190,
+    "source": "You slow humans took too long, our detachment has already caught up with you!",
+    "title": "7_Outriding_the_Outriders",
+    "speaker": "Calér",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/190.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "d97e5a5feaef75102e01a765e69b311280d296f263a3b7c9d80be9898582a388"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-190",
+            "target": "Yavaş insanlar, çok fazla zaman harcadınız, birliğimiz sizi zaten yakaladı!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-190",
+            "target": "Yavaş insanlar, çok geciktiniz; müfrezemiz size çoktan yetişti!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-190",
+            "target": "Siz yavaş insanlar çok vakit kaybettiniz, müfrezemiz çoktan size yetişti bile!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-190",
+            "target": "Siz yavaş insanlar çok geç kaldınız, bizim birliğimiz çoktan size yetişti!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-190",
+            "target": "Çeviri yapılacak diyalog: Siz yavaş insanlar çok zaman kaybettiniz, birliğimiz zaten sizi yakaladı!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-206",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 206,
+    "source": "This shipwreck was carrying chests of gold! Most of them are buried under the ice, but I can still reach $gold pieces.",
+    "title": "09_Castle_in_the_Ice",
+    "speaker": "Gweddry",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/206.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "09ff4ad0309a42ccc7a000e4f8b6e3b2f53612fb8a3db7b3f11fac6d315aa3fd"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-206",
+            "target": "Bu gemi enkazı altın sandıkları taşıyordu! Çoğu buzun altına gömülmüş durumda ama hâlâ $gold parçaya ulaşabilirim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-206",
+            "target": "Bu batık altın sandıkları taşıyordu! Çoğu buzun altında gömülü, ama yine de $gold paraya ulaşabilirim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-206",
+            "target": "Çevirilecek diyalog: Bu gemi kazası altın sandıklarla doluydu! Çoğu buzun altında gömülü olsa da, ben hala 25 altın parçaya ulaşabilirim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-206",
+            "target": "Bu batık gemi altın sandıkları taşıyordu! Çoğu buzun altında gömülü, ama yine de [$gold] sayıda parçaya ulaşabilirim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-206",
+            "target": "Bu batık gemi altın sandıkları taşıyormuş! Çoğu buzun altında gömülü, ama yine de $gold altın alabiliyorum.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-211",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 211,
+    "source": "When Thursagan burned to death with his hand on the Hammer, all the runemasters and arcanisters then living — all those who had sworn to the craft and bound themselves to the power o’ the Hammer — dropped dead without a mark on them, all struck down at the same moment. Their craft secrets died with them. That is why there are nae runesmiths among the dwarves today, and sorely we miss them.",
+    "title": "02_Reclaiming_the_Past",
+    "speaker": "Hamel",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/211.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "4cea07aa9f1fc2ac6d4c28aaf997120406c8720a489b3009a52e8f437b94be4d"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-211",
+            "target": "Thursagan Çekiç'e elini koyarken yanarak öldüğünde, o sırada yaşayan tüm runa ustaları ve büyücüler — yani zanaata yemin etmiş ve Çekiç'in gücüne bağlanmış olan herkes — üzerlerinde hiçbir iz kalmadan, aynı anda ölüp yere yığıldı. Zanaat sırları da onlarla birlikte yok oldu. İşte bu yüzden bugün cüceler arasında runa ustası bulunmuyor ve onları çok özledik.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-211",
+            "target": "Thursagan, eli Çekiç'in üzerindeyken yanarak öldüğünde, o zamanlar yaşayan tüm rün ustaları ve arkanistler —zanaata yemin etmiş ve kendilerini Çekiç'in gücüne bağlamış olanların hepsi— üzerlerinde tek bir iz bile olmadan, hepsi aynı anda yere yığılıp öldüler. Zanaat sırları da onlarla birlikte yok oldu. İşte bu yüzden bugün cüceler arasında hiç rün demircisi kalmadı ve onları çok özlüyoruz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-211",
+            "target": "Thursagan Çekiç'e elini koymuşken yanarak öldüğünde, o dönemde yaşayan tüm runeciler ve büyücüler - zanaatlarına yemin etmiş ve Çekiç'in gücüne kendilerini bağlamış olan herkes - üzerlerinde hiçbir iz olmadan ölü bulundu, hepsi aynı anda yere yığıldı. Zanaatlarının sırları onlarla birlikte yok oldu. Bu nedenle bugün cüceler arasında runeciler kalmadı ve onları çok özlüyoruz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-211",
+            "target": "Thursagan, eli Çekiç’in üzerindeyken yanarak öldüğünde, o sırada hayatta olan tüm rün ustaları ve arkanistler — zanaata ant içmiş ve kendilerini Çekiç’in gücüne bağlamış olan herkes — üzerlerinde tek bir iz bile olmadan, aynı anda yere yığılıp öldü. Zanaatlarının sırları da onlarla birlikte öldü. İşte bugün cüceler arasında hiç rün demircisi bulunmamasının nedeni bu; onları çok özlüyoruz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-211",
+            "target": "Hamel: Thursagan, Çekiç'e elini koymuşken alevler içinde yanarak öldüğünde, o zamanlar hayatta olan tüm runeler ustaları ve büyücüler —yani, bu zanaata yemin etmiş ve kendilerini Çekiç'in gücüne bağlamış olan herkes—, üzerinde hiçbir iz olmadan aniden öldüler, hepsi aynı anda yere yığıldı. Onların zanaat sırları da onlarla birlikte öldü. Bu yüzden bugün cücelerin arasında runeler ustası yok ve onları çok özlüyoruz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-223",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 223,
+    "source": "They’ve crossed the chasm! Blow the backup charges! If we can’t stop them then maybe the black lake will.",
+    "title": "06b_In_the_Domain_of_the_Dwarves",
+    "speaker": "Jorgi",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/223.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "b8c42b1e5177740133b8295ecc031f353bb0a3f8452ce7ee77067b9b83f6de87"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-223",
+            "target": "Çeviri yapılacak diyalog: Çarşıyı geçtiler! Yedek yükleri patlatın! Onları durduramazsak, belki siyah göl bunu yapar.\n\nBuilding on this first attempt, I will now refine the translation for fluency, ensuring it reads smoothly and naturally in Turkish. I will also correct any remaining issues and write this improved translation directly in my response.Çeviri yapılacak diyalog: Çarşıyı geçtiler! Yedek yükleri patlatın! Onları durduramazsak, belki siyah göl bunu yapar.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-223",
+            "target": "Uçurumu geçtiler! Yedek patlayıcıları ateşleyin! Onları durduramazsak belki Kara Göl durdurur.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-223",
+            "target": "Uçurumu aştılar! Yedek patlayıcıları ateşleyin! Onları durduramazsak, belki Kara Göl durdurur.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-223",
+            "target": "Uçurumu geçtiler! Yedek patlayıcıları ateşleyin! Eğer onları biz durduramazsak, belki siyah göl durdurur.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-223",
+            "target": "Boğazı geçtiler! Yedek patlayıcıları patlatın! Onları durduramazsak belki de kara göl durdurur.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-225",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 225,
+    "source": "Not sure what you’d call me anymore, but definitely not more of a blight than you.",
+    "title": "14_The_Drowned_Plains",
+    "speaker": "Gaennell",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/225.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "66cd825d0ac56ee44ed3f64a99afc0f77abee09b0d8c199a1a89d920fc93a44d"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-225",
+            "target": "Artık bana ne diyeceğinden emin değilim ama kesinlikle senden daha büyük bir bela değilim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-225",
+            "target": "Artık bana ne diye hitap edeceğini bilmiyorum, ama kesinlikle senden daha büyük bir felaket değilim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-225",
+            "target": "Artık bana ne denileceğinden emin değilim, ama kesinlikle senden daha fazla bir belaya dönüşmedim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-225",
+            "target": "Artık bana ne diyeceğini bilemem ama kesinlikle senden daha büyük bir bela değilim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-225",
+            "target": "Artık beni ne diyeceğinden emin değilim, ama kesinlikle senden daha büyük bir bela değilim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-235",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 235,
+    "source": "My captive is slain, Karron!\nYou, with your wing of halfwits, have stayed our reascension for an age longer!",
+    "title": "02_Reclamation",
+    "speaker": "Gorlack",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/235.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "5c693b2287593047025661cbffa1da9b0303a7044c14b9cc31373ed34d0c6a06"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-235",
+            "target": "Esirim öldürüldü, Karron! Sen ve şu geri zekalı kanadın, yeniden yükselişimizi bir çağ daha geciktirdiniz!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-235",
+            "target": "Tutsakım öldürüldü, Karron! Sen ve aptallardan oluşan kanatların sayesinde yükselişimizi bir çağ daha geciktirdin!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-235",
+            "target": "Esirim öldürüldü, Karron! Sen ve şu aptallar sürünle yeniden yükselişimizi bir çağ daha geciktirdiniz!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-235",
+            "target": "Esirimi öldürdün, Karron! Sen ve yarım zekalı kanadın, yeniden yükselişimizi bir çağ daha geciktirdiniz!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-235",
+            "target": "Esirim öldürüldü, Karron! Sen ve aptal ordun, yükselişimizi çok daha uzun süre engellediniz!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-242",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 242,
+    "source": "I will do as you say, sneak in and free them. Wish me good fortune and no discovery!",
+    "title": "04_The_Elvish_Treasury",
+    "speaker": "Lethian",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/242.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "cdc9976a0f231aeaf8723f51ddbb552ede3ff76d3d15768a8fe720d488e80e85"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-242",
+            "target": "Dediğin gibi yapacağım; gizlice içeri girip onları kurtaracağım. Bana bol şans dile, umarım fark edilmem!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-242",
+            "target": "Söylediğin gibi yapacağım, gizlice içeri sızıp onları kurtaracağım. Bana iyi şanslar ve fark edilmemeyi dilerim!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-242",
+            "target": "Söylediğiniz gibi yapacağım, gizlice içeri girip onları kurtaracağım. Bana iyi şanslar ve gizli kalmamız dileğiyle!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-242",
+            "target": "Çeviri yapılacak diyalog: Söylediğin gibi yapacağım; gizlice içeri gireceğim ve onları kurtaracağım. Bana şans dile ve keşfedilmememi diler!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-242",
+            "target": "Dediğiniz gibi yapacağım, gizlice sızıp onları kurtaracağım. Bana şans dileyin ve fark edilmemem için dua edin!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-257",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 257,
+    "source": "Been a long time since I’ve smashed me some undead. Ye gots ye plenty o’ bones for me hammer ta break.",
+    "title": "10_Endless_Night",
+    "speaker": "Foolish Hero",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/257.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "01732fb54d6ba369b4079a88e9bf85f6f4d6a13b11e4c72ca3a22012de12e38a"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-257",
+            "target": "Ölüleri ezmeyeli uzun zaman oldu. Çekicimin kırması için sende bolca kemik var.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-257",
+            "target": "Ölümsüzlere çekiçle saldırmalıyım, çoktan bekliyordum. Çekiç için bolca kemik var.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-257",
+            "target": "Uzun zamandır birkaç ölümsüzü paramparça etmemiştim. Çekicimle kırmam için bol bol kemiğiniz var.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-257",
+            "target": "Ölüleri ezip geçmeyeli uzun zaman oldu. Bana çekiçle kırmam için bolca kemiklerin var.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-257",
+            "target": "Uzun zamandır ölümsüzleri parçalamadım. Çekiçim için kırabileceğim bolca kemiğiniz var, görünüyor.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-265",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 265,
+    "source": "Gorlack, pray position your hunters well and then let usss attack!",
+    "title": "07_Harvest",
+    "speaker": "Arinexis",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/265.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "b391ffbc28ab3b78d18a4bd3787aec782212a828bfd8ac668f432efddace6e5c"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-265",
+            "target": "Gorlack, avcılarını iyi bir konuma yerleştir ve sonra saldırıya geçmemize izin ver!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-265",
+            "target": "Gorlack, lütfen avcılarını iyi konumlandır, sonra sssaldıralım!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-265",
+            "target": "Gorlack, av lütfen avcılarınızı iyi konumlandırın ve sonra saldıralım!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-265",
+            "target": "Gorlack, avcılarını iyi konumlandırmanı diliyorum; sonra da saldıralım!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-265",
+            "target": "Çeviri yapılacak diyalog: Gorlack, avcılarınızı iyi bir şekilde konumlandırın ve sonra bize saldırmamıza izin verin!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-275",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 275,
+    "source": "Not if we stop you here. AXES UP!",
+    "title": "09_The_Underlevels",
+    "speaker": "Aiglondur",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/275.webp",
+      "width": 2382,
+      "height": 1456,
+      "sha256": "b3d729efd6f6e5bd30394c0a35a529ac825264abd730f2e12e8cc197d1e8dc42"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-275",
+            "target": "Sizi burada durdurursak hayır. BALTA KALDIR!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-275",
+            "target": "Eğer sizi burada durdurursak, hayır. BALTA YUKARI!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-275",
+            "target": "Burada sizi durdurursak olmaz. BALTALAR KALKASIN!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-275",
+            "target": "Eğer burada durdurursak, geçemezsiniz. BALTALAR HAVADA!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-275",
+            "target": "Eğer burada sizi durdurursak, hayır. BALTA YÜKSELSİN!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-276",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 276,
+    "source": "I don’t know how you Wesnothians got here, but don’t even think about crossing here unless you want to become fish bait!",
+    "title": "06a_Undead_Crossing",
+    "speaker": "Mal-un-Karad",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/276.webp",
+      "width": 2382,
+      "height": 1456,
+      "sha256": "aa5e3695d791019b9472491d42ab8e7dd9558f666ff5ecae4f4b0cc8761d409b"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-276",
+            "target": "Wesnothluların buraya nasıl geldiğini bilmiyorum ama balıklara yem olmak istemiyorsanız buradan geçmeyi aklınızdan bile geçirmeyin!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-276",
+            "target": "Nasıl buraya geldiğinizi bilmiyorum, ama balık yemi olmak istemiyorsanız buradan geçmeyi aklınızdan bile geçirmeyin!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-276",
+            "target": "Wesnothluların buraya nasıl geldiğini bilmiyorum, ama burayı geçmeyi bile düşünmeyin, yoksa balık yemi olursunuz!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-276",
+            "target": "Wesnothlular olarak buraya nasıl geldiğinizi bilmiyorum ama balıklara yem olmak istemiyorsanız buradan geçmeyi aklınızdan bile geçirmeyin!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-276",
+            "target": "Wesnothluların buraya nasıl geldiğini bilmiyorum, ama buradan geçmeyi aklınızdan bile geçirmeyin, yoksa balık yemi olmak istemiyorsanız!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-291",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 291,
+    "source": "That is very interesting. In truth, I’d never heard of Zhangor before when I told Esanoo to mention him to you, Kaleh. Let me explain. When Eloh appeared to you, I was able to use my powers to eavesdrop on your conversation. I did not know how much you suspected, but I did not want to cause panic by openly revealing who was actually speaking to you. I had hoped to convince you to come here so I could reveal the truth to you in person. That’s why I made those elusive references to Yechnagoth and Zhangor, hoping that Kaleh would make the connection between Eloh and Yechnagoth, and be curious enough to seek me out. My mistake was that I did not realize that Yechnagoth would move so fast. I am sorry that discovering her true identity carried such a high price for your people.",
+    "title": "10_Speaking_with_the_Fishes",
+    "speaker": "Melusand",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/291.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "3911a9610dd95d47579fe6503fc66c42c764581e89d29784e61bf0cd92795fe8"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-291",
+            "target": "Bu çok ilginç. Doğrusunu istersen Kaleh, Esanoo'ya ondan bahsetmesini söylediğimde Zhangor'u daha önce hiç duymamıştım. İzin ver açıklayayım. Eloh sana göründüğünde, güçlerimi kullanarak konuşmanızı gizlice dinleyebildim. Ne kadar şüphelendiğini bilmiyordum ama seninle aslında kimin konuştuğunu açıkça ortaya çıkarıp paniğe yol açmak istemedim. Seni buraya gelmeye ikna etmeyi ve gerçeği sana şahsen açıklamayı ummuştum. Yechnagoth ve Zhangor hakkında o kapalı göndermeleri yapmamın sebebi, Kaleh'in Eloh ile Yechnagoth arasındaki bağlantıyı kurmasını ve beni arayacak kadar meraklanmasını ummamdı. Hatam, Yechnagoth'un bu kadar hızlı hareket edeceğini fark etmemekti. Onun gerçek kimliğinin ortaya çıkmasının halkın için bu kadar ağır bir bedele mal olduğu için üzgünüm.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-291",
+            "target": "Bu gerçekten çok ilginç. Doğrusunu söylemek gerekirse, Kaleh, Esanoo'ya seni onunla ilgili bilgilendirmesini söylemeden önce Zhangor'dan hiç duymamıştım. Şimdi açıklayayım. Eloh sana göründüğünde, güçlerimi kullanarak konuşmanızı dinleyebildim. Ne kadar şüphelendiğini bilmiyordum ama kimin seninle konuştuğunu açıkça ortaya koyarak panik yaratmak istemedim. Seni buraya gelmeye ikna edip, sana gerçeği bizzat anlatabilmeyi umuyordum. İşte bu yüzden Yechnagoth ve Zhangor hakkında o belirsiz göndermelerde bulundum; Kaleh'in Eloh ile Yechnagoth arasındaki bağlantıyı kurmasını ve beni aramaya yeterince meraklı olmasını umuyordum. Hata, Yechnagoth'un bu kadar hızlı hareket edeceğini fark etmememdi. Gerçek kimliğini keşfetmenin halkın için bu kadar yüksek bir bedel getirmesinden dolayı üzgünüm.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-291",
+            "target": "Bu çok ilginç. Aslında, Esanoo'ya sana Zhangor'dan bahsetmesini söylediğimde, Kaleh, daha önce Zhangor'dan hiç duymamıştım. Şöyle açıklayayım: Eloh sana göründüğünde, güçlerimi kullanarak konuşmanızı dinleyebildim. Ne kadar şüphelendiğinizi bilmiyordum, ancak size aslında kimin konuştuğunu açıkça açıklayarak panik yaratmak istemedim. Seni buraya gelmeye ikna edebileceğimi ummuştum, böylece sana gerçeği yüz yüze anlatabilirdim. Bu nedenle Yechnagoth ve Zhangor'a gizemli göndermeler yaptım; Kaleh'in Eloh ile Yechnagoth arasındaki bağlantıyı kuracağını ve beni bulmak için yeterince merak edeceğini umuyordum. Hata yaptım, çünkü Yechnagoth'un bu kadar hızlı hareket edeceğini tahmin etmemiştim. Onun gerçek kimliğini keşfetmenin halkınız için bu kadar yüksek bir bedel taşıdığı için üzgünüm.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-291",
+            "target": "Bu çok ilginç. Doğrusu, Esanoo’ya senden, Kaleh, Zhangor’dan söz etmesini söylediğimde onun adını daha önce hiç duymamıştım. Açıklayayım. Eloh sana göründüğünde, konuşmanızı gizlice dinlemek için güçlerimi kullanabildim. Nelerden şüphelendiğini bilmiyordum ama seninle kimin konuştuğunu açıkça söyleyerek paniğe yol açmak istemedim. Gerçeği sana bizzat açıklayabilmek için buraya gelmeni sağlamayı ummuştum. Bu yüzden Yechnagoth ve Zhangor hakkında üstü kapalı göndermeler yaptım; Kaleh’in Eloh ile Yechnagoth arasındaki bağlantıyı kurmasını ve beni arayacak kadar meraklanmasını umuyordum. Hata ettiğim nokta, Yechnagoth’un bu kadar hızlı harekete geçeceğini öngöremememdi. Onun gerçek kimliğini öğrenmenin halkına bu kadar ağır bir bedel ödetmiş olmasından dolayı üzgünüm.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-291",
+            "target": "Bu çok ilginç. Aslında, Kaleh, Esanoo'ya ondan bahsetmesini söylediğimde Zhangor hakkında hiçbir şey duymamıştım. Sana açıklayayım. Eloh sana göründüğünde, güçlerimi kullanarak konuşmanızı dinleyebildim. Ne kadar şüphelendiğini bilmiyordum, ama sana kimin konuştuğunu açıkça ortaya çıkararak paniğe neden olmak istemedim. Seni buraya gelmeye ikna edip gerçeği yüz yüze anlatmayı umuyordum. Bu yüzden Yechnagoth ve Zhangor'a yönelik o muğlak göndermeleri yaptım, umarım Kaleh, Eloh ve Yechnagoth arasındaki bağlantıyı kurar ve beni bulmak için yeterince meraklanır. Hata, Yechnagoth'un bu kadar hızlı hareket edeceğini fark etmemiş olmamdı. Halkın için gerçeği öğrenmenin bu kadar yüksek bir bedeli olması için üzgünüm.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-297",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 297,
+    "source": "Impossster?!\n\nI am elder of Green Swamp Clan and all my years Shek'kahan protected usss. I could never missstake sssome impossster for him!",
+    "title": "09_Ancestor",
+    "speaker": "Zedrix",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/297.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "dda22257dc88d623296b6380ec7ce3f4640b2f80ada5328e275447f4f7d08507"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-297",
+            "target": "İmpossstör?! Ben Yeşil Bataklık Klanı'nın yaşlısıyım ve tüm yıllarım boyunca Shek'kahan bissizi korudu. Herhangi bir impossstörü asla onunla karıştırmazzam!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-297",
+            "target": "Sahtekâr mı?! Yeşil Bataklık Klanı'nın yaşlısıyım ve bunca yıldır Shek'kahan bizi korudu. Bir sahtekârı asla onunla karıştırmam!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-297",
+            "target": "Impossster mı?! Ben Yeşil Bataklık Klanı'nın lideriyim ve Shek'kahan tüm hayatım boyunca bizi korudu. Onu bir impossster ile asla karıştıramam!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-297",
+            "target": "Sahtan?! Ben Yeşil Sazlık Klanı'nın yaşlısıyım ve tüm yıllarım boyunca Shek'kahan bizi korudu. Onu asla bir sahtan ile karıştıramam!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-297",
+            "target": "İmkansız! Ben Yeşil Bataklık Klanı'nın yaşlılarındanım ve tüm bu yıllar boyunca Shek'kahan bizi korudu. Onu asla bir sahtekarla karıştırmam!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-299",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 299,
+    "source": "By your command.\n\nI wish to dispatch a sky patrol as well.\nTo begin ceaseless watch of the Greatland just off our eastern shore.",
+    "title": "05_Threshold",
+    "speaker": "Resha",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/299.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "7404c14296933a7544437b902fd31fb63ab247505b8fe76cdbd6fc44a1b3a24f"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-299",
+            "target": "Emrinizdeyim. Ben de bir gökyüzü devriyesi göndermek istiyorum. Doğu kıyımızın hemen dışındaki Greatland bölgesinin kesintisiz gözetimine başlamak için.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-299",
+            "target": "Emrinize amade. Ayrıca bir hava devriyesi göndermek istiyorum. Böylece Büyük Topraklar'ın, kıyımızdan biraz uzaktaki bölümünü sürekli gözetim altında tutabiliriz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-299",
+            "target": "Emredersiniz. Doğu kıyımızın hemen açığındaki Büyük Diyar’ı durmaksızın gözetlemek üzere bir hava devriyesi de göndermek istiyorum.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-299",
+            "target": "Emrinizle. Ayrıca bir gözcü birliği göndermek istiyorum. Doğu kıyılarımızdan hemen öte, Büyük Toprağın durmaksızın gözetimini başlatmak için.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-299",
+            "target": "Emriniz üzerine. Ayrıca bir hava devriyesi göndermek istiyorum. Doğu kıyımızın hemen açıklarındaki Büyükkara'yı durmaksızın gözlemlemeye başlasınlar.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-307",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 307,
+    "source": "One last effort! We better finish our campaign when we hold initiative, before Winter arrives.",
+    "title": "WC_II_1p",
+    "speaker": "Nonas",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/307.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "7e1eecbff5e9f28b3e8d3eb3affb367df0324b39a2d9d664bce55411227fa70b"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-307",
+            "target": "Son bir çaba! Kış gelmeden, inisiyatif elimizdeyken kampanyamızı bitirmeliyiz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-307",
+            "target": "Son bir gayret! Kış gelmeden, inisiyatif bizdeyken seferimizi bitirmemiz iyi olur.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-307",
+            "target": "Son bir gayret! Avantajı elimizde tutarken, Kış gelmeden seferimizi tamamlamamız gerekiyor.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-307",
+            "target": "Son bir çaba daha! Kış gelmeden önce inisiyatifi elimizde tuttuğumuzda seferimizi tamamlamamız daha iyi olur.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-307",
+            "target": "Son bir gayret! Kış gelmeden önce, inisiyatif bizdeyken seferimizi tamamlasak iyi olur.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-315",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 315,
+    "source": "Yes, if a unit doesn’t do anything for a turn, it will slowly heal.",
+    "title": "tutorial",
+    "speaker": "Delfador",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/315.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "74b3a40a9e129d1f88807858b081ef8bc1605a0bd61867e3b46fb4ada31b9999"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-315",
+            "target": "Evet, bir birim bir tur boyunca hiçbir şey yapmazsa yavaş yavaş iyileşir.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-315",
+            "target": "Evet, bir birim bir tur boyunca hiçbir şey yapmazsa, yavaş yavaş iyileşir.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-315",
+            "target": "Evet, bir birim bir tur boyunca hiçbir şey yapmazsa, yavaş yavaş iyileşir.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-315",
+            "target": "Evet, bir birim bir tur boyunca hiçbir şey yapmazsa yavaşça iyileşir.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-315",
+            "target": "Evet, eğer bir birim bir tur boyunca hiçbir şey yapmazsa, yavaşça iyileşir.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-321",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 321,
+    "source": "Excellent! My will is even strong enough to conquer a dragon. None can stand against me any longer! To those who cursed me prior, I spit at thee! For I am Mal Keshar the Damned, he who is spurned by all who live and draw breath! I laugh, for now, you are all naught but remains and dust, and I live on, alone...",
+    "title": "09_Descent_into_Darkness",
+    "speaker": "Mal Keshar",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/321.webp",
+      "width": 2382,
+      "height": 1456,
+      "sha256": "1d91438b0c96a04e38f4e9232819edaad264343a7c60df1c28c28468c979d70c"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-321",
+            "target": "Mükemmel! İradem o kadar güçlü ki bir ejderhayı bile yenebilirim. Artık kimse bana karşı duramaz! Daha önce beni lanetleyenlere tükürüyorum! Çünkü ben, lanetli Mal Keshar'ım, yaşayan ve nefes alan herkes tarafından hor görülen kişi! Gülüyorum, çünkü şimdi hepiniz sadece birer kalıntı ve toz yığınısınız, ama ben yaşıyorum, yalnız...",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-321",
+            "target": "Mükemmel! İradem bir ejderhayı dize getirecek kadar güçlü. Artık kimse karşımda duramaz! Beni daha önce lanetleyenlerin üzerine tüküreyim! Çünkü ben Lanetli Mal Keshar'ım; nefes alan ve yaşayan herkes tarafından dışlanmış olan! Gülüyorum, çünkü artık hepiniz kalıntılardan ve tozdan ibaretsiniz, ben ise tek başıma yaşamaya devam ediyorum...",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-321",
+            "target": "Mükemmel! İradem bir ejderhayı bile yenecek kadar güçlü. Artık kimse bana karşı duramaz! Önceden beni lanetleyenlere tükürürüm! Çünkü ben Mal Keshar'ım, lanetli olandır; nefes alan ve yaşayan herkes tarafından reddedilen olandır! Şimdi gülerim, çünkü sizler artık sadece kalıntılardan ve tozdan ibaretsiniz, ben ise yalnızca yaşayarak devam ediyorum...",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-321",
+            "target": "Mükemmel! İradem bir ejderhayı bile fethetmeye yetecek kadar güçlü. Artık bana karşı durabilecek kimse kalmadı! Bana daha önce lanet okuyanlara tüküyorum! Çünkü ben, yaşayan ve nefes alan herkes tarafından reddedilen Lanetli Mal Keshar'ım! Şimdi gülüyorum, çünkü hepiniz sadece kalıntı ve tozsunuz, ben ise yalnız başıma yaşamaya devam ediyorum...",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-321",
+            "target": "Harika! İradem bir ejderhayı dize getirecek kadar güçlü. Artık kimse karşıma çıkamaz! Daha önce bana lanet okuyanlara tükürüyorum! Çünkü ben, Yaftalanmış Mal Keshar'ım; yaşayan, nefes alan herkesin dışladığı kişi! Gülüyorum, çünkü artık hepinizden geriye yalnızca kalıntılar ve toz kaldı; bense yapayalnız yaşamaya devam ediyorum...",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-322",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 322,
+    "source": "I would pitch you over the side with them. What do you know?",
+    "title": "04_Becalmed",
+    "speaker": "Rudic",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/322.webp",
+      "width": 1203,
+      "height": 728,
+      "sha256": "c76c135939be6ff8f24027143e672e4507b3efaf801ec15a39f79305c5e58cad"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-322",
+            "target": "Onları da dahil ederek seni gemiden aşağı atardım. Ne biliyorsun?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-322",
+            "target": "Sizi de onların yanına atardım. Ne biliyorsunuz?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-322",
+            "target": "Seni de onlarla birlikte geminin kenarına atardım. Ne biliyorsun ki?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-322",
+            "target": "Seni de onlarla birlikte güzergaha atarım. Ne biliyorsun?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-322",
+            "target": "Seni de onlarla birlikte denize atarım. Sen ne bilirsin ki?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-323",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 323,
+    "source": "(<i>Booming voice coming from all directions</i>) SO YOU MAGES HAVE THE AUDACITY TO ATTACK MY BROTHER! YOU SHALL DIE FOR YOUR FOLLY!",
+    "title": "07a_Settling_Disputes",
+    "speaker": "Ro’Arthian",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/323.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "592d1c5e6ae1f7ff8f541beab14ae3d98236663c4f3fb607f1d982440e79073a"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-323",
+            "target": "(<i>Her yönden yankılanan gür bir ses</i>) DEMEK BÜYÜCÜLER, KARDEŞİME SALDIRACAK KADAR İLERİ GİTTİNİZ! BU AHMAKLIĞINIZIN BEDELİNİ CANINIZLA ÖDEYECEKSİNİZ!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-323",
+            "target": "(Her yönden gelen gür bir ses) SİZ MÜNAFIKLAR, KARDEŞİME SALDIRMAYA CESARET EDİYORSUNUZ! APTALLIĞINIZIN BEDELİNİ ÖDEYECEKSİNİZ!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-323",
+            "target": "(<i>Her yönlerden gelen gürültülü ses</i>) YANI SİZ BÜYÜCÜLER KARDEŞİME SALDIRMAK İÇİN CÜRET GÖSTERDİNİZ! BU AKLISIZLIĞINIZ İÇİN ÖLECEKSİNİZ!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-323",
+            "target": "(<i>Her yönden gelen gürleyen bir ses</i>) DEMEK SİZ BÜYÜCÜLER KARDEŞİME SALDIRMAYA CÜRET EDİYORSUNUZ! BU APTALLIĞINIZIN BEDELİNİ CANINIZLA ÖDEYECEKSİNİZ!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-323",
+            "target": "Çeviri yapılacak diyalog: (<i>Her yönden gelen gürleyen bir ses</i>) Siz büyücüler kardeşime saldırma cesaretini gösterdiniz! Aptallığınız için öleceksiniz!",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-338",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 338,
+    "source": "Have a care, his men are fell fighters and have killed many. Very few remain who can bear arms, but I will send them to aid you in battle.",
+    "title": "04_Return_to_the_Village",
+    "speaker": "Reeve Hoban",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/338.webp",
+      "width": 2382,
+      "height": 1456,
+      "sha256": "aed0bdcf11d6793c6e56f281fe9d0a5d75b1543e51e30ecd15c1c77d49b171b3"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-338",
+            "target": "Dikkatli olmalısın, adamları yetenekli savaşçılar ve birçok kişiyi öldürdüler. Silah taşıyabilecek çok az kişi kaldı, ancak onları savaşta sana yardım etmeleri için göndereceğim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-338",
+            "target": "Dikkatli olun, adamları acımasız savaşçılar ve çok sayıda kişiyi öldürdüler. Silah taşıyabilecek çok az kişi kaldı, ama onları savaşta size yardım etmeleri için göndereceğim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-338",
+            "target": "Dikkatli ol, adamları korkunç savaşçılardır ve çok sayıda insanı öldürmüşlerdir. Silah tutabilecek çok azı kalmıştır, ama onları sana savaşta yardım etmesi için göndereceğim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-338",
+            "target": "Dikkatli ol, adamları gaddar savaşçılardır ve pek çok kişiyi öldürdüler. Silah kuşanabilecek çok az kişi kaldı ama onları savaşta sana yardım etmeleri için göndereceğim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-338",
+            "target": "Dikkatli ol, adamları çetin savaşçılardır ve pek çok kişiyi öldürdüler. Silah kuşanabilecek pek az kişi kaldı, ama savaşta sana yardım etmeleri için onları göndereceğim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-346",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 346,
+    "source": "Velon, I swear on the life of Irdya that I will not let you be forgotten while elves yet draw breath to sing.",
+    "title": "01_The_Uprooting",
+    "speaker": "Kalenz",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/346.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "6925bb9768f7a912bcf5b876e1cbfbeb0ed87f659bd50daa5f24aafe1ea73581"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-346",
+            "target": "Velon, Irdya'nın yaşamı üzerine yemin ederim ki, elfler şarkı söylemek için hâlâ nefes aldıkça unutulmana izin vermeyeceğim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-346",
+            "target": "Velon, Irdya'nın hayatına yemin ederim ki, elfler şarkı söylemek için nefes alabildiği sürece seni unutturmayacağım.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-346",
+            "target": "Velon, elfler şarkı söylemek için hala nefes aldıkları sürece senin unutulmana izin vermeyeceğime dair Irdya'nın hayatı üzerine yemin ederim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-346",
+            "target": "Velon, Irdya'nın hayatı üzerine yemin ederim ki, elfler şarkı söylemek için nefes aldığı sürece seni unutulmuş bırakmayacağım.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-346",
+            "target": "Velon, Irdya'nın hayatına yemin ederim ki, elfler şarkı söylemeye devam ettiği sürece seni unutmayacağım.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-351",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 351,
+    "source": "No, most are tiny dwarf tunnels. We like natural tunnels, big and tall enough for mighty trolls. When the world was young, Griknagh cut many tunnels and caverns into the rock far below us. We traveled deep deep down, following the trickle of ancient streams, far deeper than the puny dwarves. But now we come back up, great leader say there bad things now deep below. Bad for trolls. We come back up to reclaim ancient lands. But we find them filled with many many little stinky dwarves. All the beautiful stones are gone, greedy dwarves take them all. So we fight to reclaim our lands. But Zurg talk too much. We have job to do. Find dwarven leader and kill him and we will reward you well.",
+    "title": "06b_In_the_Domain_of_the_Dwarves",
+    "speaker": "Zurg",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/351.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "2f545450ce06958d56d9c46c52f02bad866b037292f8c452c5fb5a90132705ab"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-351",
+            "target": "Hayır, çoğu küçücük cüce tünelleri. Biz doğal tünelleri severiz, güçlü troller için yeterince büyük ve yüksek olanları. Dünya henüz gençken, Griknagh altımızdaki kayalara birçok tünel ve mağara kazdı. Kadim akarsuların izini sürerek, şu cılız cücelerden çok daha derinlere, derinlerin derinlerine indik. Ama şimdi yukarı çıkıyoruz, yüce lider aşağılarda artık kötü şeyler olduğunu söylüyor. Troller için kötü. Kadim topraklarımızı geri almak için yukarı çıkıyoruz. Ama buraların bir sürü küçük, pis kokulu cüceyle dolu olduğunu gördük. Tüm güzel taşlar gitmiş, açgözlü cüceler hepsini almış. Bu yüzden topraklarımızı geri almak için savaşıyoruz. Ama Zurg çok konuşuyor. Yapacak bir işimiz var. Cüce liderini bulup öldür, seni iyi ödüllendireceğiz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-351",
+            "target": "Hayır, çoğu cüce tünelleri kadar küçük. Biz güçlü trollere uygun, büyük ve yüksek doğal tünelleri severiz. Dünya henüz gençken, Griknagh bizim çok altımızdaki kayaya birçok tünel ve mağara oydu. Antik dereciklerin izini takip ederek, cücelerden çok daha derinlere, derin derinlere indik. Ama şimdi geri çıkıyoruz; büyük liderimiz artık derinlerde kötü şeyler olduğunu söylüyor. Trollere zararlı. Eski topraklarımızı geri almak için yukarı çıkıyoruz. Ama onları çok sayıda küçük, pis kokulu cüceyle dolu buluyoruz. Tüm güzel taşlar yok, açgözlü cüceler hepsini almış. Bu yüzden topraklarımızı geri almak için savaşıyoruz. Ama Zurg çok fazla konuşuyor. Yapılacak işimiz var. Cüce liderini bulup öldürün, sizi iyi ödüllendireceğiz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-351",
+            "target": "Hayır, çoğu minik cüce tünelleri. Biz doğal tünelleri severiz, güçlü troller için yeterince büyük ve yüksek olanları. Dünya gençken, Griknagh bizden çok daha derinde kayalara birçok tünel ve mağara açtı. Kadim akıntıları takip ederek çok derine indik, cücelerden çok daha derine. Ama şimdi geri dönüyoruz, büyük liderimiz aşağıda kötü şeyler olduğunu söylüyor. Troller için kötü. Kadim topraklarımızı geri almak için geri dönüyoruz. Ama onları çok sayıda küçük, kokulu cüceyle dolu bulduk. Tüm güzel taşlar kayboldu, açgözlü cüceler hepsini aldı. Bu yüzden topraklarımızı geri almak için savaşıyoruz. Ama Zurg çok fazla konuşuyor. Yapacak işimiz var. Cüce liderini bulup öldürelim, size iyi bir ödül vereceğiz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-351",
+            "target": "Hayır, çoğu cücelerin açtığı ufacık tüneller. Biz doğal tünelleri severiz; heybetli trollerin sığacağı kadar büyük ve yüksek tünelleri. Dünya daha gençken Griknagh, çok aşağımızdaki kayaları oyarak birçok tünel ve mağara açtı. Eski derelerin cılız akıntılarını takip ederek derinlere, derinlere indik; cılız cücelerden çok daha derinlere. Ama şimdi geri çıkıyoruz; büyük lider, aşağıların derinliklerinde artık kötü şeyler olduğunu söylüyor. Troller için kötü şeyler. Eski topraklarımızı geri almak için yukarı çıkıyoruz. Ama bir de baktık, her yer küçücük, pis kokulu cücelerle dolmuş. Güzel taşların hepsi yok olmuş; açgözlü cüceler hepsini almış. Biz de topraklarımızı geri almak için savaşıyoruz. Ama Zurg çok konuşuyor. Yapacak işimiz var. Cücelerin liderini bulup öldürün, biz de sizi güzelce ödüllendirelim.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-351",
+            "target": "Hayır, çoğu küçük cüce tünelleridir. Biz doğal tünelleri severiz; güçlü troll'ler için yeterince geniş ve yüksek olanları. Dünya henüz gençken, Griknagh bizim altımızdaki kayaya birçok tünel ve mağara oydu. Eski akıntıların izini takip ederek çok derinlere indik; küçük cücelerden çok daha derinlere. Ama şimdi yukarı çıkıyoruz, çünkü büyük liderimiz der ki aşağıda artık kötü şeyler var. Troll'ler için kötü. Eski toprakları geri almak için yukarı çıkıyoruz. Ancak onları birçok küçük, pis kokulu cüceyle dolu buluyoruz. Tüm güzel taşlar gitti, açgözlü cüceler hepsini aldı. Bu yüzden topraklarımızı geri almak için savaşıyoruz. Ama Zurg çok fazla konuşuyor. Yapacak işimiz var. Cüce lideri bul ve onu öldür, sana iyi bir ödül vereceğiz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-369",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 369,
+    "source": "Annuvin province be ruled by Elensefar! We has no duty to Weldyn.",
+    "title": "04_Unlawful_Orders",
+    "speaker": "Baldras",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/369.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "05946054ba459fe3b7249aaf7f8dcd11a18505fb23353e0281f5400e8855d55c"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-369",
+            "target": "Annuvin eyaleti Elensefar tarafından yönetilmeli! Weldyn'e karşı hiçbir sorumluluğumuz yok.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-369",
+            "target": "Annuvin eyaleti Elensefar tarafından yönetilecek! Weldyn'e karşı hiçbir sorumluluğumuz yok.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-369",
+            "target": "Annuvin eyaleti Elensefar tarafından yönetilir! Weldyn'e karşı hiçbir görevimiz yok.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-369",
+            "target": "Annuvin eyaleti Elensefar tarafından yönetilmeli! Weldyn’e karşı hiçbir yükümlülüğümüz yok.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-369",
+            "target": "Annuvin eyaleti Elensefar tarafından yönetilecek! Weldyn'e karşı hiçbir yükümlülüğümüz yok.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-376",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 376,
+    "source": "No! I’ll not go so easil—",
+    "title": "20_Return_of_the_Fleet",
+    "speaker": "Lady Jessene",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/376.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "9e8f6700a6309c86cc626cd7e237ef4c2a4931ca297368b17a22282d918c4869"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-376",
+            "target": "Hayır! Bu kadar kolay gitmeyeceğim—",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-376",
+            "target": "Hayır! Bu kadar kolay gitmeyeceğim—",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-376",
+            "target": "Hayır! Bu kadar kolay pes etmeyeceğim—",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-376",
+            "target": "Hayır! Öyle kolay pes etmeyeceğim—",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-376",
+            "target": "Hayır! Bu kadar kolay pes etmeyeceğim—",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-386",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 386,
+    "source": "Sacking goblin villages is all well and good, but corpses and bats will not stand up to full orcish warriors.",
+    "title": "02_Peaceful_Valley",
+    "speaker": "Malin Keshar",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/386.webp",
+      "width": 2382,
+      "height": 1456,
+      "sha256": "edcae57558684ad1a82839ff72e37026c38fe2ddb5bf86105f4aca6ebed508c8"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-386",
+            "target": "Goblin köylerini yağmalamak güzel hoş da cesetler ve yarasalar, tam teşekküllü ork savaşçılarına karşı koyamaz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-386",
+            "target": "Goblin köylerini yağmalamak güzel hoş da, cesetler ve yarasalar gerçek ork savaşçılarına karşı dayanamaz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-386",
+            "target": "Yabanı köylerini yağmalamak güzel bir şey, ama cesetler ve yarasa sürüleri tam donanımlı ork savaşçılarına karşı duramaz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-386",
+            "target": "Goblin köylerini yağmalamak güzel ve iyi, ama cesetler ve yarasalar tam teşekküllü ork savaşçılarına karşı koyamaz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-386",
+            "target": "Goblin köylerini yağmalamak elbette iyi bir şey, ama cesetler ve yarasalar tam donanımlı orkların savaşçılarına karşı duramaz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-407",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 407,
+    "source": "I told you not to bother the ships! Now you’re in for it.",
+    "title": "05_Tirigaz",
+    "speaker": "Marg-Tonz",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/407.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "6431625f243b4f915edd09fb0e945224086f4419e5c29a7ccb1e57352f19350a"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-407",
+            "target": "Sana gemileri rahatsız etmemeni söylemiştim! Şimdi bunun için hazır ol.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-407",
+            "target": "Gemilere bulaşmamanı söylemiştim! Şimdi gününü göreceksin.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-407",
+            "target": "Gemileri rahatsız etmeyin demiştim! Şimdi gününü göreceksin.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-407",
+            "target": "Gemiye dokunma demiştim! Artık başın belada.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-407",
+            "target": "Gemilere bulaşmayın dedim! Şimdi bedelini ödeyeceksiniz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-408",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 408,
+    "source": "<i>Since a few years back, I thinks, but weren’t never her giving out no orders...</i>",
+    "title": "02_Civil_Disobedience",
+    "speaker": "Baldras",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/408.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "851cd4c87fb747b10ea8ea77d8378bd5f11bde5d8a91e6fcd9c03edaca6e5a9a"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-408",
+            "target": "Birkaç yıl önceydi sanırım, ama o zamandan beri hiç emir vermedi...",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-408",
+            "target": "<i>Birkaç yıl öncesinden beri sanırım, ama emirleri veren hiçbir zaman o değildi...</i>",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-408",
+            "target": "<i>Bence birkaç yıl öncesinden beri böyleydi, ama o asla emir vermezdi...</i>",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-408",
+            "target": "<i>Birkaç yıl öncesinden beri sanırım, ama hiç emir verdiğini görmedim...</i>",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-408",
+            "target": "<i>Bence birkaç yıldan beri, ama o hiç emir vermemişti...</i>",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-410",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 410,
+    "source": "Elvish Fighters normally do 3×3 damage with their bows, but this elf has the <i>dextrous</i> trait, which increases the damage output of ranged attacks.",
+    "title": "tutorial",
+    "speaker": "Delfador",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/410.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "b6020bb7a229f6aab66d01ce76e729026cdb0d427408cee393820e2f169cf6d0"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-410",
+            "target": "Elfler normalde yaylarıyla 3×3 hasar verirler, ancak bu elfin <i>çevik</i> özelliği var ve bu da menzilli saldırıların hasarını artırıyor.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-410",
+            "target": "Elf Savaşçıları yaylarıyla normalde 3×3 hasar verir, ancak bu elfte menzilli saldırıların verdiği hasarı artıran <i>becerikli</i> özelliği var.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-410",
+            "target": "Elf Savaşçılar normalde yaylarıyla 3×3 hasar verirler, ancak bu elfin menzilli saldırıların hasarını artıran <i>becerikli</i> özelliği var.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-410",
+            "target": "Elf Savaşçıları yaylarıyla normalde 3×3 hasar verir, ancak bu elfin <i>çevik</i> özelliği var; bu özellik menzilli saldırıların hasar verimini artırır.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-410",
+            "target": "Çeviri yapılacak diyalog: Elvish Fighters normalde yaylarıyla 3×3 hasar verirler, ancak bu elfin <i>becerikli</i> özelliği vardır; bu özellik, menzilli saldırıların hasar çıkışını artırır.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-412",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 412,
+    "source": "I am a lord of the Horse Clans, and we are here on Wesnoth business. You would do well not to bother us.",
+    "title": "10_Dark_Sanctuary",
+    "speaker": "Owaec",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/412.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "08193072e164747a5ad632a2542f85d162cc10e70c080da099420bafba973b25"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-412",
+            "target": "Çeviri yapılacak diyalog: Ben At Klanlarının bir lorduyum ve Wesnoth ile ilgili işlerimiz için buradayız. Bizi rahatsız etmemeniz en iyisi olur.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-412",
+            "target": "Ben Atlı Boyların bir beyiyim ve Wesnoth işleri için buradayız. Bizi rahatsız etmemen en iyisi olur.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-412",
+            "target": "Ben At Klanları'nın bir lorduyum ve buraya Wesnoth işleri için geldik. Bizi rahatsız etmemeniz sizin için daha iyi olur.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-412",
+            "target": "At Klanları'nın bir beyiyim ve Wesnoth'la ilgili bir iş için buradayız. Bizi rahatsız etmeseniz iyi olur.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-412",
+            "target": "At Klanları'nın bir efendisiyim ve buraya Wesnoth işleri için geldik. Bizi rahatsız etmemen senin yararına olur.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-418",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 418,
+    "source": "Dolburras, Owaec has told me of the help you provided his men; both your skill at arms and your tenacious spirit. We wish to offer you this finely crafted shield — an heirloom of my line — and an honor guard as you return to Knalga.",
+    "title": "18_Epilogue",
+    "speaker": "Konrad II",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/418.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "8823405167a008be55d4e78f700d5b6c44b423a69900c0a199052c1bc7c629b6"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-418",
+            "target": "Dolburras, Owaec, adamlarına yardım ettiğini ve hem savaş yeteneğinin hem de yılmaz ruhunun ne kadar etkileyici olduğunu anlattı. Bu güzel işçilikli kalkanı – ailemin mirası – ve Knalga'ya dönüş yolculuğunda sana eşlik edecek bir onur kıtasını sunmak istiyoruz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-418",
+            "target": "Dolburras, Owaec bana adamlarına verdiğin yardımdan; hem silah ustalığından hem de azminden bahsetti. Sana, soyumun bir mirası olan bu ince işçilikle yapılmış kalkanı sunmak ve Knalga'ya dönerken sana bir onur kıtası eşlik etmesini istiyoruz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-418",
+            "target": "Dolburras, Owaec bana senin adamlarına sağladığın yardımı anlattı. Hem silah kullanmadaki becerin hem de azimli ruhun hakkında. Sana bu özenle işlenmiş kalkanı sunmak istiyoruz; bu, soyumuzun bir mirasıdır. Ayrıca Knalga'ya dönerken sana bir onur muhafızları eşlik edecek.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-418",
+            "target": "Dolburras, Owaec bana adamlarına ettiğin yardımdan, hem silah kullanmadaki ustalığından hem de yılmaz ruhundan söz etti. Sana, soyumun yadigârı olan bu ince işçilikli kalkanı ve Knalga’ya dönerken sana eşlik edecek bir şeref kıtası sunmak istiyoruz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-418",
+            "target": "Dolburras, Owaec, adamlarına sağladığın yardımı bana anlattı; hem silah kullanmadaki ustalığını hem de inatçı ruhunu. Knalga'ya dönerken sana bu özenle yapılmış kalkanı —soyuma ait bir aile mirasını— ve bir onur koruması sunmak istiyoruz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-438",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 438,
+    "source": "It was there when I was thrown down here. The hole wasn’t big enough for me to go through, but perhaps one of you might enlarge it?",
+    "title": "05a_01_The_Pursuit",
+    "speaker": "Sister Thera",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/438.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "e53bf43b670d3510a4abfda0463dd94f4af53dc7224c1e2da8a55b757239d355"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-438",
+            "target": "Çeviri yapılacak diyalog: Buraya atıldığımda o delik oradaydı. Delik benim için geçmeye yetecek kadar büyük değildi, ama belki sizden biri onu büyütebilir.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-438",
+            "target": "Buraya itildiğimde delik de oradaydı. Delik, benim geçebileceğim kadar büyük değildi, ama belki sizden biri onu büyütebilir?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-438",
+            "target": "Ben buraya atıldığında oradaydı. Delik benim geçmem için yeterince büyük değildi, ama belki sizden biri onu büyütebilir?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-438",
+            "target": "Buraya atıldığımda oradaydı. Delik benim geçebileceğim kadar büyük değildi ama belki sizden biri onu genişletebilir?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-438",
+            "target": "Buraya atıldığımda oradaydı. Delik benim geçebileceğim kadar büyük değildi ama belki biriniz onu genişletebilir?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-473",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 473,
+    "source": "What the...? (<i>Gurgle</i>) Killed... by... slaves?",
+    "title": "01_Breaking_the_Chains",
+    "speaker": "Al’Tar",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/473.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "a5b77c84094433217202b9ddce677f74d1e1bacf0967ff7b500513f1539e1cb8"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-473",
+            "target": "Ne oluyor...? (<i>Gurgle</i>) Öldürüldü... köleler... tarafından mı?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-473",
+            "target": "Ne...? (<i>Gurultu</i>) Köleler... tarafından... öldürüldüm?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-473",
+            "target": "Ne oluyor...? (<i>Gurgle</i>) Öldürüldü... köleler tarafından mı?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-473",
+            "target": "Ne...? (<i>Gırgır</i>) Köleler tarafından mı öldürüldü?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-473",
+            "target": "Ne...? (Gurgle) Köleler... tarafından... öldürüldüm?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-474",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 474,
+    "source": "What in the world are you? Some sort o’ monster’s appendage set tae lure me down to be yer watery meal, eh?",
+    "title": "15_The_Lost_General",
+    "speaker": "Ulfdain",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/474.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "d172c31bd3a32dc33e6c4e80d588b5552a88429aa64fba1e30d45a87b4ee1e21"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-474",
+            "target": "Dünyada neyin canı? Beni suyun dibine çekip senin sualtı yemeğin yapmak için konmuş bir canavar uzvu musun, öyle mi?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-474",
+            "target": "Sen ne yaratıksın? Beni buraya çekip, suyun içinde yemeğin yapmaya çalışan bir canavarın uzvu musun, ha?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-474",
+            "target": "Çeviri yapılacak diyalog: Sen neyin nesin yahu? Beni suyun içinde bir yemek olarak kandırmak için bir çeşit canavarın uzvu musun, ha?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-474",
+            "target": "Sen de kimsin böyle? Beni aşağıya, sularında yiyeceğin olmaya çekmek için kurulmuş bir canavar uzantısı falan mısın, ha?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-474",
+            "target": "Dünyada nesin sen böyle? Beni aşağı çekip sulu bir öğün yapmak için gönderilmiş bir canavar uzvu musun, ha?",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-480",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 480,
+    "source": "You seem... more sure than I, but  (<i>cough, cough</i>) I have no choice.",
+    "title": "17_Mortality",
+    "speaker": "Ras-Tabahn",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/480.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "f773cc928789e5da2792f15f13d39620e46106a91291a8c11e70693246a11ba6"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-480",
+            "target": "Görünüşe göre... benden daha emin, ama (<i>öksür, öksür</i>) seçeneğim yok.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-480",
+            "target": "Sen benden daha kararlı görünüyorsun... ama (<i>öksürük, öksürük</i>) başka seçeneğim yok.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-480",
+            "target": "Sen... benden daha emin gibisin, ama (<i>öksürür</i>) başka seçeneğim yok.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-480",
+            "target": "Benden... daha emin görünüyorsun ama (<i>öksürük, öksürük</i>) başka seçeneğim yok.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-480",
+            "target": "Sen benden daha emin görünüyorsun, ama (öksürük, öksürük) başka seçeneğim yok.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-481",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 481,
+    "source": "The two suns, a monument to the power and hubris of the fallen Empire of Wesnoth, scorched the earth. The fields dried up, forests died, and swamps turned into mud-cracked plains. Since then the path of the second sun has shifted in the sky, creating the long dark that you are so familiar with every other night. And much evil has spread forth across the lands. The mages of the Empire of Wesnoth still haunt their domains as the undead lords that plague your sands. The surviving humans have descended into barbarity and squalor. Orcs cover the lands killing each other and any that fall into their grasp. The dwarves and trolls hide in their tunnels, in the dark, fighting an endless war. I do not mean to offend your friend, but the majority of them care little for the fate of the surface dwellers. And without their forests the elves have mostly died out, another victim of the chaos and evil that dominates our lands.",
+    "title": "10_Speaking_with_the_Fishes",
+    "speaker": "Melusand",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/481.webp",
+      "width": 2406,
+      "height": 1456,
+      "sha256": "042e05b24da56e99690dd72c7d49160f359bd68a45dc7e4192fe0e5982f27478"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-481",
+            "target": "İki güneş, yıkılan Wesnoth İmparatorluğu'nun gücünün ve kibirinin bir anıtı olarak toprağı kavurdu. Tarlalar kurudu, ormanlar öldü ve bataklıklar çamurlu düzlüklere dönüştü. O zamandan beri ikinci güneşin gökyüzündeki yolu değişti ve her gece gördüğünüz uzun karanlığı yarattı. Ve o zamandan beri birçok kötülük diyara yayıldı. Wesnoth İmparatorluğu'nun büyücüleri, kumlarınızı rahatsız eden ölümsüz lordlar olarak hala bölgelerinde dolaşıyor. Hayatta kalan insanlar vahşete ve sefalete sürüklendi. Orklar diyarı kaplayarak birbirlerini ve ellerine geçen herkesi öldürüyor. Cüceler ve troller tünellerinde, karanlıkta, sonsuz bir savaş vererek saklanıyor. Arkadaşınızı incitmek istemiyorum, ancak çoğunun yüzeyde yaşayanların kaderiyle pek ilgilenmediği açık. Ve ormanları olmadan elfler çoğunlukla yok oldu, bu da topraklarımızı ele geçiren kaos ve kötülüğün bir başka kurbanı.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-481",
+            "target": "Düşmüş Wesnoth İmparatorluğu'nun gücüne ve kibirine bir anıt olan iki güneş, yeri yakıp kavurdu. Tarlalar kurudu, ormanlar öldü, bataklıklar çatlak toprak ovalarına dönüştü. O günden beri ikinci güneşin gökyüzündeki yolu değişti ve her iki günde bir çok aşina olduğunuz uzun karanlığı yarattı. Ve toprakların üzerine çok büyük bir kötülük yayıldı. Wesnoth İmparatorluğu'nun büyücüleri, kumlarınızı işgal eden ölümsüz lordlar olarak hala alanlarında dolaşıyorlar. Hayatta kalan insanlar vahşet ve sefalete sürüklenmiş. Orklar toprakları kaplamış, birbirlerini ve ellerine geçen herkesi öldürüyor. Cüceler ve trollar, karanlıkta, tünel ve mağaralarında saklanıyorlar ve sonsuz bir savaş veriyorlar. Dostunuza hakaret etmek istemiyorum ama onların çoğu, yüzeyde yaşayanların kaderiyle pek ilgilenmiyor. Ve ormanları olmadan elfler de çoğunlukla yok oldu; topraklarımızı yöneten kaos ve kötülüğün bir başka kurbanı.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-481",
+            "target": "Yıkılmış Wesnoth İmparatorluğu'nun gücünün ve kibrinin bir anıtı olan iki güneş, yeryüzünü kavurdu. Tarlalar kurudu, ormanlar yok oldu ve bataklıklar çamur çatlaklarıyla dolu ovalara dönüştü. O zamandan beri ikinci güneşin gökyüzündeki yolu değişti ve her iki gecede bir aşina olduğunuz o uzun karanlık oluştu. Ve toprakların dört bir yanına pek çok kötülük yayıldı. Wesnoth İmparatorluğu'nun büyücüleri, kumlarınızı kasıp kavuran hortlak lordlar olarak hâlâ kendi bölgelerinde kol geziyorlar. Hayatta kalan insanlar barbarlığa ve sefalete sürüklendi. Orklar, birbirlerini ve ellerine geçen herkesi öldürerek toprakları istila etti. Cüceler ve troller tünellerinde, karanlıkta, sonsuz bir savaş vererek saklanıyorlar. Arkadaşınızı kırmak istemem ama çoğunun yüzeyde yaşayanların kaderi pek umurunda değil. Ormanları olmadan elfler ise büyük ölçüde yok oldular; topraklarımıza hükmeden kaos ve kötülüğün bir başka kurbanı daha.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-481",
+            "target": "Düşmüş Wesnoth İmparatorluğu’nun kudret ve kibrinin birer anıtı olan iki güneş, yeryüzünü kavurmuştu. Tarlalar kurudu, ormanlar öldü, bataklıklar çatlaklarla dolu düzlükler hâline geldi. O zamandan beri ikinci güneşin gökyüzündeki yörüngesi değişti ve böylece, artık her iki gecede bir yaşadığınız uzun karanlık başladı. Ülkelere nice kötülük yayıldı. Wesnoth İmparatorluğu’nun büyücüleri, kumlarınıza musallat olan ölümsüz efendiler hâlinde, hâlâ kendi topraklarında kol geziyor. Hayatta kalan insanlar barbarlığa ve sefalete sürüklendi. Orklar dört bir yanı kapladı; birbirlerini ve pençelerine düşen herkesi öldürüyorlar. Cücelerle troller tünellerinde, karanlıkta saklanıp bitmek bilmeyen bir savaş veriyor. Dostunu gücendirmek istemem ama onların çoğu, yeryüzündekilerin akıbetini pek umursamaz. Ormanları olmayınca elflerin çoğu da yok olup gitti; topraklarımızı kasıp kavuran kaos ve kötülüğün bir başka kurbanı oldular.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-481",
+            "target": "İki güneş, düşmüş Wesnoth İmparatorluğu'nun gücüne ve kibriye tanıklık eden bir anıt gibi yeryüzünü kavuruyordu. Tarlalar kurudu, ormanlar yok oldu ve bataklıklar çatlak, çamurlu ovalara dönüştü. O günden beri ikinci güneşin gökyüzündeki rotası değişti ve her gece tanıdık olduğunuz uzun karanlığı yarattı. Ayrıca kötülük, topraklara yayıldı. Wesnoth İmparatorluğu'nun büyücüleri, kumlarınızı saran ölümsüz lordlar olarak hala bölgelerinde dolaşıyor. Hayatta kalan insanlar ise barbarlığa ve sefalete sürüklendi. Orklar toprakları kaplıyor, birbirlerini ve ellerine düşen herkesi öldürüyor. Cüceler ve troll'ler ise tünellerinde, karanlıkta saklanarak sonsuz bir savaş veriyor. Arkadaşınızı rencide etmek istemiyorum, ancak onların çoğu yüzeyde yaşayanların kaderine pek önem vermiyor. Ormanları olmadan elfler de çoğunlukla yok oldu; bu da topraklarımızı kaplayan kaos ve kötülüğün bir başka kurbanı oldu.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "game-tr-495",
+    "task_type": "game_evaluation",
+    "schema_version": 1,
+    "language": "tr",
+    "source_language": "en",
+    "source_index": 495,
+    "source": "This way, into the forest! We’ll be able to lose them in the Grey Woods.",
+    "title": "05_Hide_and_Seek",
+    "speaker": "Hans",
+    "screenshot": {
+      "path": "evaluation_assets/wesnoth_dialogue/495.webp",
+      "width": 2382,
+      "height": 1456,
+      "sha256": "961b62e7eec091c0af212c54db5c4a00bb55dd7b39b03f96735fd62948cde9dc"
+    },
+    "bookmark": false,
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gemma31b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-495",
+            "target": "Bu taraftan, ormana! Onları Gri Ormanlar'da atlatabiliriz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-495",
+            "target": "Bu yöne, ormana! Onları Gri Ormanlarda kaybedeceğiz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-495",
+            "target": "Bu taraftan, ormana! Gri Orman’da izimizi kaybettirebiliriz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-495",
+            "target": "Çeviri yapılacak diyalog: Bu yoldan ormana doğru gidelim! Onları Gri Orman'da kaybedebiliriz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "dialogue-495",
+            "target": "Şuradan, ormanın içine! Onları Gri Orman'da kaybettirebiliriz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
   }
 ]

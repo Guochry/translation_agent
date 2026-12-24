@@ -1,6 +1,6 @@
 template_name: demo_manga_multilingual_comparison_part1
 template_label: Multilingual Manga Comparison — Part 1 (30 pages)
-template_description: Compare six translations of 30 manga pages in seven languages, with independent scores and text annotations.
+template_description: Compare translations of 30 manga pages in eight languages, with independent scores and text annotations.
 default_data_link: data/demo/manga_multilingual_comparison_part1.json
 
 manga_comparison: true
@@ -15,6 +15,7 @@ languages:
   - { code: hi, label: Hindi, native_label: हिन्दी }
   - { code: ka, label: Georgian, native_label: ქართული }
   - { code: ru, label: Russian, native_label: Русский }
+  - { code: tr, label: Turkish, native_label: Türkçe }
   - { code: vi, label: Vietnamese, native_label: Tiếng Việt }
   - { code: zh, label: Simplified Chinese, native_label: 简体中文 }
 manga_text_evaluation: true
@@ -32,7 +33,7 @@ prepend_instructions: true
 instructions: |
   ## Multilingual Manga Comparison — Part 1 (pages 1–30)
 
-  Compare each translation with the Japanese original. Switch A–F to rate each independently. All scores: **0–100, steps of 5** (0 = very poor; 60 = acceptable/pass; 100 = excellent). Leave unfinished scores blank.
+  Compare each translation with the Japanese original. Rate each available translation independently. All scores: **0–100, steps of 5** (0 = very poor; 60 = acceptable/pass; 100 = excellent). Leave unfinished scores blank.
 
   - **Spans:** Choose a label, then highlight translated words: **Strength** = effective, meaning-preserving creative choices in the target language, such as idioms, wordplay, or cultural references; **Error** = inaccurate or unnatural wording. **Okay** = acceptable—leave it unmarked.
   - **Region fidelity:** Translation meaning, accuracy, completeness, style, tone, and naturalness compared with Japanese.

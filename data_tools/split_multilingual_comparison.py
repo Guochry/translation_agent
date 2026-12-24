@@ -36,7 +36,7 @@ def split_tasks(tasks, first_count=30):
     return parts, len(reference), list(groups)
 
 
-def prepare(root=ROOT, input_path=None, first_count=30):
+def prepare(root=ROOT, input_path=None, first_count=30, write_templates=True):
     root = Path(root)
     input_path = Path(input_path) if input_path else root / f'public/data/demo/{STEM}.json'
     tasks = json.loads(input_path.read_text(encoding='utf-8'))
@@ -51,11 +51,12 @@ def prepare(root=ROOT, input_path=None, first_count=30):
         temporary = output.with_suffix('.tmp')
         temporary.write_text(json.dumps(part, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         temporary.replace(output)
-        config = template.replace(f'demo_{STEM}', f'demo_{stem}').replace(f'data/demo/{STEM}.json', f'data/demo/{stem}.json')
-        config = config.replace('template_label: Multilingual Manga Comparison', f'template_label: Multilingual Manga Comparison — Part {number} ({count} pages)')
-        config = config.replace('## Multilingual Manga Comparison', f'## Multilingual Manga Comparison — Part {number} (pages {start}–{end})')
-        config = config.replace(f'of {total} manga pages', f'of {count} manga pages')
-        (root / f'public/templates/demo/{stem}.yml').write_text(config, encoding='utf-8')
+        if write_templates:
+            config = template.replace(f'demo_{STEM}', f'demo_{stem}').replace(f'data/demo/{STEM}.json', f'data/demo/{stem}.json')
+            config = config.replace('template_label: Multilingual Manga Comparison', f'template_label: Multilingual Manga Comparison — Part {number} ({count} pages)')
+            config = config.replace('## Multilingual Manga Comparison', f'## Multilingual Manga Comparison — Part {number} (pages {start}–{end})')
+            config = config.replace(f'of {total} manga pages', f'of {count} manga pages')
+            (root / f'public/templates/demo/{stem}.yml').write_text(config, encoding='utf-8')
         reports.append(dict(part=number, original_positions=[start, end], pages_per_language=count,
                             languages=languages, task_records=len(part), dataset=output.relative_to(root).as_posix()))
     report = dict(source=input_path.name, total_pages_per_language=total, parts=reports,
@@ -69,5 +70,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--input', type=Path)
     parser.add_argument('--first-count', type=int, default=30)
+    parser.add_argument('--data-only', action='store_true', help='Preserve custom instructions and features in each part')
     args = parser.parse_args()
-    prepare(input_path=args.input, first_count=args.first_count)
+    prepare(input_path=args.input, first_count=args.first_count, write_templates=not args.data_only)

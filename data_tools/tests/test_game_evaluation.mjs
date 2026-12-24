@@ -7,7 +7,7 @@ import { labelRegionSpan } from '../../src/assets/js/manga-span-util.js';
 
 const root = new URL('../../public/', import.meta.url);
 const data = JSON.parse(readFileSync(new URL('data/demo/game_dialogue_multilingual.json', root)));
-const languages = ['ar', 'es', 'hi', 'ka', 'ru', 'vi', 'zh-CN'];
+const languages = ['ar', 'es', 'hi', 'ka', 'ru', 'tr', 'vi', 'zh-CN'];
 
 test('the same 50 dialogue scenes and their original images are available in every language', () => {
     validateGameDataset(data, languages);
