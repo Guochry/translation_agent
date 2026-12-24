@@ -7,9 +7,10 @@
     "ru": 50,
     "vi": 50,
     "zh": 50,
-    "tr": 50
+    "tr": 50,
+    "es": 50
   },
-  "tasks": 400,
+  "tasks": 450,
   "candidate_ids": [
     "baseline",
     "qwen27b",
@@ -18,7 +19,7 @@
     "gpt",
     "translategemma27b"
   ],
-  "completed_new_candidates": 1965,
+  "completed_new_candidates": 2215,
   "missing_new_candidates": 35,
   "missing_by_language": {
     "vi": 1,
@@ -28,9 +29,9 @@
     "ru": 1,
     "tr": 13
   },
-  "skipped_regions": 12,
-  "source_image_bytes": 1858012736,
-  "packaged_image_bytes": 882657386,
+  "skipped_regions": 13,
+  "source_image_bytes": 2094298872,
+  "packaged_image_bytes": 994991230,
   "missing_outputs": [
     {
       "profile": "qwen27b",

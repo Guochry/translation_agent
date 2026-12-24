@@ -9,7 +9,7 @@ import fables from '../../assets/tasks/fables.svg';
 document.title = 'Annotation tasks · Translation Evaluation';
 const help = ref(null);
 const tasks = [
-    { id: 'manga_multilingual_comparison_part1', title: 'Manga', image: manga, size: '30 pages', source: 'Japanese', languages: 8 },
+    { id: 'manga_multilingual_comparison_part1', title: 'Manga', image: manga, size: '30 pages', source: 'Japanese', languages: 9 },
     { id: 'subtitle_multilingual', title: 'Subtitles', batch: 1, image: sunset, size: '50 clips', source: 'Chinese', languages: 8 },
     { id: 'subtitle_multilingual_batch2', title: 'Subtitles', batch: 2, image: moonlight, size: '50 clips', source: 'Chinese', languages: 8 },
     { id: 'game_dialogue_multilingual', title: 'Game dialogue', image: castle, size: '50 screenshots', source: 'English', languages: 8 },

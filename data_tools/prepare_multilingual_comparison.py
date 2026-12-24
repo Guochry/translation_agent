@@ -1,4 +1,4 @@
-"""Package six-candidate multilingual evaluation with exact source pairs and pixel-identical WebP images."""
+"""Package multilingual manga comparisons with exact source pairs and pixel-identical WebP images."""
 import argparse
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -64,6 +64,14 @@ def prepare(source_root=DEFAULT_SOURCE, baseline_json=None, workers=8, include_b
     languages = manifest['scope']['languages']
     if len(profiles) != len(set(profiles)) or not profiles:
         raise ValueError('Model profiles must be distinct and nonempty')
+    # Spanish has model renders only. Reuse the source page and shared references
+    # without borrowing another language's transcription or baseline translation.
+    baseline_languages = {hit['language'] for hit in baseline}
+    if 'es' in languages and 'es' not in baseline_languages:
+        for source in [hit for hit in baseline if hit['language'] == 'en']:
+            page = {k: source[k] for k in ('page_key', 'original_image', 'reference_texts', 'reference_texts_ja')}
+            meta = {k: source['metadata'][k] for k in ('book_title', 'page_index', 'filename_stem', 'original_sha256')}
+            baseline.append(dict(page, language='es', language_label='Spanish', metadata=dict(meta, language='es')))
     if set(languages) != {hit['language'] for hit in baseline}:
         raise ValueError('Language coverage differs from the existing multilingual task')
     base = {(hit['language'], hit['page_key']): hit for hit in baseline}
@@ -156,7 +164,7 @@ def prepare(source_root=DEFAULT_SOURCE, baseline_json=None, workers=8, include_b
         task['id'] = f'multilingual-comparison50:{language}:{key}'
         task['metadata'].pop('translated_sha256', None)
         candidates = []
-        if include_baseline:
+        if include_baseline and language in baseline_languages:
             candidate = {name: copy.deepcopy(original_task[name]) for name in ['translated_image', 'translation_regions', 'metadata']}
             candidate.update(id='baseline', available=True, fidelity_score=None, presentation_score=None)
             for region in candidate.get('translation_regions') or []:
@@ -165,6 +173,8 @@ def prepare(source_root=DEFAULT_SOURCE, baseline_json=None, workers=8, include_b
         for profile in profiles:
             identity = (profile, language, key)
             if identity not in completed:
+                if language not in baseline_languages:
+                    continue
                 candidates.append(dict(id=profile, available=False, translated_image=None, translation_regions=[],
                                        fidelity_score=None, presentation_score=None,
                                        metadata={'missing_reason': missing[identity]['reason']}))
@@ -187,7 +197,9 @@ def prepare(source_root=DEFAULT_SOURCE, baseline_json=None, workers=8, include_b
                     render_status=region['render_status'], render_reason=region.get('render_reason'),
                     font_size=region.get('font_size'), quality_score=None, presentation_score=None, edits=[]))
             candidates.append(candidate)
-        # A-F are stable for a source page across languages; model identities remain in exports.
+        if len(candidates) < 2:
+            raise ValueError(f'Not enough translations to compare for {language}: {key}')
+        # Keep the relative model order stable across languages.
         candidates.sort(key=lambda candidate: hashlib.sha256(f'{key}:{candidate["id"]}'.encode()).hexdigest())
         task.update(candidates=candidates, edits=[])
         tasks.append(task)

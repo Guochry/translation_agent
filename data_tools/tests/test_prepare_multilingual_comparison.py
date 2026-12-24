@@ -53,6 +53,33 @@ class MultilingualComparisonPackagingTests(unittest.TestCase):
             self.assertEqual(source.convert('RGBA').tobytes(),packed.convert('RGBA').tobytes())
         self.assertEqual(tasks,self.run_converter())
         self.assertEqual(json.loads(self.basepath.read_text()),self.baseline)
+    def test_spanish_reuses_only_shared_sources_and_omits_the_baseline(self):
+        self.baseline[0]['metadata'].update(book_title='book', page_index=5, filename_stem='004',
+                                             language='en', transcription_model='english-only')
+        self.write(self.basepath, self.baseline)
+        self.manifest['scope']['languages'].append('es')
+        for profile in self.manifest['scope']['profiles']:
+            doc = json.loads((self.source / 'gpt/en/book__004.json').read_text())
+            doc.update(profile=profile, target_language='es')
+            doc['regions'][0].update(text_translated='Español', rendered_text='ESPAÑOL')
+            image = Path(profile) / 'es/book__004.png'
+            text = image.with_suffix('.json')
+            self.write(self.source / text, doc)
+            (self.source / image).write_bytes((self.source / 'gpt/en/book__004.png').read_bytes())
+            row = dict(self.manifest['images'][0], profile=profile, target_language='es', image=str(image),
+                       text_json=str(text), text_json_sha256=module.sha(self.source / text))
+            self.manifest['images'].append(row)
+        self.write(self.source / 'manifest.json', self.manifest)
+        english, spanish = self.run_converter()
+        self.assertEqual(spanish['language_label'], 'Spanish')
+        self.assertEqual(spanish['metadata']['language'], 'es')
+        self.assertNotIn('transcription_model', spanish['metadata'])
+        self.assertEqual(spanish['reference_texts'], english['reference_texts'])
+        self.assertEqual([c['id'] for c in spanish['candidates']],
+                         [c['id'] for c in english['candidates'] if c['id'] != 'baseline'])
+        for c in spanish['candidates']:
+            self.assertEqual(c['translation_regions'][0]['target'], 'Español')
+
     def test_rejects_altered_source_text_and_unaccounted_missing_pages(self):
         text=self.source/'gpt/en/book__004.json';d=json.loads(text.read_text());d['regions'][0]['text_ja']='違う';self.write(text,d)
         self.manifest['images'][0]['text_json_sha256']=module.sha(text);self.write(self.source/'manifest.json',self.manifest)

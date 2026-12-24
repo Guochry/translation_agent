@@ -1,6 +1,6 @@
 template_name: demo_manga_multilingual_comparison_part2
 template_label: Multilingual Manga Comparison — Part 2 (20 pages)
-template_description: Compare translations of 20 manga pages in eight languages, with independent scores and text annotations.
+template_description: Compare translations of 20 manga pages in nine languages, with independent scores and text annotations.
 default_data_link: data/demo/manga_multilingual_comparison_part2.json
 
 manga_comparison: true
@@ -12,6 +12,7 @@ external_asset_base: https://raw.githubusercontent.com/Guochry/translation_agent
 languages:
   - { code: ar, label: Arabic, native_label: العربية }
   - { code: en, label: English, native_label: English }
+  - { code: es, label: Spanish, native_label: Español }
   - { code: hi, label: Hindi, native_label: हिन्दी }
   - { code: ka, label: Georgian, native_label: ქართული }
   - { code: ru, label: Russian, native_label: Русский }

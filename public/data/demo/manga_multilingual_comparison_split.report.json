@@ -17,9 +17,10 @@
         "ru",
         "vi",
         "zh",
-        "tr"
+        "tr",
+        "es"
       ],
-      "task_records": 240,
+      "task_records": 270,
       "dataset": "public/data/demo/manga_multilingual_comparison_part1.json"
     },
     {
@@ -37,9 +38,10 @@
         "ru",
         "vi",
         "zh",
-        "tr"
+        "tr",
+        "es"
       ],
-      "task_records": 160,
+      "task_records": 180,
       "dataset": "public/data/demo/manga_multilingual_comparison_part2.json"
     }
   ],
