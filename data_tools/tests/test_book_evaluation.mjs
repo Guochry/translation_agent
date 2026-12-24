@@ -5,7 +5,7 @@ import { bookCandidateDisplayText, bookFableRated, restoreBookAnnotations, valid
 import { cloneSubtitleData as clone, resetSubtitleClip, startSubtitlePostEdit } from '../../src/assets/js/subtitle-util.js';
 
 const data = JSON.parse(fs.readFileSync(new URL('../../public/data/demo/book_multilingual.json', import.meta.url)));
-const languages = ['ar', 'hi', 'ka', 'ru', 'vi', 'zh-CN'];
+const languages = ['ar', 'hi', 'ka', 'ru', 'tr', 'vi', 'zh-CN'];
 
 test('Chinese reference reflows single and double body breaks without shifting spans', () => {
     const raw = '标题\n\n第一段换\n行，中间又换\n\n行继续。';

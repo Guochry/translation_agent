@@ -10,6 +10,7 @@ languages:
   - { code: hi, label: Hindi, native_label: हिन्दी }
   - { code: ka, label: Georgian, native_label: ქართული }
   - { code: ru, label: Russian, native_label: Русский }
+  - { code: tr, label: Turkish, native_label: Türkçe }
   - { code: vi, label: Vietnamese, native_label: Tiếng Việt }
   - { code: zh-CN, label: Simplified Chinese, native_label: 简体中文 }
 instructions: |

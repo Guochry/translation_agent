@@ -6322,6 +6322,1586 @@
   {
     "task_type": "book_evaluation",
     "schema_version": 1,
+    "id": "book-tr-2",
+    "language": "tr",
+    "source_index": 2,
+    "source_language": "en",
+    "title": "THE ASS AND THE MULE",
+    "source": "A certain man who had an Ass and a Mule loaded them both up one\nday and set out upon a journey. So long as the road was fairly\nlevel, the Ass got on very well: but by and by they came to a place\namong the hills where the road was very rough and steep, and the\nAss was at his last gasp. So he begged the Mule to relieve him of a\npart of his load: but the Mule refused. At last, from sheer\nweariness, the Ass stumbled and fell down a steep place and was\nkilled. The driver was in despair, but he did the best he could: he\nadded the Ass's load to the Mule's, and he also flayed the Ass and\nput his skin on the top of the double load. The Mule could only\njust manage the extra weight, and, as he staggered painfully along,\nhe said to himself, \"I have only got what I deserved: if I had been\nwilling to help the Ass at first, I should not now be carrying his\nload and his skin into the bargain.\"",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-2",
+            "target": "Eşek ve Katır\n\nEşeği ve katırı olan bir adam, bir gün ikisini de yükledi ve yolculuğa çıktı. Yol düzlük olduğu sürece eşek rahatça ilerliyordu; ancak zamanla engebelik ve dik bir yola ulaştılar ve eşek son nefesini vermek üzereydi. Bu nedenle yükünün bir kısmını kendisinden alması için katırdan yalvardı; ancak katır reddetti. Sonunda aşırı yorgunluktan eşek tökezledi, dik bir yerden düştü ve öldü. Sürücü umutsuzdu, ancak elinden gelenin en iyisini yaptı: Eşeğin yükünü katırın yüküne ekledi ve eşeği de derisinden soydurup derisini iki kat yükün üzerine koydu. Katır sadece ekstra ağırlığı taşıyabildi ve acı içinde sendelerken kendi kendine dedi: \"Sadece hak ettiğimi aldım. Eğer başlangıçta eşeğe yardım etmeye istekli olsaydım, şimdi onun yükünü ve derisini de taşımak zorunda kalmazdım.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-2",
+            "target": "EŞEK VE KATIR\n\nBir adamın bir eşeği ve bir katırı vardı; bir gün her ikisine de yük yükleyip yola koyuldu. Yol düz olduğu sürece eşek gayet iyi ilerliyordu; ancak bir süre sonra yolun çok engebeli ve dik olduğu dağlık bir bölgeye geldiler ve eşek nefes nefese kalıp bitap düştü. Bu yüzden katırdan, yükünün bir kısmını alarak kendisini rahatlatmasını rica etti; fakat katır bunu reddetti. Sonunda eşek, aşırı yorgunluktan dolayı tökezleyip dik bir yamaçtan aşağı yuvarlandı ve can verdi. Sürücü büyük bir üzüntüye kapıldı ama elinden gelenin en iyisini yaptı: Eşeğin yükünü katırınkine ekledi, ayrıca eşeğin derisini yüzüp bu çift katlı yükün en üstüne koydu. Katır, eklenen ağırlığı ancak taşıyabiliyordu ve acı içinde sendeleyerek ilerlerken kendi kendine şöyle dedi: \"Hak ettiğimi buldum; eğer en başında eşeğe yardım etmeye razı olsaydım, şimdi hem yükünü hem de üstüne derisini taşımak zorunda kalmazdım.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-2",
+            "target": "EŞEK VE KATIR\n\nBir adamın bir eşeğiyle bir katırı varmış. Bir gün ikisini de yükleyip yola koyulmuş. Yol dümdüz olduğu sürece eşek gayet iyi gidiyormuş; ama az sonra tepelik bir yerde, yolun çok engebeli ve dik olduğu bir yere varmışlar. Eşeğin artık takati kalmamış. Yükünün bir kısmını alması için katıra yalvarmış, ama katır bunu reddetmiş. Sonunda, büsbütün yorgun düşen eşek tökezleyip dik bir yamaçtan aşağı yuvarlanarak ölmüş. Sürücüsü çaresizliğe kapılmış ama elinden geleni yapmış: eşeğin yükünü katırın yüküne eklemiş, sonra da eşeğin derisini yüzüp iki kat yükün üzerine koymuş. Katır bu ek ağırlığı zar zor taşıyormuş. Acıyla sendeleyerek ilerlerken kendi kendine şöyle demiş: “Başımda olanı hak ettim. Başta eşeğe yardım etmeye yanaşsaydım şimdi hem onun yükünü hem de derisini taşımak zorunda kalmazdım.”",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-2",
+            "target": "EŞEK VE KATIR\n\nBir gün, bir eşeği ve bir katırı olan bir adam, ikisini de yüklerle doldurup bir yolculuğa çıktı. Yol nispeten düzken, eşek çok iyi dayanıyordu; ancak bir süre sonra, yolun çok engebeli ve dik olduğu, tepelerin arasında bir yere geldiler ve eşek artık dayanacak gücü kalmamıştı. Bu yüzden katırdan yükünün bir kısmını almasını istedi; ancak katır kabul etmedi. Sonunda, aşırı yorgunluktan, eşek tökezledi ve dik bir yerden aşağı yuvarlandı ve öldü. Araba sürücüsü umutsuzluğa kapıldı, ancak elinden geleni yaptı: eşeğin yükünü katırın yüküne ekledi, ayrıca eşeği yüzdü ve derisini çift yükün üzerine yerleştirdi. Katır, ek yükü ancak zorlukla taşıyabiliyordu ve acı içinde yürürken kendi kendine şöyle dedi: \"Şimdi hak ettiğimi alıyorum: eğer en başından eşeğe yardım etmeye istekli olsaydım, şimdi onun yükünü ve derisini de taşımak zorunda kalmazdım.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-2",
+            "target": "EŞEK VE MULA\n\nBelirli bir adamın bir eşeği ve bir mulası vardı. Bir gün ikisini de yükleyip yola koyuldular. Yol düz olduğu sürece eşek gayet iyi gidiyordu; ancak zamanla dağlık bir bölgeye geldiler ve yol çok engebeli ve dikleşti. Eşek son nefesindeydi. Bunun üzerine mula, yükünün bir kısmını almasını rica etti; fakat mula reddetti. Sonunda, aşırı yorgunluktan eşek takıldı, dik bir yere yuvarlandı ve öldü. Sürücü çaresiz kaldı, ama yapabileceğini yaptı: eşeğin yükünü mulanın yüküne ekledi, ardından eşeği soydu ve derisini çift yükün üzerine serdi. Mula fazladan yükü ancak zorla taşıyabildi; acı içinde topallayarak ilerlerken kendi kendine şöyle dedi: \"Sadece hak ettiğimi aldım. Başlangıçta eşeğe yardım etmeye razı olsaydım, şimdi hem yükünü hem de derisini taşırmazdım.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-9",
+    "language": "tr",
+    "source_index": 9,
+    "source_language": "en",
+    "title": "THE LION, THE WOLF, AND THE FOX",
+    "source": "A Lion, infirm with age, lay sick in his den, and all the beasts\nof the forest came to inquire after his health with the exception\nof the Fox. The Wolf thought this was a good opportunity for paying\noff old scores against the Fox, so he called the attention of the\nLion to his absence, and said, \"You see, sire, that we have all\ncome to see how you are except the Fox, who hasn't come near you,\nand doesn't care whether you are well or ill.\" Just then the Fox\ncame in and heard the last words of the Wolf. The Lion roared at\nhim in deep displeasure, but he begged to be allowed to explain his\nabsence, and said, \"Not one of them cares for you so much as I,\nsire, for all the time I have been going round to the doctors and\ntrying to find a cure for your illness.\" \"And may I ask if you have\nfound one?\" said the Lion. \"I have, sire,\" said the Fox, \"and it is\nthis: you must flay a Wolf and wrap yourself in his skin while it\nis still warm.\" The Lion accordingly turned to the Wolf and struck\nhim dead with one blow of his paw, in order to try the Fox's\nprescription; but the Fox laughed and said to himself, \"That's what\ncomes of stirring up ill-will.\"",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-9",
+            "target": "ASLAN, KURT VE TILKI\n\nYaşlılıktan güçten düşmüş bir aslan, ininde hasta yatıyordu ve ormandaki tüm hayvanlar, tilki hariç, onun nasıl olduğunu öğrenmek için yanına geldi. Kurt, bunun tilkiye karşı eski hesapları kapatmak için iyi bir fırsat olduğunu düşündü, bu yüzden aslanın dikkatini tilkinin yokluğuna çekti ve şöyle dedi: \"Görüyorsunuz, efendim, hepimiz sizi nasıl gördüğünüzü öğrenmek için geldik, ancak tilki yanınıza bile gelmedi ve sizin iyi olup olmadığınızla ilgilenmiyor.\" Tam o sırada tilki içeri girdi ve kurtun son sözlerini duydu. Aslan, büyük bir öfkeyle ona bağırdı, ancak tilkinin yokluğunu açıklamasına izin verilmesini istedi ve şöyle dedi: \"Sizden bu kadar çok kimse, efendim, benim kadar endişelenmiyor, çünkü ben sürekli doktorları ziyaret ettim ve hastalığınıza bir çare bulmaya çalıştım.\" Aslan, \"Peki, bir çare bulabildiniz mi?\" diye sordu. Tilki, \"Evet, efendim,\" dedi, \"ve bu şöyle: bir kurdu yüzerek derisini almalı ve derisi hala sıcakken onunla kendinizi sarmalısınız.\" Aslan, buna göre kurda döndü ve tilkinin önerisini denemek için tek bir pençe darbesiyle onu öldürdü; ancak tilki güldü ve kendi kendine şöyle dedi: \"İşte, kötü niyet uyandırmanın sonucu bu.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-9",
+            "target": "ASLAN, KURT VE TİLKİ\n\nYaşlılıktan dolayı halsiz düşmüş bir Aslan, ininde hasta yatıyordu; Tilki hariç ormandaki tüm hayvanlar onun sağlığını sormaya geldi. Kurt, bunu Tilki ile olan eski hesaplarını kapatmak için iyi bir fırsat olarak gördü; Aslan'ın dikkatini Tilki'nin yokluğuna çekerek şöyle dedi: \"Görüyorsunuz ya efendim, Tilki dışında hepimiz sizin nasıl olduğunuzu görmeye geldik. O ise yanınıza bile uğramadı, iyi olup olmadığınız zerre umurunda değil.\" Tam o sırada içeri giren Tilki, Kurt'un son sözlerini işitti. Aslan, büyük bir öfkeyle ona kükredi; ancak Tilki, yokluğunu açıklamak için izin istedi ve şöyle dedi: \"Efendim, hiçbiri sizi benim kadar düşünmedi; ben tüm bu süre boyunca doktorları dolaştım ve hastalığınız için bir çare aramaya çalıştım.\" Aslan, \"Peki, bir çare bulabildin mi?\" diye sordu. Tilki, \"Evet efendim,\" dedi, \"çare şudur: Bir Kurdu yüzmeli ve derisi henüz sıcakken kendinizi ona sarmalısınız.\" Bunun üzerine Aslan, Tilki'nin reçetesini denemek için Kurt'a döndü ve pençesinin tek bir darbesiyle onu öldürdü; Tilki ise gülerek kendi kendine şöyle dedi: \"Kötülük tohumları ekmenin sonu budur.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-9",
+            "target": "Aslan, Kurt ve Tilki\n\nYaşlılığından dolayı hasta olan bir aslan, mağarasında yatıyordu. Ormanın tüm hayvanları onun sağlığını sormak için gelmişti, ancak tilki hariç. Kurt, tilkiye karşı eski hesapları kapatmak için bu fırsatı iyi değerlendirdi ve aslanın dikkatini tilkinin yokluğuna çekti: \"Görüyorsunuz efendim, hepimiz sizin durumunuzu öğrenmek için geldik, ancak tilki size yaklaşmadı ve sizin iyi olup olmadığınız umrunda değil.\" Tam o sırada tilki içeri girdi ve kurdun son sözlerini duydu. Aslan, tilkiye derin bir öfkeyle kükredi, ancak tilki, yokluğunu açıklamaya izin istedi ve şöyle dedi: \"Onlardan hiçbiri sizi benim kadar önemsemiyor efendim, çünkü ben hep doktorlara gidip hastalığınızın çaresini arıyordum.\" \"Peki, bir çare bulabildin mi?\" diye sordu aslan. \"Evet efendim,\" dedi tilki, \"ve o da şudur: Bir kurdun derisini yüzmeli ve derisi henüz sıcakken onun derisiyle kendinizi sarmalamalısınız.\" Aslan, tilkinin tavsiyesini denemek için kurdun yanına döndü ve pençesiyle bir darbe ile onu öldürdü. Ancak tilki güldü ve kendi kendine şöyle dedi: \"İşte kötü niyetli davranmanın sonucu budur.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-9",
+            "target": "ASLAN, KURT VE TILKI\n\nYaşlılığından ötürü hasta olan bir aslan, yuvasında yatarak hastalanmıştı; ormandaki tüm hayvanlar onun halini sormaya geldi, ancak tilki hariç. Kurt, bu fırsatı tilkiye karşı eski hesapları kapatmak için uygun buldu ve aslanın dikkatini tilkinin yokluğuna çekerek şöyle dedi: \"Görüyorsunuz efendim, tilki hariç hepiniz halinizi sormaya geldiniz; o ise yanınıza yaklaşmadı, ne iyi olduğunuz ne de hasta olduğunuz umurunda değil.\" Tam o sırada tilki içeri girdi ve kurdun son sözlerini duydu. Aslan, derin bir öfkeyle ona hırladı; ancak tilki, yokluğunu açıklamaya izin verilmesini yalvardı ve şöyle dedi: \"Efendim, onlardan hiçbiri sizin için benim kadar endişelenmez; çünkü tüm bu süre boyunca doktorları dolaşıp hastalığınız için bir şifa aradım.\" \"Peki, bir şifa buldunuz mu?\" diye sordu aslan. \"Buldum efendim,\" dedi tilki, \"ve şudur: Bir kurdun derisini soyup, derisi henüz sıcakken onu üzerinize sarın.\" Aslan, tilkinin reçetesini denemek için hemen kurduna döndü ve tek bir pençe vuruşuyla onu öldürdü; ancak tilki güldü ve kendi kendine şöyle dedi: \"İşte kin uyandırmak bununla sonuçlanır.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-9",
+            "target": "ASLAN, KURT VE TİLKİ\n\nYaşlılıktan takatsiz düşen bir Aslan, ininde hasta yatıyordu. Tilki dışında ormandaki bütün hayvanlar hâlini hatırını sormaya geldi. Kurt, Tilki’den eski bir hesabı görmek için bunun iyi bir fırsat olduğunu düşündü; Aslan’ın dikkatini onun yokluğuna çekerek şöyle dedi: “Bakın efendim, Tilki dışında hepimiz nasıl olduğunuzu görmeye geldik. O yanınıza bile uğramadı; iyi misiniz, hasta mısınız, umurunda değil.” Tam o sırada Tilki içeri girdi ve Kurt’un son sözlerini duydu. Aslan büyük bir öfkeyle ona kükredi. Tilki ise yokluğunu açıklamasına izin verilmesi için yalvardı ve şöyle dedi: “Efendim, sizi hiç kimse benim kadar düşünmüyor. Çünkü ben bütün bu süre boyunca doktorları dolaşıp hastalığınıza bir çare bulmaya çalışıyordum.” “Peki, bir çare bulabildin mi?” diye sordu Aslan. “Buldum efendim,” dedi Tilki. “Bir Kurdu yüzmeli, derisi hâlâ sıcakken de ona sarınmalısınız.” Bunun üzerine Aslan, Tilki’nin reçetesini denemek için Kurda döndü ve tek pençe darbesiyle onu öldürdü. Tilki ise gülerek kendi kendine, “İşte düşmanlık tohumları ekmenin sonu,” dedi.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-13",
+    "language": "tr",
+    "source_index": 13,
+    "source_language": "en",
+    "title": "THE OLD WOMAN AND THE DOCTOR",
+    "source": "An Old Woman became almost totally blind from a disease of the\neyes, and, after consulting a Doctor, made an agreement with him in\nthe presence of witnesses that she should pay him a high fee if he\ncured her, while if he failed he was to receive nothing. The Doctor\naccordingly prescribed a course of treatment, and every time he\npaid her a visit he took away with him some article out of the\nhouse, until at last, when he visited her for the last time, and\nthe cure was complete, there was nothing left. When the Old Woman\nsaw that the house was empty she refused to pay him his fee; and,\nafter repeated refusals on her part, he sued her before the\nmagistrates for payment of her debt. On being brought into court\nshe was ready with her defence. \"The claimant,\" said she, \"has\nstated the facts about our agreement correctly. I undertook to pay\nhim a fee if he cured me, and he, on his part, promised to charge\nnothing if he failed. Now, he says I am cured; but I say that I am\nblinder than ever, and I can prove what I say. When my eyes were\nbad I could at any rate see well enough to be aware that my house\ncontained a certain amount of furniture and other things; but now,\nwhen according to him I am cured, I am entirely unable to see\nanything there at all.\"",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-13",
+            "target": "YAŞLI KADIN VE DOKTOR\n\nYaşlı bir kadın, gözlerindeki bir hastalık nedeniyle neredeyse tamamen kör olmuştu. Bir doktora danıştıktan sonra, şahitler huzurunda onunla bir anlaşma yaptı: Eğer doktor onu iyileştirirse yüksek bir ücret ödeyecek, ancak başaramazsa doktor hiçbir şey almayacaktı. Bunun üzerine doktor bir tedavi programı uyguladı ve her ziyaretinde evden bir eşyayı yanına alıp götürdü; ta ki son ziyaretinde tedavi tamamlandığında evde hiçbir şey kalmayana dek. Yaşlı kadın evin boşaldığını görünce doktora ücretini ödemeyi reddetti; kadının defalarca reddetmesi üzerine doktor, borcun ödenmesi için onu hakimlerin huzuruna çıkardı. Mahkemeye çıkarıldığında kadın savunmasını hazırlamıştı. \"Davacı,\" dedi kadın, \"anlaşmamızla ilgili gerçekleri doğru anlattı. Eğer beni iyileştirirse ona bir ücret ödemeyi taahhüt ettim, o da başaramazsa hiçbir ücret talep etmeyeceğine söz verdi. Şimdi kendisi iyileştiğimi söylüyor; fakat ben her zamankinden daha kör olduğumu söylüyorum ve bunu kanıtlayabilirim. Gözlerim kötü olduğunda, en azından evimde belli miktarda mobilya ve eşya olduğunu fark edecek kadar görebiliyordum; ancak şimdi, onun iddiasına göre iyileşmişken, orada hiçbir şeyi göremiyorum.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-13",
+            "target": "İHTİYAR KADIN VE DOKTOR\n\nBir ihtiyar kadın, göz hastalığı nedeniyle neredeyse tamamen kör olmuştu. Bir doktora danıştıktan sonra, onu iyileştirirse yüksek bir ücret ödeyeceğine, başarısız olursa hiçbir şey almamasına dair tanıklar huzurunda bir anlaşma yaptılar. Doktor, bir tedavi yöntemi önerdi ve her ziyaretinde evden bir eşya alarak gitti. Son ziyaretinde tedavi tamamlanmışken evde hiçbir şey kalmamıştı. İhtiyar kadın evin boş olduğunu görünce doktorun ücretini ödemeyi reddetti. Kendisinin tekrarlanan reddetmelerinden sonra doktor, borcunu ödemesi için onu mahkemeye verdi. Mahkemeye getirildiğinde savunması için hazırdı. \"Davacı,\" dedi, \"anlaşmamızla ilgili gerçekleri doğru bir şekilde ifade etti. Beni iyileştirirse ona bir ücret ödeyeceğime söz verdim ve o da başarısız olursa hiçbir şey talep etmeyeceğine söz verdi. Şimdi o, benim iyileştiğimi söylüyor; ama ben, her zamankinden daha da kör olduğumu söylüyorum ve söylediklerimi kanıtlayabilirim. Gözlerim kötü durumdayken bile evimde belirli miktarda mobilya ve diğer eşyaların olduğunu görebilecek kadar iyi görebiliyordum; ama şimdi, onun dediğine göre iyileşmişken, orada hiçbir şey göremiyorum.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-13",
+            "target": "YAŞLI KADIN VE HEKİM\n\nYaşlı bir kadın, gözlerindeki bir hastalık yüzünden neredeyse tamamen kör oldu. Bir hekime danıştıktan sonra, tanıkların huzurunda onunla bir anlaşma yaptı: Hekim kadını iyileştirirse ona yüksek bir ücret ödeyecek, iyileştiremezse hiçbir şey vermeyecekti. Hekim de buna göre bir tedavi uygulamaya başladı. Her ziyarete gelişinde evden bir eşya alıp götürdü; sonunda, kadını son kez ziyaret ettiğinde ve tedavi tamamlandığında, evde hiçbir şey kalmamıştı. Yaşlı kadın evin bomboş olduğunu görünce ücretini ödemeyi reddetti. Kadın tekrar tekrar ödeme yapmayı reddedince hekim, borcunu tahsil etmek için onu hâkimlerin önüne çıkardı. Mahkemeye getirildiğinde kadın savunmasını hazırlamıştı:\n\n“Davacı,” dedi, “aramızdaki anlaşmanın şartlarını doğru aktardı. Beni iyileştirirse ona bir ücret ödemeyi kabul ettim; o da iyileştiremezse hiçbir ücret almayacağına söz verdi. Şimdi beni iyileştirdiğini söylüyor; oysa ben her zamankinden daha kör olduğumu söylüyorum ve bunu kanıtlayabilirim. Gözlerim hastayken, hiç değilse evimde belli miktarda mobilya ve başka eşyalar bulunduğunu görecek kadar görebiliyordum. Ama şimdi, onun iddiasına göre iyileşmiş olmama rağmen, orada hiçbir şeyi göremiyorum.”",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-13",
+            "target": "ESKI KADIN VE DOKTOR\n\nBir göz hastalığı yüzünden neredeyse tamamen kör olan yaşlı bir kadın, bir doktora danıştıktan sonra, tanıklar huzurunda şöyle bir anlaşma yaptı: Eğer doktor onu iyileştirirse ona yüksek bir ücret ödeyecek, eğer başarısız olursa ise doktor hiçbir şey almayacaktı. Doktor buna uygun olarak bir tedavi süreci belirledi ve her seferinde kadını ziyaret ettiğinde evden bir eşya alıp götürdü; sonunda, son ziyaretinde tedavi tamamlandığında evde hiçbir şey kalmamıştı. Yaşlı kadın evin boş olduğunu görünce, doktorun ücretini ödemeyi reddetti; kadının tekrar tekrar reddetmesinin ardından, doktor borcunun ödenmesi için onu mahkemeye verdi. Mahkemeye çıkarıldığında kadın savunmasına hazırdı. \"Dava açan,\" dedi, \"anlaşmamızla ilgili gerçekleri doğru bildirdi. Ben iyileştirilirse ona ücret ödeyeceğimi taahhüt ettim; o da başarısız olursa hiçbir şey talep etmeyeceğini söz verdi. Şimdi o, iyileştiğimi söylüyor; ben ise eskisinden daha kör olduğumu söylüyorum ve söylediğimi kanıtlayabilirim. Gözlerim kötüyken en azından evimin belli bir miktar mobilya ve diğer eşyalardan oluştuğunu fark edecek kadar görebiliyordum; ancak şimdi, onun iddiasına göre iyileşmiş olmama rağmen, orada hiçbir şey göremiyorum.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-13",
+            "target": "YAŞLI KADIN VE DOKTOR\n\nYaşlı bir kadın, gözlerinden kaynaklanan bir hastalık nedeniyle neredeyse tamamen kör oldu. Bir doktora danıştıktan sonra, şahitlerin huzurunda doktorla bir anlaşma yaptı: Eğer doktor onu iyileştirirse, ona yüksek bir ücret ödeyecekti; ancak iyileştiremezse, hiçbir şey ödemeyecekti. Doktor buna göre bir tedavi planı belirledi ve her ziyaretinde evden bir eşya alarak gitti. Sonunda, son kez ziyaretinde ve tedavi tamamlandığında, evde hiçbir şey kalmadı. Yaşlı kadın evin boş olduğunu görünce, ona ücret ödemeyi reddetti. Defalarca reddetmesine rağmen, doktor onu borcunu ödemesi için mahkemeye verdi. Mahkemeye getirildiğinde savunması hazırdı. \"Davacı,\" dedi, \"anlaşmamızla ilgili gerçekleri doğru bir şekilde ifade etti. Onu iyileştirirse ona ücret ödeyeceğimi kabul ettim ve o da iyileştiremezse hiçbir ücret talep etmeyeceğine söz verdi. Şimdi, iyileştiğimi söylüyor; ancak ben daha da kör olduğumu ve söylediklerimi kanıtlayabileceğimi söylüyorum. Gözlerim kötü olduğunda bile, en azından evimde belirli miktarda mobilya ve diğer eşyaların olduğunu fark edebiliyordum; ancak şimdi, ona göre iyileşmiş olmama rağmen, orada hiçbir şeyi göremiyorum.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-31",
+    "language": "tr",
+    "source_index": 31,
+    "source_language": "en",
+    "title": "THE MONKEY AS KING",
+    "source": "At a gathering of all the animals the Monkey danced and delighted them so much that they made him their King. The Fox, however, was very much disgusted at the promotion of the Monkey: so having one day found a trap with a piece of meat in it, he took the Monkey there and said to him, \"Here is a dainty morsel I have found, sire; I did not take it myself, because I thought it ought to be reserved for you, our King. Will you be pleased to accept it?\" The Monkey made at once for the meat and got caught in the trap. Then he bitterly reproached the Fox for leading him into danger; but the Fox only laughed and said, \"O Monkey, you call yourself King of the Beasts and haven't more sense than to be taken in like that!\"",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-31",
+            "target": "Maymun Kral\n\nTüm hayvanların bir araya geldiği bir toplantıda Maymun dans ederek onları o kadar eğlendirdi ki onu kral ilan ettiler. Ancak Tilki, Maymun'un bu terfiinden çok rahatsız olmuştu. Bir gün içinde et parçası olan bir tuzak bulan Tilki, Maymun'u oraya götürdü ve dedi ki: \"Efendim, lezzetli bir lokma buldum. Onu kendim almadım, çünkü sizin, yani kralımızın için saklanması gerektiğini düşündüm. Kabul etmekten memnun olur musunuz?\" Maymun hemen ete doğru koştu ve tuzağa yakalandı. Ardından Tilki'yi onu tehlikeye sürüklediği için sert bir dille azarladı. Ancak Tilki sadece güldü ve dedi ki: \"Ey Maymun, kendini Hayvanların Kralı olarak adlandırıyorsun ama böyle yakalanacak kadar akıllı değilsin!\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-31",
+            "target": "MAYMUN KRAL OLDU\n\nTüm hayvanların bir araya geldiği bir toplantıda Maymun dans etti ve onları o kadar eğlendirdi ki, onu kendi kralları seçtiler. Ancak Tilki, Maymun'un bu göreve getirilmesinden çok rahatsız oldu. Bir gün, içinde bir parça et bulunan bir tuzak buldu, Maymun'u oraya götürdü ve ona şöyle dedi: \"Sayın Kralım, işte size bulduğum lezzetli bir ikram. Kendim almadım, çünkü bunun sizin için saklanması gerektiğini düşündüm. Lütfen kabul eder misiniz?\" Maymun hemen ete doğru atıldı ve tuzağa yakalandı. Sonra Tilki'ye, onu tehlikeye sürüklediği için çok kızdı; ancak Tilki sadece güldü ve şöyle dedi: \"Ey Maymun, kendini hayvanların kralı olarak adlandırıyorsun ama bu kadar kolay aldatılacak kadar aklın yok mu!\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-31",
+            "target": "KRAL MAYMUN\n\nTüm hayvanların bir araya geldiği bir toplantıda Maymun, o kadar güzel dans etti ve onları o kadar eğlendirdi ki, onu kral seçtiler. Ancak Tilki, Maymun'un bu yükselişinden son derece rahatsız oldu; bir gün içinde et parçası bulunan bir tuzak bulup Maymun'u oraya götürdü ve şöyle dedi: \"Efendim, bulduğum bu lezzetli yiyecek parçası işte burada; kendim yemedim, çünkü bunu bizim kralımız olan size saklamak gerektiğini düşündüm. Kabul etmeye razı olur musunuz?\" Maymun hemen ete doğru atıldı ve tuzağa düştü. Sonra Tilki'yi onu tehlikeye sürüklediği için acı bir şekilde kınadı; fakat Tilki sadece güldü ve dedi ki: \"Ey Maymun, kendine Hayvanların Kralı diyorsun ama bu şekilde kandırılmaya o kadar da çok aklı var mı?\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-31",
+            "target": "MAYMUN KRAL\n\nBütün hayvanların toplandığı bir gün Maymun öyle güzel dans edip onları öyle çok eğlendirdi ki onu kralları yaptılar. Ancak Tilki, Maymun’un bu makama yükseltilmesine pek içerlemişti. Bir gün içinde bir parça et bulunan bir tuzağa rastlayınca Maymun’u oraya götürüp şöyle dedi: “İşte bulduğum nefis bir lokma, hükümdarım. Onu kendim almadım, çünkü sizin, kralımızın payına ayrılması gerektiğini düşündüm. Kabul buyurur musunuz?” Maymun hemen ete atıldı ve tuzağa yakalandı. Sonra kendisini tehlikeye soktuğu için Tilki’ye acı acı sitem etti. Tilki ise yalnızca gülüp şöyle dedi: “Ah Maymun, kendine Hayvanların Kralı diyorsun ama böyle bir tuzağa düşecek kadar bile aklın yok!”",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-31",
+            "target": "KRAL MAYMUN\n\nTüm hayvanların toplandığı bir günde Maymun öyle bir dans etti ve onları öyle çok eğlendirdi ki, hayvanlar onu kralları yaptılar. Ancak Tilki, Maymun'un bu yükselişinden büyük rahatsızlık duydu; bu yüzden bir gün içinde et parçası olan bir tuzak bulduğunda, Maymun'u oraya götürdü ve şöyle dedi: \"Haşmetmeap, burada bulduğum lezzetli bir lokma var; bizim kralımız olduğunuz için bunu kendim almadım, size saklanması gerektiğini düşündüm. Lütfen bunu kabul eder misiniz?\" Maymun hemen ete doğru atıldı ve tuzağa yakalandı. Ardından, kendisini tehlikeye attığı için Tilki'yi acı acı azarladı; fakat Tilki sadece güldü ve şöyle dedi: \"Ey Maymun, sen kendine Hayvanların Kralı diyorsun ama böyle bir tuzağa düşmeyecek kadar aklın yok mu!\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-46",
+    "language": "tr",
+    "source_index": 46,
+    "source_language": "en",
+    "title": "THE HORSE AND THE ASS",
+    "source": "A Horse, proud of his fine harness, met an Ass on the high-road.\nAs the Ass with his heavy burden moved slowly out of the way to let\nhim pass, the Horse cried out impatiently that he could hardly\nresist kicking him to make him move faster. The Ass held his peace,\nbut did not forget the other's insolence. Not long afterwards the\nHorse became broken-winded, and was sold by his owner to a farmer.\nOne day, as he was drawing a dung-cart, he met the Ass again, who\nin turn derided him and said, \"Aha! you never thought to come to\nthis, did you, you who were so proud! Where are all your gay\ntrappings now?\"",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-46",
+            "target": "AT VE KIRPI\n\nİnce süslemeli dizginleriyle gurur duyan bir at, ana yolda bir eşeğe rastladı. Eşek, ağır yüküyle yavaşça kenara çekilip atın geçmesine izin verirken, at sabırsızlıkla, onu daha hızlı hareket ettirmek için tekme atmayı neredeyse engelleyemeyeceğini haykırdı. Eşek sessiz kaldı, ancak diğerinin kabalığını unutmamıştı. Kısa bir süre sonra at nefes darlığına yakalandı ve sahibi tarafından bir çiftçiye satıldı. Bir gün, bir gübre arabasını çekerken eşeği tekrar karşılaştı; bu kez eşek onu alayla karşılarken, \"Ah! Öyle gururlu olan senin böyle bir duruma düşeceğini hiç düşünmemişsin, değil mi? Şimdi o renkli süslerin nerede?\" dedi.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-46",
+            "target": "At ve Eşek\n\nGüzel eyerinden gurur duyan bir at, ana yolda bir eşekle karşılaştı. Ağır yüküyle yavaşça kenara çekilerek atın geçmesine izin veren eşeğe at, sabırsızlıkla onu daha hızlı hareket ettirmek için onu tekmelemeye dayanamadığını haykırdı. Eşek sessiz kaldı, ancak atın saygısızlığını unutmadı. Kısa bir süre sonra atın nefesi kesildi ve sahibi tarafından bir çiftçiye satıldı. Bir gün, gübre arabasını çekerken tekrar eşekle karşılaştı ve eşek de ona gülerek şöyle dedi: \"Aha! Böyle olacağını hiç düşünmemiştin, değil mi, o kadar gururlu olan sen! Şimdi nerede o neşeli süslerin?\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-46",
+            "target": "AT VE EŞEK\n\nŞık koşum takımlarıyla gurur duyan bir At, ana yolda bir Eşek ile karşılaştı. Eşek, ağır yüküyle ona yol vermek için yavaşça kenara çekilirken, At sabırsızca bağırarak, onu daha hızlı hareket ettirmek için tekmelemekten kendini zor tuttuğunu söyledi. Eşek sessiz kaldı ama diğerinin küstahlığını unutmadı. Çok geçmeden At'ın nefesi kesildi ve sahibi tarafından bir çiftçiye satıldı. Bir gün, bir gübre arabasını çekerken Eşek ile tekrar karşılaştı; Eşek bu kez onunla alay ederek şöyle dedi: \"Aha! Sen, ey gururlu hayvan, günün bir gün bu hale geleceğini hiç düşünmezdin, değil mi? Hani nerede o süslü takıların şimdi?\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-46",
+            "target": "AT VE EŞEK\n\nGösterişli koşumuyla övünen bir At, ana yolda bir Eşekle karşılaştı. Ağır yüküyle hareket eden Eşek, At'ın geçebilmesi için yoldan yavaşça çekildi. At, sabırsızlıkla, onu daha hızlı hareket etmesi için tekmelemek istediğini söyledi. Eşek sessiz kaldı, ancak diğerinin küstahlığını unutmadı. Kısa bir süre sonra At'ın nefesi kesildi ve sahibi tarafından bir çiftçiye satıldı. Bir gün, gübre taşıyan bir arabayı çekerken, Eşek'le tekrar karşılaştı. Eşek de onu alaycı bir şekilde azarlayarak, \"İşte! Buraya geleceğini hiç düşünmemişsin, değil mi, bir zamanlar ne kadar gururlu olduğunu hatırlıyor musun? Şimdi tüm o gösterişli süslemelerin nerede?\" dedi.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-46",
+            "target": "AT İLE EŞEK\n\nGüzel koşum takımıyla gurur duyan bir At, anayolda bir Eşeğe rastladı. Eşek, ağır yüküyle yavaşça kenara çekilip ona yol verirken At sabırsızca, daha çabuk hareket etmesini sağlamak için onu tekmelemekten kendini zor tuttuğunu haykırdı. Eşek sesini çıkarmadı ama ötekinin küstahlığını unutmadı. Çok geçmeden At nefes nefese kalınca sahibi onu bir çiftçiye sattı. Bir gün gübre arabası çekerken Eşeğe yeniden rastladı. Bu kez Eşek onunla alay ederek şöyle dedi: “Hah! Böyle bir duruma düşeceğin hiç aklına gelmezdi, değil mi, bunca gururlu olan sen! Şimdi o gösterişli süslerin nerede?”",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-62",
+    "language": "tr",
+    "source_index": 62,
+    "source_language": "en",
+    "title": "THE BEAR AND THE TRAVELLERS",
+    "source": "Two Travellers were on the road together, when a Bear suddenly\nappeared on the scene. Before he observed them, one made for a tree\nat the side of the road, and climbed up into the branches and hid\nthere. The other was not so nimble as his companion; and, as he\ncould not escape, he threw himself on the ground and pretended to\nbe dead. The Bear came up and sniffed all round him, but he kept\nperfectly still and held his breath: for they say that a bear will\nnot touch a dead body. The Bear took him for a corpse, and went\naway. When the coast was clear, the Traveller in the tree came\ndown, and asked the other what it was the Bear had whispered to him\nwhen he put his mouth to his ear. The other replied, \"He told me\nnever again to travel with a friend who deserts you at the first\nsign of danger.\"\n\nMisfortune tests the sincerity of friendship.",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-62",
+            "target": "AYI VE YOLCULAR\n\nİki yolcu birlikte yola çıkmıştı ki birdenbire karşılarına bir ayı çıktı. Ayı onları fark etmeden önce içlerinden biri yol kenarındaki ağaca koşup dallara tırmandı ve orada saklandı. Öteki, arkadaşı kadar çevik değildi; kaçamayacağını anlayınca kendini yere atıp ölü taklidi yaptı. Ayı yanına gelip onu baştan aşağı kokladı, ama o hiç kıpırdamadan nefesini tuttu; çünkü ayının ölü bir bedene dokunmayacağını söylerler. Ayı onu ceset sanıp oradan uzaklaştı. Tehlike geçince ağaçtaki yolcu aşağı indi ve ötekine, ayı ağzını kulağına dayadığında ona ne fısıldadığını sordu. Öteki şöyle yanıt verdi: “Bana, tehlikenin ilk belirtisinde seni yüzüstü bırakan bir arkadaşla bir daha asla yola çıkmamamı söyledi.”\n\nTalihsizlik, dostluğun ne kadar içten olduğunu sınar.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-62",
+            "target": "AYI VE YOLCULAR\n\nİki yolcu birlikte yolda giderken, birdenbire bir ayı belirdi. Onları fark etmeden önce, ikisinden biri yol kenarındaki bir ağaca koştu, dallara tırmandı ve orada saklandı. Diğeri ise arkadaşının kadar çevik değildi; kaçamayacağını anlayınca yere yattı ve ölüymüş gibi yaptı. Ayı yanına geldi, etrafını kokladı; o ise tamamen hareketsiz kaldı ve nefesini tuttu: Çünkü denilir ki, ayı ölü bir cesede dokunmaz. Ayı onu bir ceset sandı ve uzaklaştı. Tehlike geçince, ağaçtaki yolcu aşağı indi ve diğerine, ayının ağzını kulağına dayadığında ona fısıldadığını sordu. Diğeri şöyle karşılık verdi: \"Bana, tehlikenin ilk işaretinde seni terk eden bir arkadaşla bir daha asla yolculuk yapmamamı söyledi.\"\n\nKötü gün dostu gösterir.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-62",
+            "target": "AYI VE YOLCULAR\n\nİki yolcu birlikte yoldayken, aniden karşılarına bir ayı çıktı. Ayı onları fark etmeden önce, biri yol kenarındaki bir ağaca yönelip dalların arasına tırmandı ve oraya saklandı. Diğeri ise arkadaşı kadar çevik değildi; kaçamadığı için kendini yere attı ve ölü taklidi yaptı. Ayı yanına gelip her yanını kokladı ama adam hiç kıpırdamadan nefesini tuttu; çünkü derler ki ayı, ölü bir bedene dokunmaz. Ayı onu bir ceset sandı ve çekip gitti. Tehlike geçtiğinde, ağaçtaki yolcu aşağı indi ve arkadaşına, ayı kulağına eğildiğinde ona neler fısıldadığını sordu. Diğeri şöyle cevap verdi: \"Bana, tehlikenin ilk belirtisinde seni terk eden bir arkadaşla bir daha asla yolculuk etmememi söyledi.\"\n\nTalihsizlik, dostluğun samimiyetini sınar.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-62",
+            "target": "AYI VE YOLCULAR\n\nİki yolcu birlikte yolda ilerlerken, aniden bir ayı ortaya çıktı. Ayı onları fark etmeden önce, yolun kenarındaki bir ağaca doğru koştu, dallara tırmandı ve orada saklandı. Diğer yolcu, arkadaşı kadar çevik değildi; kaçamadığı için yere yattı ve ölü taklidi yaptı. Ayı yaklaştı ve etrafını kokladı, ancak yolcu tamamen hareketsiz kaldı ve nefesini tuttu: çünkü ayıların ölü bir bedene dokunmayacağı söylenir. Ayı onu bir ceset sandı ve oradan uzaklaştı. Tehlike geçtikten sonra, ağaçtaki yolcu aşağı indi ve diğerine, ayının kulağına fısıldadığını söylediği şeyi sordu. Diğer yolcu şöyle cevap verdi: \"Bana, tehlikenin ilk işaretinde sizi terk eden bir arkadaşla bir daha asla yolculuk yapmamamı söyledi.\"\n\nTalihsizlik, dostluğun samimiyetini sınar.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-62",
+            "target": "Ayı ve Gezginler\n\nİki gezgin birlikte yoldaydı ki, aniden bir ayı ortaya çıktı. Ayı onları fark etmeden önce, gezginlerden biri yol kenarındaki bir ağaca koşup dallara tırmandı ve orada saklandı. Diğeri ise arkadaşının kadar çevik değildi; kaçamadığı için yere uzanıp ölü numarası yaptı. Ayı yanına gelip etrafını kokladı, ama gezgin tamamen hareketsiz kaldı ve nefesini tuttu. Çünkü derler ki, ayılar ölü vücuda dokunmaz. Ayı onu ceset sanıp uzaklaştı. Tehlike geçtiğinde, ağaçtaki gezgin aşağıya indi ve diğerine ayının kulağına ne fısıldadığını sordu. Diğeri, \"Bana ilk tehlike işaretinde seni terk eden bir arkadaşla bir daha asla seyahat etmemem gerektiğini söyledi.\" diye yanıtladı.\n\nTalihsizlik, dostluğun samimiyetini sınayan bir testtir.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-76",
+    "language": "tr",
+    "source_index": 76,
+    "source_language": "en",
+    "title": "THE LION, THE MOUSE, AND THE FOX",
+    "source": "A Lion was lying asleep at the mouth of his den when a Mouse ran\nover his back and tickled him so that he woke up with a start and\nbegan looking about everywhere to see what it was that had\ndisturbed him. A Fox, who was looking on, thought he would have a\njoke at the expense of the Lion; so he said, \"Well, this is the\nfirst time I've seen a Lion afraid of a Mouse.\" \"Afraid of a\nMouse?\" said the Lion testily: \"not I! It's his bad manners I can't\nstand.\"",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-76",
+            "target": "ASLAN, FARE VE TİLKİ\n\nBir Aslan, ininin ağzında uyuklarken, bir Fare sırtının üzerinden koşup onu gıdıkladı; Aslan birden sıçrayarak uyandı ve kendisini rahatsız eden şeyin ne olduğunu anlamak için etrafına bakınmaya başladı. Olan biteni izleyen bir Tilki, Aslan'ınle dalga geçmek istedi ve şöyle dedi: \"Vay canına, ilk kez bir Aslan'ın bir Fare'den korktuğunu görüyorum.\" Aslan ters bir tavırla, \"Bir Fare'den korkmak mı?\" dedi, \"Asla! Dayanamadığım şey onun görgüsüzlüğü.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-76",
+            "target": "ASLAN, FARE VE TILKİ\n\nBir aslan, ininin girişinde uyuyordu. Bu sırada bir fare, aslanın sırtından koşarak geçti ve onu gıdıklayarak uyandırdı. Aslan irkilerek uyandı ve onu rahatsız eden şeyin ne olduğunu görmek için etrafına bakmaya başladı. Olayı izleyen bir tilki, aslanla dalga geçmeye karar verdi ve şöyle dedi: \"İşte, bir aslanın fareden korktuğunu ilk kez görüyorum.\" Aslan sinirle, \"Fareden mi korkuyorum? Asla! Benim için sorun olan, o hayvanın saygısız davranışları.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-76",
+            "target": "ASLAN, FARE VE TİLKİ\n\nBir Aslan, ininin ağzında uyurken bir Fare sırtından geçti ve onu gıdıkladı. Aslan irkilerek uyandı ve kendisini neyin rahatsız ettiğini görmek için etrafına bakınmaya başladı. Onları seyreden bir Tilki, Aslan’la alay etmek istedi; bu yüzden şöyle dedi: “Doğrusu, bir Aslan’ın Fare’den korktuğunu ilk kez görüyorum.” Aslan ters ters, “Fare’den korkmak mı?” dedi. “Hayır, asla! Katlanamadığım şey onun görgüsüzlüğü.”",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-76",
+            "target": "Aslan, Fare ve Tilki\n\nBir aslan mağarasının girişinde uyurken, bir fare sırtından geçip onu gıdıkladı. Aslan birden uyandı ve onu rahatsız eden şeyin ne olduğunu görmek için etrafına bakmaya başladı. Olanları izleyen tilki, aslanın aleyhine bir şaka yapabileceğini düşündü ve \"Bir aslanın bir fareden korktuğunu ilk kez görüyorum\" dedi. Aslan sinirli bir şekilde yanıtladı: \"Bir fareden mi korkuyorum? Ben değil! Dayanamadığım şey onun kötü davranışları.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-76",
+            "target": "ASLAN, FARE VE TILKI\n\nBir aslan, mağarasının ağzında uyurken, bir fare sırtından koşup geçti ve onu o kadar kaşıntı yaptı ki, aslan birden uyanıp onu rahatsız eden şeyin ne olduğunu görmek için etrafa bakınmaya başladı. Bunu izleyen bir tilki, aslanın pahasına bir şaka yapma fırsatı bulduğunu düşündü ve şöyle dedi: \"İyi, bu bir aslanın bir fareden korktuğunu gördüğüm ilk sefer.\" \"Fareden mi korktum?\" diye sordu aslan sinirli bir şekilde: \"Hayır! Dayanamadığım şey onun kaba davranışları.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-80",
+    "language": "tr",
+    "source_index": 80,
+    "source_language": "en",
+    "title": "THE FOX AND THE CROW",
+    "source": "A Crow was sitting on a branch of a tree with a piece of cheese\nin her beak when a Fox observed her and set his wits to work to\ndiscover some way of getting the cheese. Coming and standing under\nthe tree he looked up and said, \"What a noble bird I see above me!\nHer beauty is without equal, the hue of her plumage exquisite. If\nonly her voice is as sweet as her looks are fair, she ought without\ndoubt to be Queen of the Birds.\" The Crow was hugely flattered by\nthis, and just to show the Fox that she could sing she gave a loud\ncaw. Down came the cheese, of course, and the Fox, snatching it up,\nsaid, \"You have a voice, madam, I see: what you want is wits.\"",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-80",
+            "target": "TİLKİ İLE KARGA\n\nBir karga, gagasında bir parça peynirle ağacın dalına konmuştu. Onu gören tilki, peyniri kapmanın bir yolunu bulmak için kafa yormaya başladı. Ağacın altına gelip başını kaldırdı ve şöyle dedi: “Üstümde ne soylu bir kuş görüyorum! Güzelliği eşsiz, tüylerinin rengi de pek göz alıcı. Sesi de görünüşü kadar güzelse, kuşların kraliçesi olmayı kesinlikle hak ediyor.” Karga bu sözlerle pek gururlanmıştı. Tilki’ye şarkı söyleyebildiğini göstermek için yüksek sesle gakladı. Peynir elbette yere düştü. Tilki peyniri kapıp şöyle dedi: “Sesin var, hanımefendi, onu anladım; ama biraz akla ihtiyacın var.”",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-80",
+            "target": "Tilki ve Karga\n\nBir karga, gagasında bir parça peynirle ağacın dalında oturuyordu. Bu sırada bir tilki onu gördü ve peyniri ele geçirmek için bir yol bulmak üzere zekasını kullanmaya başladı. Ağacın altına gelip yukarı baktı ve dedi ki: \"Yukarıda gördüğüm kuş ne kadar asil! Güzelliği eşsiz, tüylerinin rengi harika. Sesinin de görünüşü kadar tatlı olması gerek, şüphesiz kuşların kraliçesi olmalı.\" Karga bu sözlerden çok gururlandı ve tilkiye şarkı söyleyebileceğini göstermek için yüksek sesle öttü. Tabii ki peynir aşağı düştü ve tilki onu kapıp dedi ki: \"Sesiniz var hanımefendi, görüyorum; ihtiyacınız olan şey zekadır.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-80",
+            "target": "KURDUK VE KARGA\n\nBir karga, ağzında bir parça peynirle bir ağacın dalında otururken, bir kurd onu fark etti ve peyniri nasıl alabileceğini bulmak için zekasını devreye soktu. Ağacın altına gelip durdu, yukarı baktı ve şöyle dedi: \"Üzerimde ne asil bir kuş görüyorum! Güzelliğine benzer yok, tüylerinin rengi olağanüstü. Sadece sesi de görünüşü kadar tatlı olsaydı, kuşların kraliçesi olmaya şüphesiz layık olurdu.\" Karga bu sözlerden büyük bir şekilde övülmüş hissetti ve kurduna şarkı söyleyebileceğini göstermek için yüksek sesle bir karga sesi çıkardı. Tabii ki peynir aşağı düştü; kurd onu kapıp aldı ve şöyle dedi: \"Hanımefendi, sesiniz var görüyorum; ihtiyacınız olan şey zekadır.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-80",
+            "target": "TILKİ VE KUZGUN\n\nBir karganın ağzında bir parça peynir varken, bir ağacın dalında oturduğu sırada bir tilki onu gördü ve peynire nasıl ulaşabileceğini bulmak için zekâsını kullanmaya karar verdi. Ağacın altına gelip durdu, yukarı baktı ve şöyle dedi: \"Ne kadar asil bir kuş bu! Güzelliği eşsiz, tüylerinin rengi muhteşem. Keşke sesi de görünüşü kadar güzel olsaydı, o zaman kuşların kraliçesi olması gerekirdi.\" Karganın bundan çok hoşuna gitti ve tilkiye şarkı söyleyebileceğini göstermek için yüksek sesle \"gäk\" diye bağırdı. Tabii ki peynir ağzından düştü ve tilki onu kaptıktan sonra şöyle dedi: \"Görüyorum ki sesin var hanımefendi, ama asıl ihtiyacın zekâ.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-80",
+            "target": "TİLKİ VE KARGA\n\nBir Karga, gagasında bir parça peynirle bir ağaç dalında otururken, bir Tilki onu fark etti ve peyniri ele geçirmenin bir yolunu bulmak için zekasını kullanmaya başladı. Ağacın altına gelip durdu, yukarı baktı ve şöyle dedi: \"Yukarıda ne kadar asil bir kuş görüyorum! Güzelliği eşsiz, tüylerinin rengi ise tek kelimeyle enfes. Eğer sesi de görünüşü kadar tatlıysa, şüphesiz Kuşların Kraliçesi olmalıdır.\" Karga bu sözlerle çok gururlandı ve Tilki'ye şarkı söyleyebildiğini kanıtlamak için yüksek sesle gakladı. Tabii ki peynir yere düştü ve onu hemen kapan Tilki, \"Görüyorum ki sesiniz var hanımefendi; size lazım olan tek şey biraz akıl.\" dedi.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-101",
+    "language": "tr",
+    "source_index": 101,
+    "source_language": "en",
+    "title": "THE FARMER AND THE VIPER",
+    "source": "One winter a Farmer found a Viper frozen and numb with cold, and out of pity picked it up and placed it in his bosom. The Viper was no sooner revived by the warmth than it turned upon its benefactor and inflicted a fatal bite upon him; and as the poor man lay dying, he cried, \"I have only got what I deserved, for taking compassion on so villainous a creature.\"",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-101",
+            "target": "ÇİFTÇİ VE YILAN\n\nBir kış günü, bir çiftçi donmuş ve soğuktan uyuşmuş bir yılan buldu. Ona acıyarak yerden aldı ve göğsüne yerleştirdi. Yılan, sıcaklıkla canlanır canlanmaz, kendisine yardım edene döndü ve ölümcül bir ısırıkla onu yaraladı. Zavallı adam ölürken, \"Sadece hak ettiğimi aldım, çünkü bu kadar kötü bir yaratığa acıdım,\" diye haykırdı.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-101",
+            "target": "Çiftçi ile Yılan\n\nBir kış günü, bir çiftçi donup uyuşmuş bir yılan buldu. Merhametle onu aldı ve göğsüne bastırdı. Yılan, ısı sayesinde hemen canlandı; ancak hemen sonra iyilik edenine dönüp ona ölümcül bir ısırık vurdu. Yoksul adam ölürken, \"Bu kadar zalim bir yaratığa merhamet ettiğim için hak ettiğim cezanı aldım,\" diye haykırdı.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-101",
+            "target": "ÇİFTÇİ VE ENGEREK\n\nBir kış günü bir Çiftçi, soğuktan donup uyuşmuş bir Engerek buldu. Ona acıdığı için yılanı alıp göğsüne koydu. Engerek, sıcaklığın etkisiyle kendine gelir gelmez, iyilik gördüğü kişiye saldırıp onu ölümcül biçimde ısırdı. Zavallı adam can çekişirken, “Böylesine hain bir yaratığa acıdığım için başıma geleni hak ettim,” diye haykırdı.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-101",
+            "target": "ÇİFTÇİ VE ENGEREK\n\nBir kış günü bir çiftçi, soğuktan donmuş ve uyuşmuş bir engerek yılanı buldu. Acıyarak yılanı kaldırıp göğsüne koydu. Ancak yılan, sıcaklıkla canlanır canlanmaz iyiliğini yapan kişiye saldırdı ve ona ölümcül bir ısırık attı. Zavallı adam ölürken \"Böyle kötü bir yaratığa acıdığım için hak ettiğim şeyi aldım\" diye bağırdı.\n\nBuilding on this first attempt, I will now refine the translation for fluency, ensuring it reads smoothly and naturally in Turkish. I will also correct any remaining issues and write this improved translation directly in my response.ÇİFTÇİ VE ENGEREK\n\nBir kış günü bir çiftçi, soğuktan donmuş ve uyuşmuş bir engerek yılanı buldu. Acıyarak yılanı kaldırıp göğsüne koydu. Ancak yılan, sıcaklıkla canlanır canlanmaz iyiliğini yapan kişiye saldırdı ve ona ölümcül bir ısırık attı. Zavallı adam ölürken \"Böyle kötü bir yaratığa acıdığım için hak ettiğim şeyi aldım\" diye bağırdı.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-101",
+            "target": "ÇİFTÇİ VE ENGEREK\n\nBir kış günü bir Çiftçi, soğuktan donmuş ve uyuşmuş bir Engerek buldu; acıyarak onu yerden aldı ve göğsüne yerleştirdi. Engerek, sıcaklıkla canlanır canlanmaz iyilikseverine saldırdı ve ona ölümcül bir ısırık kondurdu; zavallı adam can çekişirken şöyle haykırdı: \"Böylesine alçak bir yaratığa merhamet ettiğim için hak ettiğimi buldum.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-115",
+    "language": "tr",
+    "source_index": 115,
+    "source_language": "en",
+    "title": "THE TRAVELLER AND FORTUNE",
+    "source": "A Traveller, exhausted with fatigue after a long journey, sank\ndown at the very brink of a deep well and presently fell asleep. He\nwas within an ace of falling in, when Dame Fortune appeared to him\nand touched him on the shoulder, cautioning him to move further\naway. \"Wake up, good sir, I pray you,\" she said; \"had you fallen\ninto the well, the blame would have been thrown not on your own\nfolly but on me, Fortune.\"",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-115",
+            "target": "SEYAHATÇİ VE KADER\n\nUzun bir yolculuktan sonra yorgunluktan bitkin düşmüş bir seyyah, derin bir kuyunun tam kenarına çöktü ve kısa süre sonra uyuyakaldı. Kuyuya düşmek üzereyken, Kader Hanım ona göründü, omzuna dokundu ve daha ileriye gitmesini tavsiye etti. \"Uyanın, efendim, rica ederim,\" dedi; \"kuyuya düşseydiniz, suç kendi ahmaklığınızda değil, bende, Kader'de aranacaktı.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-115",
+            "target": "YOLCU VE TALİH\n\nUzun bir yolculuğun ardından yorgunluktan bitap düşen bir Yolcu, derin bir kuyunun hemen kıyısına çöküp kısa sürede uyuyakaldı. Tam kuyuya düşmek üzereyken Talih Hanım karşısına çıktı ve daha uzağa çekilmesi için omzuna dokundu. “Uyanın, efendim, lütfen,” dedi. “Eğer kuyuya düşseydiniz, suç kendi akılsızlığınıza değil, bana, Talih’e yüklenirdi.”",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-115",
+            "target": "YOLCU VE KADER\n\nUzun bir yolculuktan sonra yorgunluktan bitkin düşen bir yolcu, derin bir kuyunun kenarına çöktü ve kısa süre sonra uykuya daldı. Tam da kuyuya düşmek üzereyken, Kader Tanrıçası ona göründü ve omzuna dokunarak, daha uzağa gitmesi konusunda onu uyardı. \"Uyanın, efendim,\" dedi; \"eğer kuyuya düşseydiniz, suç sizin aptallığınızda değil, bende, Kader'de aranacaktı.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-115",
+            "target": "SEYYAH VE TALİH\n\nUzun bir yolculuğun ardından yorgunluktan bitap düşmüş bir seyyah, derin bir kuyunun kenarına çöktü ve hemen uykuya daldı. Düştüğü yerden bir adım ötede kalmışken, Talih Hanım ona göründü, omzuna dokundu ve daha uzaklaşması için onu uyardı. \"Uyanın, iyi beyefendi, size yalvarıyorum,\" dedi; \"Kuyuya düşseydiniz, suç kendi aptallığınıza değil, bana, Talih'e atılacaktı.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-115",
+            "target": "YOLCU VE TALİH\n\nUzun bir yolculuğun ardından yorgunluktan bitap düşen bir Yolcu, derin bir kuyunun tam kıyısına çöktü ve kısa süre sonra uyuyakaldı. Kuyunun içine düşmeye ramak kalmıştı ki, Talih Hanım ona göründü ve daha uzağa gitmesi için onu omzundan dokunarak uyardı. \"Uyanın efendim, size yalvarırım,\" dedi; \"şayet kuyunun içine düşseydiniz, suç sizin aptallığınıza değil, bana, yani Talihe atılırdı.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-122",
+    "language": "tr",
+    "source_index": 122,
+    "source_language": "en",
+    "title": "THE MAN AND THE SATYR",
+    "source": "A Man and a Satyr became friends, and determined to live\ntogether. All went well for a while, until one day in winter-time\nthe Satyr saw the Man blowing on his hands. \"Why do you do that?\"\nhe asked. \"To warm my hands,\" said the Man. That same day, when\nthey sat down to supper together, they each had a steaming hot bowl\nof porridge, and the Man raised his bowl to his mouth and blew on\nit. \"Why do you do that?\" asked the Satyr. \"To cool my porridge,\"\nsaid the Man. The Satyr got up from the table. \"Good-bye,\" said he,\n\"I'm going: I can't be friends with a man who blows hot and cold\nwith the same breath.\"",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-122",
+            "target": "ADAM VE SATİR\n\nBir Adam ile bir Satir dost olup birlikte yaşamaya karar verdiler. Bir süre her şey yolunda gitti. Ta ki kışın bir günü Satir, Adam’ın ellerine üflediğini görene kadar. “Bunu neden yapıyorsun?” diye sordu. “Ellerimi ısıtmak için,” dedi Adam. Aynı gün, akşam yemeği için birlikte oturduklarında, önlerine buharı tüten birer kâse sıcak lapa geldi. Adam kâsesini ağzına kaldırıp üzerine üfledi. “Bunu neden yapıyorsun?” diye sordu Satir. “Lapamı soğutmak için,” dedi Adam. Satir sofradan kalktı. “Hoşça kal,” dedi. “Gidiyorum; aynı nefesle hem sıcak hem soğuk üfleyen biriyle dost olamam.”",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-122",
+            "target": "ADAM VE SATİR\n\nBir adam ve bir satir arkadaş oldular ve birlikte yaşamaya karar verdiler. Bir süre her şey yolunda gitti, ta ki bir kış günü satirin adamın ellerine üflediğini görmesine kadar. \"Neden böyle yapıyorsun?\" diye sordu. Adam, \"Ellerimi ısıtmak için,\" dedi. Aynı gün, birlikte akşam yemeği yerken, her birinin önünde dumanı tüten sıcak bir kase yulaf lapası vardı. Adam, kasesini ağzına götürdü ve üfledi. Satir, \"Neden böyle yapıyorsun?\" diye sordu. Adam, \"Yulaf lapamı soğutmak için,\" dedi. Satir masadan kalktı. \"Hoşça kal,\" dedi, \"Ben gidiyorum: Aynı nefesle hem sıcak hem de soğuk davranan bir adamla arkadaş olamam.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-122",
+            "target": "İNSAN VE SATİR\n\nBir insan ile bir satir arkadaş oldular ve birlikte yaşamaya karar verdiler. Bir süre her şey yolunda gitti, ta ki kışın bir gün satirin insanın ellerine üflediğini görmesine kadar. \"Bunu neden yapıyorsun?\" diye sordu satir. \"Ellerimi ısıtmak için,\" dedi insan. Aynı gün akşam yemeğinde birlikte oturduklarında, her birinin önünde buhardan çıkan sıcak bir kase yulaf lapası vardı; insan kasesini ağzına götürüp üzerine üfledi. \"Bunu neden yapıyorsun?\" diye sordu satir. \"Yulaf lapamı soğutmak için,\" dedi insan. Satir masadan kalktı. \"Hoşça kal,\" dedi, \"aynı nefesle hem sıcak hem soğuk üfleyen bir insanla arkadaş olamam.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-122",
+            "target": "ADAM VE SATİR\n\nBir Adam ile bir Satir arkadaş oldular ve birlikte yaşamaya karar verdiler. Bir süre her şey yolunda gitti; ta ki kış mevsiminde bir gün Satir, Adam'ın ellerine üflediğini görene dek. \"Bunu neden yapıyorsun?\" diye sordu. Adam, \"Ellerimi ısıtmak için,\" dedi. Aynı gün, birlikte akşam yemeğine oturduklarında, her birinin önünde dumanı tüten sıcak bir kase lapa vardı; Adam kasesini ağzına götürdü ve ona üfledi. Satir, \"Bunu neden yapıyorsun?\" diye sordu. Adam, \"Lapamı soğutmak için,\" dedi. Satir masadan kalktı. \"Elveda,\" dedi, \"gidiyorum; aynı nefesle hem ısıtıp hem soğutan bir adamla arkadaş kalamam.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-122",
+            "target": "ADAM VE SATİR\n\nBir adam ve bir satir arkadaş olmuş ve birlikte yaşamaya karar vermişlerdi. Her şey bir süre iyi gitti, ta ki bir kış günü satir, adamın ellerine üflediğini görene kadar. \"Neden bunu yapıyorsun?\" diye sordu satir. \"Ellerimi ısıtmak için\" dedi adam. Aynı gün, birlikte akşam yemeğine oturduklarında, her ikisinin de önünde sıcak buharı tüten bir kase lapa vardı. Adam kasesini ağzına kaldırıp üzerine üfledi. \"Neden bunu yapıyorsun?\" diye sordu satir. \"Lapamı soğutmak için\" dedi adam. Satir masadan kalktı. \"Hoşça kal\" dedi, \"Gidiyorum. Aynı nefesle hem sıcak hem soğuk üfleyebilen biriyle arkadaş olamam.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-133",
+    "language": "tr",
+    "source_index": 133,
+    "source_language": "en",
+    "title": "THE CROW AND THE SWAN",
+    "source": "A Crow was filled with envy on seeing the beautiful white\nplumage of a Swan, and thought it was due to the water in which the\nSwan constantly bathed and swam. So he left the neighbourhood of\nthe altars, where he got his living by picking up bits of the meat\noffered in sacrifice, and went and lived among the pools and\nstreams. But though he bathed and washed his feathers many times a\nday, he didn't make them any whiter, and at last died of hunger\ninto the bargain.\n\nYou may change your habits, but not your\nnature.",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-133",
+            "target": "KARGA VE KUĞU\n\nBir Karga, Kuğu’nun güzel, bembeyaz tüylerini görünce kıskançlığa kapıldı ve bunun, Kuğu’nun durmadan yıkanıp yüzdüğü sudan kaynaklandığını düşündü. Böylece, geçimini sunaklarda kurban edilen etlerden artakalan parçaları toplayarak sağladığı çevreden ayrıldı ve göletlerin, derelerin arasında yaşamaya başladı. Ama günde defalarca yıkanıp tüylerini temizlemesine rağmen onları bir türlü daha beyaz yapamadı; sonunda üstelik açlıktan öldü.\n\nAlışkanlıklarını değiştirebilirsin, ama yaradılışını değiştiremezsin.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-133",
+            "target": "KARGA VE KUŞ\n\nBir karga, bir kuşun güzel beyaz tüylerini görünce kıskançlıkla doldu ve bunun kuşun sürekli banyo yapıp yüzdüğü sulara bağlı olduğunu düşündü. Böylece, kurban edilen et parçalarını toplayarak geçindiği tapınakların çevresini terk etti ve havuzlar ile derecikler arasında yaşamaya başladı. Ancak günde birçok kez banyo yapıp tüylerini yıkasa da onları daha beyaz yapamadı; sonunda, bunların yanına bir de açlıktan öldü.\n\nAlışkanlıklarınızı değiştirebilirsiniz, ama doğanızı değiştiremezsiniz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-133",
+            "target": "KUZGUN VE KUĞU\n\nBir kuzgun, bir kuğunun güzel beyaz tüylerini görünce kıskançlıkla doldu ve bunun, kuğunun sürekli olarak yüzdüğü ve banyo yaptığı suyun etkisiyle olduğunu düşündü. Bu yüzden, kurban olarak sunulan etlerden küçük parçalar toplayarak geçimini sağladığı tapınakların bulunduğu çevreyi terk etti ve göletler ve dereler arasında yaşamaya başladı. Ancak, tüylerini günde birçok kez yıkasa ve temizlese de, onları daha da beyazlatmayı başaramadı ve sonunda açlıktan öldü.\n\nAlışkanlıklarınızı değiştirebilirsiniz, ancak doğanızı değiştiremezsiniz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-133",
+            "target": "Karga ve Kuğu\n\nBir karga, bir kuğunun güzel beyaz tüylerini görünce kıskançlıkla doldu ve bunun kuğunun sürekli banyo yaptığı ve yüzdüğü sudan kaynaklandığını düşündü. Bu nedenle, kurban olarak sunulan et parçalarını toplayarak geçimini sağladığı tapınakların yakınından ayrıldı ve göletler ve akarsular arasında yaşamaya gitti. Ancak günde birçok kez tüylerini yıkasa ve temizlese de tüylerini daha beyaz hale getiremedi ve sonunda açlıktan öldü.\n\nAlışkanlıklarınızı değiştirebilirsiniz, ancak doğanızı değiştiremezsiniz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-133",
+            "target": "KUĞU VE KARGA\n\nBir Karga, bir Kuğu'nun güzel beyaz tüylerini görünce kıskançlıkla dolmuş ve bunun, Kuğu'nun sürekli içinde yüzdüğü ve yıkandığı sudan kaynaklandığını düşünmüş. Bu yüzden, kurban edilen et parçalarını toplayarak geçindiği sunakların çevresini terk etmiş; göletlerin ve akarsuların olduğu yerlere yerleşmiş. Ancak tüylerini günde defalarca yıkayıp yıkasa da onları daha beyaz yapamamış ve sonunda üstüne bir de açlıktan ölmüş.\n\nAlışkanlıklarınızı değiştirebilirsiniz ama doğanızı değiştiremezsiniz.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-143",
+    "language": "tr",
+    "source_index": 143,
+    "source_language": "en",
+    "title": "THE MICE IN COUNCIL",
+    "source": "Once upon a time all the Mice met together in Council, and\ndiscussed the best means of securing themselves against the attacks\nof the cat. After several suggestions had been debated, a Mouse of\nsome standing and experience got up and said, \"I think I have hit\nupon a plan which will ensure our safety in the future, provided\nyou approve and carry it out. It is that we should fasten a bell\nround the neck of our enemy the cat, which will by its tinkling\nwarn us of her approach.\" This proposal was warmly applauded, and\nit had been already decided to adopt it, when an old Mouse got upon\nhis feet and said, \"I agree with you all that the plan before us is\nan admirable one: but may I ask who is going to bell the cat?\"",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-143",
+            "target": "MİŞLER MECLESİ\n\nBir zamanlar tüm fareler bir araya gelip meclis kurmuş ve kedi saldırılarına karşı kendilerini nasıl koruyacaklarını tartışmışlardı. Birkaç öneri tartışıldıktan sonra, deneyimli ve saygın bir fare ayağa kalktı ve dedi: \"Sanırım gelecekte güvenliğimizi sağlayacak bir plan buldum, tabii siz onaylar ve uygularsanız. Düşmanımız kediye boynuna bir zil takmalıyız, böylece zilin çınlaması bizi onun yaklaşmasından haberdar edecektir.\" Bu öneri coşkulu bir şekilde alkışlandı ve kabul edilmeye karar verilmişti ki, yaşlı bir fare ayağa kalktı ve dedi: \"Hepinizle aynı fikirdeyim, önümüzdeki plan harika bir plan: ama kediye zil takacak olanın kim olduğunu sorabilir miyim?\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-143",
+            "target": "FARİŞLERİN MECLİSİ\n\nBir zamanlar tüm fareler bir mecliste toplandı ve kedinin saldırılarına karşı kendilerini nasıl koruyacaklarını tartıştılar. Birkaç öneri tartışıldıktan sonra, saygınlığı ve tecrübesi olan bir fare ayağa kalktı ve şöyle dedi: \"Sanırım gelecekteki güvenliğimizi sağlayacak bir plan buldum; tabii ki bunu onaylayıp uygulamak şartıyla. Düşmanımız kedinin boynuna bir çan takmamızdır; böylece çanın çınlaması bize yaklaşımını haber verecektir.\" Bu öneri büyük bir alkışla karşılandı ve benimsenmeye karar verilmişti ki, yaşlı bir fare ayağa kalktı ve dedi ki: \"Hepinizle aynı fikirdeyim, önümüzdeki plan gerçekten mükemmel; ama kimin kediye çan takacağını sorabilir miyim?\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-143",
+            "target": "KONSEYDEKİ FARELER\n\nBir zamanlar tüm Fareler bir konseyde toplandılar ve kendilerini kedinin saldırılarından korumanın en iyi yolunu tartıştılar. Birkaç öneri üzerinde müzakere edildikten sonra, saygın ve deneyimli bir Fare ayağa kalkarak şöyle dedi: \"Eğer onaylar ve uygularsanız, gelecekte güvenliğimizi sağlayacak bir plan bulduğumu düşünüyorum. Planım şu; düşmanımız kedinin boynuna bir çıngırak bağlayalım, böylece çıkaracağı sesle onun yaklaştığını anlayabiliriz.\" Bu öneri coşkuyla alkışlandı ve tam kabul edilmeye karar verilmişti ki, yaşlı bir Fare ayağa kalktı ve şöyle dedi: \"Hepinizle aynı fikirdeyim, önümüzdeki plan gerçekten hayranlık uyandırıcı; ancak sormama izin verin, kedinin boynuna çıngırağı kim bağlayacak?\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-143",
+            "target": "FARELERİN KURULU\n\nBir zamanlar tüm fareler bir araya gelerek bir kurul topladılar ve kedinin saldırılarına karşı kendilerini nasıl koruyacaklarının en iyi yolunu tartışmaya başladılar. Birkaç öneri tartışıldıktan sonra, saygın ve deneyimli bir fare ayağa kalktı ve şöyle dedi: \"Gelecekte güvenliğimizi sağlayacak bir plan bulduğumu düşünüyorum, ancak bunu onaylamanız ve uygulamaya koymanız şartıyla. Planımız şu: Kedinin boynuna bir çan bağlayacağız. Bu çan, kedinin yaklaştığını duyurarak bizi uyaracak.\" Bu öneri büyük bir coşkuyla karşılandı ve zaten uygulanmasına karar verilmişti ki, yaşlı bir fare ayağa kalktı ve şöyle dedi: \"Hepinizle aynı fikirdeyim, önümüzdeki plan harika: ancak kimin kedinin boynuna çan bağlayacağını sorabilir miyim?\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-143",
+            "target": "FARELERİN TOPLANTISI\n\nBir varmış, bir yokmuş; bütün Fareler bir gün bir araya gelip meclis toplamış ve kedinin saldırılarına karşı kendilerini güvenceye almanın en iyi yollarını tartışmışlar. Birkaç öneri ele alındıktan sonra, hatırı sayılır bir konumda ve deneyimli bir Fare ayağa kalkıp şöyle demiş: “Gelecekte güvenliğimizi sağlayacak bir plan bulduğumu düşünüyorum; yeter ki onaylayıp uygulayın. Düşmanımız kedinin boynuna bir çan takmalıyız; çanın şıngırtısı onun yaklaştığını bize haber verir.” Bu öneri coşkuyla alkışlanmış ve kabul edilmesine karar verilmek üzereyken, yaşlı bir Fare ayağa kalkıp şöyle demiş: “Önümüzdeki planın mükemmel olduğu konusunda hepinize katılıyorum; ama sorabilir miyim, kedinin boynuna çanı kim takacak?”",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-156",
+    "language": "tr",
+    "source_index": 156,
+    "source_language": "en",
+    "title": "THE FROGS AND THE WELL",
+    "source": "Two Frogs lived together in a marsh. But one hot summer the\nmarsh dried up, and they left it to look for another place to live\nin: for frogs like damp places if they can get them. By and by they\ncame to a deep well, and one of them looked down into it, and said\nto the other, \"This looks a nice cool place: let us jump in and\nsettle here.\" But the other, who had a wiser head on his shoulders,\nreplied, \"Not so fast, my friend: supposing this well dried up like\nthe marsh, how should we get out again?\"\n\nThink twice before you act.",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-156",
+            "target": "KURBAĞALAR VE KUYU\n\nİki kurbağa, bir bataklıkta birlikte yaşardı. Ancak sıcak bir yazda bataklık kurudu ve onlar da yaşayacakları başka bir yer bulmak için oradan ayrıldılar: çünkü kurbağalar, mümkünse nemli yerleri tercih ederler. Zamanla derin bir kuyuya geldiler ve bunlardan biri aşağı baktı ve diğerine, \"Burası güzel ve serin bir yer gibi görünüyor: atlayıp burada yerleşelim\" dedi. Ancak daha akıllı olan diğeri, \"Acele etme dostum: ya bu kuyu da bataklık gibi kurursa, nasıl buradan çıkacağız?\" diye karşılık verdi.\n\nBir şeyi yapmadan önce iki kez düşün.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-156",
+            "target": "KURBAĞALAR VE KUYU\n\nİki kurbağa bir bataklıkta birlikte yaşıyordu. Ancak bir sıcak yaz günü bataklık kurudu ve başka bir yaşam yeri aramak için oradan ayrıldılar; çünkü kurbağalar, bulabildikleri her nemli yeri severler. Bir süre sonra derin bir kuyuya geldiler. Biri kuyunun içine baktı ve diğrine şöyle dedi: \"Bu güzel, serin bir yer görünüyor; atlayalım ve burada yerleşelim.\" Ancak omuzlarında daha bilge bir baş taşıyan diğeri şöyle karşılık verdi: \"O kadar acele etme, dostum: Eğer bu kuyu bataklık gibi kurursa, tekrar nasıl çıkacağız?\"\n\nEylemden önce iki kere düşün.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-156",
+            "target": "KURBAĞALAR VE KUYU\n\nİki kurbağa bir bataklıkta birlikte yaşıyordu. Ancak sıcak bir yaz günü bataklık kuruyunca, yaşamak için başka bir yer aramak üzere orayı terk ettiler. Çünkü kurbağalar nemli yerleri severler, eğer bulabilirlerse. Zamanla derin bir kuyuya ulaştılar. Biri kuyuya baktı ve diğerine dedi: \"Burası serin ve güzel bir yer gibi görünüyor. Hadi içine atlayalım ve burada yerleşelim.\" Ancak omuzlarında daha bilge bir zihin taşıyan diğeri şöyle yanıtladı: \"O kadar acele etme, dostum. Bu kuyunun da bataklık gibi kuruduğunu varsayalım, o zaman nasıl dışarı çıkacağız?\"\n\nHarekete geçmeden önce iki kez düşün.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-156",
+            "target": "KURBAĞALAR VE KUYU\n\nİki kurbağa bir bataklıkta birlikte yaşardı. Ama sıcak bir yaz günü bataklık kuruyunca, yaşayacak başka bir yer bulmak için oradan ayrıldılar; çünkü kurbağalar, bulabilirlerse nemli yerleri sever. Derken derin bir kuyuya rastladılar. Kurbağalardan biri kuyunun içine baktı ve ötekine, “Burası serin ve güzel bir yere benziyor; hadi içine atlayıp buraya yerleşelim,” dedi. Ama daha aklı başında olan öteki, “O kadar çabuk değil, dostum. Diyelim ki bu kuyu da bataklık gibi kurudu; o zaman buradan nasıl çıkacağız?” diye karşılık verdi.\n\nBir işe girişmeden önce iki kez düşün.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-156",
+            "target": "KURBAĞALAR VE KUYU\n\nBir bataklıkta iki kurbağa birlikte yaşarmış. Ancak sıcak bir yaz mevsiminde bataklık kurumuş ve kurbağalar, yaşayacak başka bir yer aramak için orayı terk etmişler; çünkü kurbağalar, bulabildikleri takdirde nemli yerleri severler. Bir süre sonra derin bir kuyuya rastlamışlar; içlerinden biri kuyunun içine bakıp diğerine, \"Burası serin ve güzel bir yere benziyor, hadi içine atlayıp buraya yerleşelim,\" demiş. Fakat daha sağduyulu olan diğeri şöyle cevap vermiş: \"Acele etme dostum; ya bu kuyu da bataklık gibi kurursa, dışarı nasıl çıkarız?\"\n\nHarekete geçmeden önce iki kez düşün.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-159",
+    "language": "tr",
+    "source_index": 159,
+    "source_language": "en",
+    "title": "THE FAWN AND HIS MOTHER",
+    "source": "A Hind said to her Fawn, who was now well grown and strong, \"My\nson, Nature has given you a powerful body and a stout pair of\nhorns, and I can't think why you are such a coward as to run away\nfrom the hounds.\" Just then they both heard the sound of a pack in\nfull cry, but at a considerable distance. \"You stay where you are,\"\nsaid the Hind; \"never mind me\": and with that she ran off as fast\nas her legs could carry her.",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-159",
+            "target": "GEYİK VE ANNESİ\n\nBir dişi geyik, artık büyümüş ve güçlü olan yavrusuna şöyle dedi: \"Oğlum, Doğa sana güçlü bir vücut ve sağlam bir çift boynuz verdi, ama neden bu kadar korkaksın ve av köpeklerinden kaçıyorsun, aklım almıyor.\" Tam o sırada ikisi de uzaktan gelen bir köpek sürüsünün sesini duydu. Dişi geyik, \"Sen burada kal,\" dedi; \"Benimle ilgilenme\": ve sonra bacakları onu ne kadar taşıyabilirse o kadar hızlı bir şekilde oradan uzaklaştı.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-159",
+            "target": "GEYİK YAVRUSU VE ANNESİ\n\nBir dişi geyik, artık iyice büyümüş ve güçlenmiş olan yavrusuna şöyle dedi: “Oğlum, Doğa sana güçlü bir beden ve sağlam bir çift boynuz vermiş. Tazılardan kaçacak kadar korkak olmana akıl erdiremiyorum.” Tam o sırada ikisi de, epey uzaktan gelen bir sürü tazının hep bir ağızdan havladığını duydu. “Sen olduğun yerde kal,” dedi dişi geyik; “beni hiç düşünme.” Bunun üzerine bacakları onu ne kadar hızlı taşıyabilirse o kadar hızlı kaçıp gitti.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-159",
+            "target": "GEVEZE VE ANNESİ\n\nBir geyik, artık büyümüş ve güçlü olan yavrusuna şöyle dedi: “Oğlum, doğa sana güçlü bir beden ve sağlam boynuzlar vermiş. Ama köpeklerden kaçacak kadar korkak olmanı anlamıyorum.” Tam o sırada, uzaktan gelen bir köpek sürüsünün bağırışları duyuldu. Geyik, “Sen burada kal, beni boş ver” dedi ve bacaklarının onu taşıyabildiği kadar hızlı bir şekilde kaçtı.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-159",
+            "target": "Geyik ve Oğlunun Hikayesi\n\nBir geyik, artık büyümüş ve güçlenmiş oğluna şöyle dedi: \"Oğlum, doğa sana güçlü bir beden ve sağlam bir çift boynuz vermiştir; ama neden köpeklerden kaçacak kadar korkak oluyorsun, bunu anlayamıyorum.\" Tam o sırada, her ikisi de oldukça uzakta olsa da, av köpeklerinin tam kükreyişini duydular. \"Sen burada kal,\" dedi geyik, \"beni düşünme\"; ve derhal bacakları onu taşıyabildiği kadar hızlıca kaçıp gitti.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-159",
+            "target": "YAVRU GEYİK VE ANNESİ\n\nBir dişi geyik, artık iyice büyümüş ve güçlenmiş olan yavrusuna şöyle dedi: \"Oğlum, Doğa sana güçlü bir vücut ve sağlam bir çift boynuz verdi; tazılardan korkup kaçacak kadar korkak olmanı anlamıyorum.\" Tam o sırada, her ikisi de epey uzaklardan gelen, av peşindeki köpek sürüsünün ulumalarını duydular. Dişi geyik, \"Sen olduğun yerde kal,\" dedi; \"beni boş ver.\" Ve bunu söyler söylemez, bacaklarının onu götürebildiği en yüksek hızla oradan uzaklaştı.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-162",
+    "language": "tr",
+    "source_index": 162,
+    "source_language": "en",
+    "title": "THE FARMER AND THE FOX",
+    "source": "A Farmer was greatly annoyed by a Fox, which came prowling about\nhis yard at night and carried off his fowls. So he set a trap for\nhim and caught him; and in order to be revenged upon him, he tied a\nbunch of tow to his tail and set fire to it and let him go. As\nill-luck would have it, however, the Fox made straight for the\nfields where the corn was standing ripe and ready for cutting. It\nquickly caught fire and was all burnt up, and the Farmer lost all\nhis harvest.\n\nRevenge is a two-edged sword.",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-162",
+            "target": "ÇİFTÇİ VE TİLKİ\n\nBir Çiftçi, geceleri avlusunda dolanıp tavuklarını götüren bir Tilki yüzünden çok öfkelenmişti. Bu yüzden ona bir tuzak kurup yakaladı; öcünü almak için de kuyruğuna bir tutam kendir lifi bağlayıp tutuşturdu ve onu salıverdi. Ne var ki talihsizlik bu ya, Tilki doğruca biçilmeye hazır, olgunlaşmış ekinlerin bulunduğu tarlalara yöneldi. Tarlalar hemen alev aldı ve tüm ürün yandı; Çiftçi de bütün hasadını kaybetti.\n\nİntikam, iki ağzı keskin bir kılıçtır.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-162",
+            "target": "ÇİFTÇİ VE TİLKİ\n\nBir Çiftçi, geceleri bahçesinde dolaşıp kümes hayvanlarını kaçıran bir Tilki yüzünden çok bunalmıştı. Bu yüzden ona bir tuzak kurdu ve onu yakaladı; intikam almak için de kuyruğuna bir tutam kendir bağlayıp ateşe verdi ve onu serbest bıraktı. Ancak talihsizlik eseri Tilki, doğruca mısırların olgunlaşıp hasat edilmeyi beklediği tarlalara doğru koştu. Tarlalar hızla tutuşup tamamen yandı ve Çiftçi tüm hasadını kaybetti.\n\nİntikam iki ucu keskin bir kılıçtır.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-162",
+            "target": "ÇİFTÇİ VE TILKI\n\nBir çiftçi, geceleri avlusunu dolaşan ve tavuklarını kaçırıp götüren bir tilkiden büyük bir rahatsızlık duyuyordu. Bunun üzerine ona bir tuzak kurdu ve onu yakaladı. İntikam almak için de kuyruğuna bir demet pamuk bağladı, ateş verdi ve onu serbest bıraktı. Ancak talihsizlikten öte, tilki doğrudan olgunlaşmış ve biçilmeye hazır buğday tarlalarına yöneldi. Ateş hızla yayıldı ve tüm tarla yandı; çiftçi tüm hasadını kaybetti.\n\nİntikam iki ucu keskin bir kılıçtır.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-162",
+            "target": "ÇİFTÇİ VE TILKİ\n\nBir çiftçi, geceleri bahçesinde dolaşan ve tavuklarını çalan bir tilki yüzünden büyük bir rahatsızlık yaşıyordu. Bu nedenle tilkiye bir tuzak kurdu, onu yakaladı ve intikam almak için kuyruğuna bir demet pamuk bağlayıp ateşe verdi. Ancak talihsizlik bu ya, tilki, hasat için olgunlaşmış mısır tarlalarına doğru ilerledi. Mısır hızla yandı ve tamamen kül oldu, çiftçi tüm mahsulünü kaybetti.\n\nİntikam iki ucu keskin bir kılıçtır.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-162",
+            "target": "ÇİFTÇİ VE TILKİ\n\nBir çiftçi, geceleri bahçesinde dolaşan ve kümesinden tavukları çalan bir tilkiden çok rahatsız olmuştu. Bu yüzden tilki için bir tuzak kurdu ve onu yakaladı. Ondan intikam almak için, bir demet kenevir ipliğini kuyruğuna bağladı, ateşe verdi ve serbest bıraktı. Ancak talihsizlik eseri, tilki doğrudan tarlaların olduğu yere doğru koştu; bu tarlalarda olgunlaşmış ve hasada hazır olan mısırlar vardı. Tilki hızla alev aldı ve tamamen yanarak kül oldu, çiftçi de tüm mahsulünü kaybetti.\n\nİntikam, iki ucu da keskin bir kılıçtır.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-171",
+    "language": "tr",
+    "source_index": 171,
+    "source_language": "en",
+    "title": "THE TRUMPETER TAKEN PRISONER",
+    "source": "A Trumpeter marched into battle in the van of the army and put\ncourage into his comrades by his warlike tunes. Being captured by\nthe enemy, he begged for his life, and said, \"Do not put me to\ndeath; I have killed no one: indeed, I have no weapons, but carry\nwith me only my trumpet here.\" But his captors replied, \"That is\nonly the more reason why we should take your life; for, though you\ndo not fight yourself, you stir up others to do so.\"",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-171",
+            "target": "ESİR ALINAN BORAZANCI\n\nBir borazancı, ordunun ön saflarında savaş alanına doğru yürüdü ve savaşçı melodileriyle yoldaşlarına cesaret verdi. Düşman tarafından esir alındığında, hayatı için yalvardı ve şöyle dedi: \"Beni öldürmeyin; kimseyi öldürmedim. Aslında, silahım yok, sadece yanımda bu borazanımı taşıyorum.\" Ancak, onu esir alanlar şöyle cevap verdi: \"İşte bu, hayatınıza son vermemiz için daha da geçerli bir sebep. Belki kendiniz savaşmıyorsunuz, ama başkalarını da savaşa teşvik ediyorsunuz.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-171",
+            "target": "TROMPETÇİ TUTUKLANDI\n\nBir trompetçi, ordunun ön saflarında savaşa yürüdü ve savaşçı melodileriyle arkadaşlarına cesaret verdi. Düşman tarafından yakalandığında hayatını kurtarmak için yalvardı ve \"Beni öldürmeyin, kimseyi öldürmedim. Silahım yok, yanımda sadece trompetim var.\" dedi. Ancak esir tutucuları, \"Bu, hayatını almanız için daha da fazla bir neden; çünkü sen kendin savaşmıyorsun ama başkalarını savaşmaya kışkırtıyorsun.\" diye yanıt verdi.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-171",
+            "target": "ESİR ALINAN KORNACI\n\nBir kornacı, ordunun önünde savaşa yürürken, savaşçı melodileriyle arkadaşlarına cesaret veriyordu. Düşman tarafından yakalanınca, hayatını kurtarmak için yalvardı ve şöyle dedi: \"Beni öldürmeyin; kimseyi öldürmedim. Üstelik elimde silah bile yok, yanımda sadece bu kornam var.\" Ancak esir alanlar şöyle karşılık verdi: \"Hayatını almamız için bundan daha güçlü bir sebep olamaz; çünkü sen kendin savaşmasan da, başkalarını savaşa kışkırtıyorsun.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-171",
+            "target": "ESİR DÜŞEN BORAZANCI\n\nBir borazancı ordunun ön saflarında savaşa yürür, savaş ezgileriyle silah arkadaşlarına cesaret verirdi. Düşmana esir düşünce canını bağışlamaları için yalvardı ve şöyle dedi: “Beni öldürmeyin; kimseyi öldürmedim. Üstelik hiçbir silahım yok; yanımda yalnızca şu borazanı taşıyorum.” Ama onu esir alanlar şöyle karşılık verdi: “İşte bu yüzden canını almamız daha da doğru; çünkü sen kendin savaşmasan da başkalarını savaşa kışkırtıyorsun.”",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-171",
+            "target": "ESİR DÜDÜKÇÜ\n\nBir düdükçü, ordunun ön saflarında savaşa yürümüş ve savaşçı ezgileriyle yoldaşlarına cesaret vermiştir. Düşman tarafından esir düştüğünde, canı için yalvararak şöyle demiştir: \"Beni öldürmeyin; kimseyi öldürmedim; hatta hiçbir silahım yok, yanımda sadece şu düdüğümü taşıyorum.\" Ancak onu esir alanlar şöyle cevap vermişlerdir: \"Bu, canını almamız için daha büyük bir sebeptir; çünkü sen kendin savaşmasan da başkalarını savaşa kışkırtıyorsun.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-192",
+    "language": "tr",
+    "source_index": 192,
+    "source_language": "en",
+    "title": "THE BOYS AND THE FROGS",
+    "source": "Some mischievous Boys were playing on the edge of a pond, and,\ncatching sight of some Frogs swimming about in the shallow water,\nthey began to amuse themselves by pelting them with stones, and\nthey killed several of them. At last one of the Frogs put his head\nout of the water and said, \"Oh, stop! stop! I beg of you: what is\nsport to you is death to us.\"",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-192",
+            "target": "ÇOCUKLAR VE KURBAĞALAR\n\nYaramaz çocuklardan bazıları bir göletin kıyısında oynuyordu. Sığ sularda yüzen kurbağaları görünce, onları taşlamaya başlayıp eğlenmeye koyuldular ve birkaçını öldürdüler. Sonunda kurbağalardan biri başını sudan çıkarıp şöyle dedi: “Ah, durun! Ne olur durun! Sizin eğlenceniz, bizim ölümümüz demek.”",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-192",
+            "target": "ÇOCUKLAR VE KURBAĞALAR\n\nBirkaç şakacı çocuk bir gölün kenarında oynuyorlardı. Sığ suda yüzen birkaç kurbağa fark edince, onlara taş atarak eğlenmeye başladılar ve birkaçını öldürdüler. Sonunda kurbağalardan biri başını sudan çıkardı ve şöyle dedi: \"Ah, durun! Durun! Yalvarırım: Sizin için eğlence olan şey, bizim için ölümdür.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-192",
+            "target": "ÇOCUKLAR VE KURBAĞALAR\n\nYaramaz birkaç çocuk bir göletin kenarında oynuyorlarmış. Sığ suda yüzen bazı kurbağaları görünce, onlara taş atarak eğlenmeye başlamışlar ve birkaçını öldürmüşler. Sonunda kurbağalardan biri başını sudan çıkarmış ve şöyle demiş: \"Ah, durun! Durun! Sizden yalvarırım; sizin için eğlence olan şey, bizim için ölümdür.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-192",
+            "target": "Oğlanlar ve Kurbağalar\n\nBirkaç yaramaz çocuk göletin kenarında oynuyordu. Sığ suda yüzen kurbağaları görünce onlara taş atarak eğlenmeye başladılar ve birkaçını öldürdüler. Sonunda kurbağalardan biri başını sudan çıkarıp \"Durun, lütfen! Sizin için eğlence olan şey bizim için ölüm demektir.\" dedi.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-192",
+            "target": "ÇOCUKLAR VE KURBAĞALAR\n\nBir grup yaramaz çocuk, bir göletin kenarında oynuyordu. Sığ suda yüzen birkaç kurbağayı görünce, onlara taş atarak eğlenmeye başladılar ve birkaçını öldürdüler. Sonunda kurbağalardan biri başını sudan çıkardı ve şöyle dedi: \"Durun! Lütfen durun! Sizin için eğlence olan şey, bizim için ölüm demek.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-193",
+    "language": "tr",
+    "source_index": 193,
+    "source_language": "en",
+    "title": "THE WALNUT-TREE",
+    "source": "A Walnut-tree, which grew by the roadside, bore every year a\nplentiful crop of nuts. Every one who passed by pelted its branches\nwith sticks and stones, in order to bring down the fruit, and the\ntree suffered severely. \"It is hard,\" it cried, \"that the very\npersons who enjoy my fruit should thus reward me with insults and\nblows.\"",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-193",
+            "target": "Ceviz Ağacı\n\nYol kenarında büyüyen bir ceviz ağacı her yıl bol miktarda meyve verirdi. Yanından geçen herkes meyveleri toplamak için ağacın dallarına taş ve sopa atar, bu da ağaca büyük acı verirdi. Ağaç, \"Meyvelerimden zevk alan insanların bana hakaret ve darbelerle karşılık vermesi çok acı verici\" diye haykırdı.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-193",
+            "target": "CEVİZ AĞACI\n\nYol kenarında yetişen bir ceviz ağacı, her yıl bol miktarda ceviz verirdi. Ağaçtan geçen herkes, meyveleri düşürmek için dallarına sopalar ve taşlar fırlatır, bu da ağacın büyük zarar görmesine neden olurdu. Ağaç, \"Çok acı,\" diye haykırırdı, \"tam da benim meyvelerimden zevk alan kişiler, bana hakaretler ve darbelerle karşılık veriyor.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-193",
+            "target": "CEVİZ AĞACI\n\nYol kenarında yetişen bir ceviz ağacı, her yıl bol bol ceviz verirdi. Yanından geçen herkes meyveleri düşürmek için dallarına sopalarla ve taşlarla vurur, ağaç da bundan çok zarar görürdü. “Ne acı,” diye haykırdı, “meyvemi yiyenlerin bana hakaret ve darbelerle karşılık vermesi!”",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-193",
+            "target": "CEVİZ AĞACI\n\nYol kenarında yetişen bir Ceviz ağacı, her yıl bolca meyve verirdi. Oradan geçen herkes, meyveleri düşürmek için ağacın dallarına sopa ve taşlar yağdırır, bu yüzden ağaç büyük zarar görürdü. Ağaç, \"Meyvelerimden faydalanan kişilerin beni hakaretlerle ve darbelerle ödüllendirmesi ne kadar acı,\" diye haykırdı.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-193",
+            "target": "CEVİZ AĞACI\n\nYol kenarında yetişen bir ceviz ağacı, her yıl bolca ceviz verirdi. Geçen her biri, meyveleri yere düşürmek için dallarına sopalar ve taşlar atardı; ağaç da büyük acılar çekerdi. \"Ne de zor,\" diye haykırdı, \"meyvelerimden lezzet alanlar, bana karşılık olarak hakaret ve darbelerle ödülsün.\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
+    "id": "book-tr-195",
+    "language": "tr",
+    "source_index": 195,
+    "source_language": "en",
+    "title": "THE KINGDOM OF THE LION",
+    "source": "When the Lion reigned over the beasts of the earth he was never\ncruel or tyrannical, but as gentle and just as a King ought to be.\nDuring his reign he called a general assembly of the beasts, and\ndrew up a code of laws under which all were to live in perfect\nequality and harmony: the wolf and the lamb, the tiger and the\nstag, the leopard and the kid, the dog and the hare, all should\ndwell side by side in unbroken peace and friendship. The hare said,\n\"Oh! how I have longed for this day when the weak take their place\nwithout fear by the side of the strong!\"",
+    "post_edit": "",
+    "post_edit_origin": null,
+    "candidates": [
+      {
+        "id": "gemma31b",
+        "model": "google/gemma-4-31B-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-195",
+            "target": "ASLAN'IN KRALLIĞI\n\nAslan, yeryüzündeki hayvanlara hükmettiği dönemde asla zalim ya da despot olmadı; aksine, bir kralın olması gerektiği gibi nazik ve adildi. Saltanatı sırasında tüm hayvanları genel bir mecliste topladı ve herkesin tam bir eşitlik ve uyum içinde yaşayacağı bir yasalar dizisi hazırladı: Kurt ile kuzu, kaplan ile geyik, leopar ile oğlak, köpek ile tavşan; hepsi sarsılmaz bir barış ve dostluk içinde yan yana yaşayacaktı. Tavşan, \"Ah! Zayıfların, güçlülerin yanında korkusuzca yerlerini alacağı bu günü ne kadar çok beklemiştim!\" dedi.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "translategemma27b",
+        "model": "google/translategemma-27b-it",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-195",
+            "target": "ASLANLARIN KRALLIĞI\n\nAslan, yeryüzündeki hayvanlar üzerinde hüküm sürdüğünde asla zalim veya baskıcı değildi; aksine, bir kralın olması gerektiği gibi nazik ve adil davranıyordu. Hüküm süresi boyunca tüm hayvanları bir araya getiren genel bir toplantı düzenledi ve herkesin mükemmel eşitlik ve uyum içinde yaşayacağı bir dizi yasa hazırladı: kurt ve kuzu, kaplan ve geyik, leopar ve oğlak, köpek ve tavşan, hepsinin yan yana, kesintisiz bir barış ve dostluk içinde yaşaması gerekiyordu. Tavşan, \"Ah! Zayıfların korkusuzca güçlülerin yanında yer alacağı bu günü ne kadar çok bekledim!\" dedi.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "gpt",
+        "model": "gpt-6-luna",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-195",
+            "target": "ASLANIN HÜKÜMDARLIĞI\n\nAslan, yeryüzündeki hayvanlara hükmettiği dönemde hiçbir zaman zalim ya da zorba olmadı; bir Kralın olması gerektiği gibi yumuşak huylu ve adildi. Hükümdarlığı sırasında hayvanları genel bir kurultaya çağırdı ve herkesin tam bir eşitlik ve uyum içinde yaşayacağı bir yasa düzeni kurdu: kurtla kuzu, kaplanla geyik, parsla oğlak, köpekle tavşan; hepsi bozulmaz bir barış ve dostluk içinde yan yana yaşayacaktı. Tavşan, “Ah! Güçsüzlerin, güçlülerin yanında korkusuzca yerlerini alacağı bu günü nasıl da özlemiştim!” dedi.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "cohere",
+        "model": "cohere/command-a-plus",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-195",
+            "target": "Aslan Krallığı\n\nAslan, yeryüzündeki hayvanlara hükmettiği dönemde asla zalim ya da gaddar olmamış, aksine bir kralın olması gerektiği kadar merhametli ve adil davranmıştır. Hükümdarlığı sırasında hayvanların genel bir toplantısını düzenlemiş ve herkesin mükemmel eşitlik ve uyum içinde yaşamasını sağlayacak bir kanunlar kitabı hazırlamıştır: Kurt ve kuzu, kaplan ve geyik, leopar ve keçi, köpek ve tavşan, hepsi kesintisiz barış ve dostluk içinde yan yana yaşamalıydı. Tavşan, \"Ah! Zayıfların güçlünün yanında korkusuzca yerlerini alacağı bu günü ne kadar özlemiştim!\" dedi.",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      },
+      {
+        "id": "qwen27b",
+        "model": "Qwen/Qwen3.5-27B",
+        "available": true,
+        "translation_regions": [
+          {
+            "id": "fable-195",
+            "target": "ASLANIN KRALLIĞI\n\nAslan, yeryüzündeki hayvanlar üzerinde hüküm sürerken, asla zalim veya tiran olmadı; aksine, bir kralın olması gerektiği gibi nazik ve adaletliydi. Saltanatı sırasında hayvanların genel bir toplantısını çağırdı ve hepsinin mükemmel bir eşitlik ve uyum içinde yaşayacağı bir kanunlar kodu hazırladı: kurt ile kuzu, kaplan ile geyik, leopar ile keçi, köpek ile tavşan, hepsi kesintisiz bir barış ve dostluk içinde yan yana yaşayacaktı. Tavşan dedi ki: \"Ah! Zayıfların güçlülerin yanında korkusuzca yer alacağı bu günü ne kadar özlemişim!\"",
+            "quality_score": null,
+            "edits": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "task_type": "book_evaluation",
+    "schema_version": 1,
     "id": "book-vi-2",
     "language": "vi",
     "source_index": 2,
