@@ -7,6 +7,7 @@ default_language: zh-CN
 evaluation_title: Multilingual Book Translation Evaluation
 languages:
   - { code: ar, label: Arabic, native_label: العربية }
+  - { code: es, label: Spanish, native_label: Español }
   - { code: hi, label: Hindi, native_label: हिन्दी }
   - { code: ka, label: Georgian, native_label: ქართული }
   - { code: ru, label: Russian, native_label: Русский }

@@ -9,7 +9,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[1]
 PROJECT = REPO.parent
 PROFILES = ("cohere", "gemma31b", "gpt", "qwen27b", "translategemma27b")
-LANGUAGES = ("ar", "hi", "ka", "ru", "tr", "vi", "zh-CN")
+LANGUAGES = ("ar", "es", "hi", "ka", "ru", "tr", "vi", "zh-CN")
 REFERENCE = "human_reference"
 SAMPLE_SIZE = 20
 SAMPLE_SEED = 20261125
